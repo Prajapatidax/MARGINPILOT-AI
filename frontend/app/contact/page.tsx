@@ -48,25 +48,25 @@ export default function ContactPage() {
       title: "Mathematical Integrity",
       desc: "Every metric, margin calculation, and cohort forecast is 100% verified against real database SQL. Zero hallucination, zero statistical fudging.",
       icon: Target,
-      color: "text-blue-600 bg-blue-50 border-blue-200",
+      color: "text-[#D17012] bg-[#F18F2C]/10 border-[#F18F2C]/30",
     },
     {
       title: "Zero Public AI Model Training",
       desc: "Your confidential sales records, supplier contracts, and wholesale discounts remain sovereign in isolated database containers. Never used to train public LLMs.",
       icon: Lock,
-      color: "text-purple-600 bg-purple-50 border-purple-200",
+      color: "text-[#191D38] bg-[#191D38]/10 border-[#191D38]/20",
     },
     {
       title: "Fair Global Price Parity",
       desc: "We reject geographical penalties and arbitrary regional markups. Subscriptions in all 12 currencies are strictly pegged to fair foreign exchange parity.",
       icon: Globe2,
-      color: "text-emerald-600 bg-emerald-50 border-emerald-200",
+      color: "text-[#008C45] bg-[#008C45]/10 border-[#008C45]/30",
     },
     {
       title: "Engineering Without Compromise",
       desc: "Sub-20ms dashboard queries, high-throughput Polars ingestion workers, and 99.99% high availability backed by contractual financial SLA credits.",
       icon: Zap,
-      color: "text-amber-600 bg-amber-50 border-amber-200",
+      color: "text-[#D97706] bg-[#D97706]/10 border-[#D97706]/30",
     },
   ];
 
@@ -102,27 +102,27 @@ export default function ContactPage() {
   ];
 
   return (
-    <div className="min-h-screen bg-slate-50/50 text-slate-900 font-sans selection:bg-blue-600 selection:text-white flex flex-col">
+    <div className="min-h-screen bg-[#FCFCFE] text-[#0F1833] font-sans selection:bg-[#F18F2C] selection:text-white flex flex-col">
       <MarketingNavbar />
 
       {/* Hero Header */}
       <section className="relative pt-16 pb-14 px-6 max-w-7xl mx-auto w-full text-center space-y-6">
         {/* Subtle Ambient Glow */}
-        <div className="absolute top-0 left-1/2 -translate-x-1/2 w-full max-w-5xl h-80 bg-gradient-to-b from-blue-100/70 via-indigo-50/40 to-transparent blur-3xl pointer-events-none -z-10" />
+        <div className="absolute top-0 left-1/2 -translate-x-1/2 w-full max-w-5xl h-80 bg-gradient-to-b from-[#F18F2C]/10 via-[#191D38]/5 to-transparent blur-3xl pointer-events-none -z-10" />
 
-        <div className="inline-flex items-center gap-2 px-4 py-1.5 rounded-full bg-blue-50 border border-blue-200/80 text-blue-700 text-xs font-semibold shadow-xs">
-          <Sparkles className="w-3.5 h-3.5 text-blue-600 animate-pulse" />
+        <div className="inline-flex items-center gap-2 px-4 py-1.5 rounded-full bg-[#F18F2C]/10 border border-[#F18F2C]/20 text-[#D17012] text-xs font-semibold shadow-xs">
+          <Sparkles className="w-3.5 h-3.5 text-[#D17012] animate-pulse" />
           <span>About MarginPilot AI &amp; Enterprise Inquiries</span>
         </div>
 
-        <h1 className="text-4xl sm:text-5xl lg:text-6xl font-black text-slate-900 tracking-tight max-w-4xl mx-auto leading-[1.15]">
+        <h1 className="text-4xl sm:text-5xl lg:text-6xl font-black text-[#0F1833] tracking-tight max-w-4xl mx-auto leading-[1.15]">
           Engineering Financial Truth.{" "}
-          <span className="bg-gradient-to-r from-blue-600 via-indigo-600 to-blue-700 bg-clip-text text-transparent">
+          <span className="bg-gradient-to-r from-[#0F1833] via-[#191D38] to-[#D17012] bg-clip-text text-transparent">
             Empowering Growth.
           </span>
         </h1>
 
-        <p className="text-base sm:text-lg text-slate-600 max-w-2xl mx-auto leading-relaxed">
+        <p className="text-base sm:text-lg text-[#475569] max-w-2xl mx-auto leading-relaxed">
           MarginPilot AI bridges messy multi-channel transactional data with deep neural forecasting, verified SQL RAG,
           and automated profit optimization. Learn about our founding story or connect directly with our engineering architects.
         </p>
@@ -131,19 +131,19 @@ export default function ContactPage() {
         <div className="pt-2 flex items-center justify-center gap-2 flex-wrap text-xs font-bold">
           <a
             href="#mission"
-            className="px-4 py-2 rounded-xl bg-white border border-slate-200 text-slate-700 hover:bg-slate-100 transition shadow-xs"
+            className="px-4 py-2 rounded-xl bg-white border border-[#E2E8F0] text-[#475569] hover:bg-[#FCFCFE] transition shadow-xs"
           >
             Our Mission &amp; Impact
           </a>
           <a
             href="#offices"
-            className="px-4 py-2 rounded-xl bg-white border border-slate-200 text-slate-700 hover:bg-slate-100 transition shadow-xs"
+            className="px-4 py-2 rounded-xl bg-white border border-[#E2E8F0] text-[#475569] hover:bg-[#FCFCFE] transition shadow-xs"
           >
             Global Headquarters
           </a>
           <a
             href="#contact-form"
-            className="px-4 py-2 rounded-xl bg-blue-600 text-white hover:bg-blue-700 transition shadow-xs flex items-center gap-1.5"
+            className="px-4 py-2 rounded-xl bg-[#191D38] text-white hover:bg-[#121528] transition shadow-xs flex items-center gap-1.5"
           >
             <span>Inquiry Form</span>
             <ArrowRight className="w-3.5 h-3.5" />
@@ -154,26 +154,26 @@ export default function ContactPage() {
       {/* ========================================================================= */}
       {/* OUR MISSION & FOUNDING STORY */}
       {/* ========================================================================= */}
-      <section id="mission" className="py-16 px-6 max-w-7xl mx-auto w-full border-t border-slate-200/80">
+      <section id="mission" className="py-16 px-6 max-w-7xl mx-auto w-full border-t border-[#E2E8F0]">
         <div className="grid grid-cols-1 lg:grid-cols-12 gap-12 items-center">
           {/* Left Text */}
           <div className="lg:col-span-6 space-y-6">
-            <div className="inline-flex items-center gap-2 px-3 py-1 rounded-full bg-blue-50 border border-blue-200 text-blue-700 text-xs font-bold uppercase tracking-wider">
+            <div className="inline-flex items-center gap-2 px-3 py-1 rounded-full bg-[#F18F2C]/10 border border-[#F18F2C]/20 text-[#D17012] text-xs font-bold uppercase tracking-wider">
               <Target className="w-3.5 h-3.5" />
               <span>Our Foundational Mission</span>
             </div>
 
-            <h2 className="text-3xl sm:text-4xl font-black text-slate-900 tracking-tight leading-tight">
+            <h2 className="text-3xl sm:text-4xl font-black text-[#0F1833] tracking-tight leading-tight">
               Why We Built MarginPilot AI
             </h2>
 
-            <p className="text-sm sm:text-base text-slate-600 leading-relaxed">
+            <p className="text-sm sm:text-base text-[#475569] leading-relaxed">
               Every day, growing retailers, manufacturers, and wholesale distributors lose between 2% and 6% of their revenue
               to silent margin leakage: unbilled logistics freight, promotion cannibalization, inaccurate demand forecasts,
               and expensive deadstock carrying costs.
             </p>
 
-            <p className="text-sm text-slate-600 leading-relaxed">
+            <p className="text-sm text-[#475569] leading-relaxed">
               Traditional ERP systems are rigid accounting records, while generic generative AI chatbots hallucinate numbers
               and lack access to mathematical truth. We created MarginPilot AI to combine verified SQL database execution
               with deep learning neural networks — giving CFOs and operations leaders instant clarity and guaranteed ROI.
@@ -181,24 +181,24 @@ export default function ContactPage() {
 
             {/* Impact Metric Strip */}
             <div className="grid grid-cols-2 sm:grid-cols-3 gap-3 pt-2">
-              <div className="p-3.5 rounded-2xl bg-white border border-slate-200 shadow-xs">
-                <span className="text-2xl font-black text-blue-600 block">$18M+</span>
-                <span className="text-[11px] font-bold text-slate-700 block mt-0.5">Margin Leakage Prevented</span>
+              <div className="p-3.5 rounded-2xl bg-white border border-[#E2E8F0] shadow-xs">
+                <span className="text-2xl font-black text-[#D17012] block">$18M+</span>
+                <span className="text-[11px] font-bold text-[#475569] block mt-0.5">Margin Leakage Prevented</span>
               </div>
-              <div className="p-3.5 rounded-2xl bg-white border border-slate-200 shadow-xs">
-                <span className="text-2xl font-black text-emerald-600 block">12</span>
-                <span className="text-[11px] font-bold text-slate-700 block mt-0.5">Global Currencies Supported</span>
+              <div className="p-3.5 rounded-2xl bg-white border border-[#E2E8F0] shadow-xs">
+                <span className="text-2xl font-black text-[#008C45] block">12</span>
+                <span className="text-[11px] font-bold text-[#475569] block mt-0.5">Global Currencies Supported</span>
               </div>
-              <div className="p-3.5 rounded-2xl bg-white border border-slate-200 shadow-xs">
-                <span className="text-2xl font-black text-indigo-600 block">100%</span>
-                <span className="text-[11px] font-bold text-slate-700 block mt-0.5">SQL Grounded Verification</span>
+              <div className="p-3.5 rounded-2xl bg-white border border-[#E2E8F0] shadow-xs">
+                <span className="text-2xl font-black text-[#191D38] block">100%</span>
+                <span className="text-[11px] font-bold text-[#475569] block mt-0.5">SQL Grounded Verification</span>
               </div>
             </div>
           </div>
 
           {/* Right Image Feature */}
           <div className="lg:col-span-6 relative">
-            <div className="rounded-3xl overflow-hidden border border-slate-200 shadow-xl bg-slate-900 relative">
+            <div className="rounded-3xl overflow-hidden border border-[#E2E8F0] shadow-xl bg-[#0F1833] relative">
               <img
                 src="/images/office-gift-city.jpg"
                 alt="MarginPilot AI Engineering Center at GIFT City"
@@ -207,7 +207,7 @@ export default function ContactPage() {
 
               {/* Glassmorphic Overlay Badge */}
               <div className="absolute inset-4 sm:inset-6 flex flex-col justify-end bg-gradient-to-t from-slate-950 via-slate-950/60 to-transparent rounded-2xl p-6 text-white space-y-2">
-                <span className="px-2.5 py-1 rounded-full bg-blue-600 text-white text-[10px] font-bold uppercase tracking-wider self-start">
+                <span className="px-2.5 py-1 rounded-full bg-[#F18F2C] text-white text-[10px] font-bold uppercase tracking-wider self-start">
                   Global Engineering Hub
                 </span>
                 <h3 className="text-xl font-bold text-white">GIFT City Financial Tech Center</h3>
@@ -223,16 +223,16 @@ export default function ContactPage() {
       {/* ========================================================================= */}
       {/* OUR CORE VALUES */}
       {/* ========================================================================= */}
-      <section className="py-16 px-6 max-w-7xl mx-auto w-full border-t border-slate-200/80">
+      <section className="py-16 px-6 max-w-7xl mx-auto w-full border-t border-[#E2E8F0]">
         <div className="text-center space-y-3 mb-12">
-          <div className="inline-flex items-center gap-2 px-3 py-1 rounded-full bg-slate-100 text-slate-800 text-xs font-semibold">
-            <Award className="w-3.5 h-3.5 text-blue-600" />
+          <div className="inline-flex items-center gap-2 px-3 py-1 rounded-full bg-[#F18F2C]/10 text-[#D17012] border border-[#F18F2C]/20 text-xs font-semibold">
+            <Award className="w-3.5 h-3.5 text-[#D17012]" />
             <span>Guiding Principles</span>
           </div>
-          <h2 className="text-3xl sm:text-4xl font-black text-slate-900 tracking-tight">
+          <h2 className="text-3xl sm:text-4xl font-black text-[#0F1833] tracking-tight">
             The Principles Behind Our Technology
           </h2>
-          <p className="text-xs sm:text-sm text-slate-600 max-w-2xl mx-auto">
+          <p className="text-xs sm:text-sm text-[#475569] max-w-2xl mx-auto">
             We hold ourselves to rigorous engineering standards so your leadership team can trust every insight with absolute confidence.
           </p>
         </div>
@@ -243,13 +243,13 @@ export default function ContactPage() {
             return (
               <div
                 key={idx}
-                className="bg-white rounded-3xl p-6 border border-slate-200/90 shadow-xs hover:shadow-md hover:-translate-y-1 transition-all space-y-3"
+                className="bg-white rounded-3xl p-6 border border-[#E2E8F0] shadow-xs hover:shadow-md hover:-translate-y-1 transition-all space-y-3"
               >
                 <div className={`w-12 h-12 rounded-2xl flex items-center justify-center border ${val.color}`}>
                   <Icon className="w-6 h-6" />
                 </div>
-                <h3 className="text-base font-bold text-slate-900 tracking-tight">{val.title}</h3>
-                <p className="text-xs text-slate-600 leading-relaxed">{val.desc}</p>
+                <h3 className="text-base font-bold text-[#0F1833] tracking-tight">{val.title}</h3>
+                <p className="text-xs text-[#475569] leading-relaxed">{val.desc}</p>
               </div>
             );
           })}
@@ -259,16 +259,16 @@ export default function ContactPage() {
       {/* ========================================================================= */}
       {/* GLOBAL HEADQUARTERS & HUBS */}
       {/* ========================================================================= */}
-      <section id="offices" className="py-16 px-6 max-w-7xl mx-auto w-full border-t border-slate-200/80">
+      <section id="offices" className="py-16 px-6 max-w-7xl mx-auto w-full border-t border-[#E2E8F0]">
         <div className="text-center space-y-3 mb-12">
-          <div className="inline-flex items-center gap-2 px-3 py-1 rounded-full bg-slate-100 text-slate-800 text-xs font-semibold">
-            <Building2 className="w-3.5 h-3.5 text-blue-600" />
+          <div className="inline-flex items-center gap-2 px-3 py-1 rounded-full bg-[#F18F2C]/10 text-[#D17012] border border-[#F18F2C]/20 text-xs font-semibold">
+            <Building2 className="w-3.5 h-3.5 text-[#D17012]" />
             <span>Worldwide Presence</span>
           </div>
-          <h2 className="text-3xl sm:text-4xl font-black text-slate-900 tracking-tight">
+          <h2 className="text-3xl sm:text-4xl font-black text-[#0F1833] tracking-tight">
             Our Global Office Locations
           </h2>
-          <p className="text-xs sm:text-sm text-slate-600 max-w-2xl mx-auto">
+          <p className="text-xs sm:text-sm text-[#475569] max-w-2xl mx-auto">
             Local development, customer engineering, and compliance offices serving clients across 4 continents.
           </p>
         </div>
@@ -277,21 +277,21 @@ export default function ContactPage() {
           {offices.map((office, idx) => (
             <div
               key={idx}
-              className="bg-white rounded-3xl p-6 border border-slate-200/90 shadow-xs space-y-3 flex flex-col justify-between"
+              className="bg-white rounded-3xl p-6 border border-[#E2E8F0] shadow-xs space-y-3 flex flex-col justify-between"
             >
               <div className="space-y-2">
                 <div className="flex items-center gap-2">
                   <span className="text-2xl">{office.flag}</span>
-                  <span className="text-xs font-bold uppercase tracking-wider text-blue-600 bg-blue-50 px-2 py-0.5 rounded-md">
+                  <span className="text-xs font-bold uppercase tracking-wider text-[#D17012] bg-[#F18F2C]/10 px-2 py-0.5 rounded-md">
                     {office.label.split(" ")[0]} Hub
                   </span>
                 </div>
-                <h3 className="text-base font-bold text-slate-900">{office.city}</h3>
-                <p className="text-xs text-slate-500 leading-relaxed">{office.address}</p>
+                <h3 className="text-base font-bold text-[#0F1833]">{office.city}</h3>
+                <p className="text-xs text-[#475569] leading-relaxed">{office.address}</p>
               </div>
 
-              <div className="pt-3 border-t border-slate-100 text-xs font-semibold text-slate-700 flex items-center gap-2">
-                <Phone className="w-3.5 h-3.5 text-blue-600 shrink-0" />
+              <div className="pt-3 border-t border-[#E2E8F0] text-xs font-semibold text-[#475569] flex items-center gap-2">
+                <Phone className="w-3.5 h-3.5 text-[#D17012] shrink-0" />
                 <span>{office.phone}</span>
               </div>
             </div>
@@ -302,33 +302,33 @@ export default function ContactPage() {
       {/* ========================================================================= */}
       {/* CONTACT FORM & DIRECT CHANNELS */}
       {/* ========================================================================= */}
-      <section id="contact-form" className="py-16 px-6 max-w-7xl mx-auto w-full border-t border-slate-200/80">
+      <section id="contact-form" className="py-16 px-6 max-w-7xl mx-auto w-full border-t border-[#E2E8F0]">
         <div className="grid grid-cols-1 lg:grid-cols-12 gap-10 items-start">
           {/* Left: Contact Form */}
-          <div className="lg:col-span-7 bg-white p-8 sm:p-10 rounded-3xl border border-slate-200 shadow-sm space-y-6">
-            <div className="space-y-1 pb-2 border-b border-slate-100">
-              <div className="inline-flex items-center gap-1.5 px-3 py-1 rounded-full bg-blue-50 text-blue-700 text-xs font-bold mb-2">
+          <div className="lg:col-span-7 bg-white p-8 sm:p-10 rounded-3xl border border-[#E2E8F0] shadow-sm space-y-6">
+            <div className="space-y-1 pb-2 border-b border-[#E2E8F0]">
+              <div className="inline-flex items-center gap-1.5 px-3 py-1 rounded-full bg-[#F18F2C]/10 text-[#D17012] text-xs font-bold mb-2">
                 <MessageSquare className="w-3.5 h-3.5" />
                 <span>Enterprise Solutions Inquiries</span>
               </div>
-              <h2 className="text-2xl font-black text-slate-900 tracking-tight">Connect with Our Architects</h2>
-              <p className="text-xs text-slate-500 leading-relaxed">
+              <h2 className="text-2xl font-black text-[#0F1833] tracking-tight">Connect with Our Architects</h2>
+              <p className="text-xs text-[#475569] leading-relaxed">
                 Have questions about custom ERP integrations (SAP, Oracle, NetSuite), high-volume machine learning pipelines,
                 or Enterprise SLAs? We respond within 2 hours.
               </p>
             </div>
 
             {submitted ? (
-              <div className="p-8 rounded-2xl bg-emerald-50 border border-emerald-200 text-emerald-900 space-y-3 text-center">
-                <CheckCircle2 className="w-12 h-12 text-emerald-600 mx-auto" />
-                <h3 className="text-lg font-bold">Inquiry Received Successfully</h3>
-                <p className="text-xs text-emerald-700 max-w-md mx-auto leading-relaxed">
+              <div className="p-8 rounded-2xl bg-[#008C45]/10 border border-[#008C45]/30 text-[#008C45] space-y-3 text-center">
+                <CheckCircle2 className="w-12 h-12 text-[#008C45] mx-auto" />
+                <h3 className="text-lg font-bold text-[#0F1833]">Inquiry Received Successfully</h3>
+                <p className="text-xs text-[#475569] max-w-md mx-auto leading-relaxed">
                   Thank you for reaching out. We have assigned a Principal Data Architect to your inquiry and will follow up at <strong>{formData.email}</strong> with technical documentation and scheduling options.
                 </p>
                 <div className="pt-2">
                   <button
                     onClick={() => setSubmitted(false)}
-                    className="px-5 py-2 rounded-xl bg-emerald-600 text-white font-bold text-xs hover:bg-emerald-700 transition"
+                    className="px-5 py-2 rounded-xl bg-[#191D38] text-white font-bold text-xs hover:bg-[#121528] transition"
                   >
                     Send Another Message
                   </button>
@@ -338,47 +338,47 @@ export default function ContactPage() {
               <form onSubmit={handleSubmit} className="space-y-4 text-xs">
                 <div className="grid grid-cols-1 sm:grid-cols-2 gap-4">
                   <div className="space-y-1.5">
-                    <label className="font-bold text-slate-700">Full Name *</label>
+                    <label className="font-bold text-[#0F1833]">Full Name *</label>
                     <input
                       type="text"
                       required
                       placeholder="Jane Doe"
                       value={formData.fullName}
                       onChange={(e) => setFormData({ ...formData, fullName: e.target.value })}
-                      className="w-full p-3 rounded-xl border border-slate-300 focus:outline-none focus:ring-2 focus:ring-blue-600 bg-slate-50/50"
+                      className="w-full p-3 rounded-xl border border-[#E2E8F0] focus:outline-none focus:ring-2 focus:ring-[#F18F2C] bg-[#FCFCFE] text-[#0F1833]"
                     />
                   </div>
                   <div className="space-y-1.5">
-                    <label className="font-bold text-slate-700">Work Email *</label>
+                    <label className="font-bold text-[#0F1833]">Work Email *</label>
                     <input
                       type="email"
                       required
                       placeholder="jane@company.com"
                       value={formData.email}
                       onChange={(e) => setFormData({ ...formData, email: e.target.value })}
-                      className="w-full p-3 rounded-xl border border-slate-300 focus:outline-none focus:ring-2 focus:ring-blue-600 bg-slate-50/50"
+                      className="w-full p-3 rounded-xl border border-[#E2E8F0] focus:outline-none focus:ring-2 focus:ring-[#F18F2C] bg-[#FCFCFE] text-[#0F1833]"
                     />
                   </div>
                 </div>
 
                 <div className="grid grid-cols-1 sm:grid-cols-2 gap-4">
                   <div className="space-y-1.5">
-                    <label className="font-bold text-slate-700">Company Name *</label>
+                    <label className="font-bold text-[#0F1833]">Company Name *</label>
                     <input
                       type="text"
                       required
                       placeholder="Acme Global Corporation"
                       value={formData.company}
                       onChange={(e) => setFormData({ ...formData, company: e.target.value })}
-                      className="w-full p-3 rounded-xl border border-slate-300 focus:outline-none focus:ring-2 focus:ring-blue-600 bg-slate-50/50"
+                      className="w-full p-3 rounded-xl border border-[#E2E8F0] focus:outline-none focus:ring-2 focus:ring-[#F18F2C] bg-[#FCFCFE] text-[#0F1833]"
                     />
                   </div>
                   <div className="space-y-1.5">
-                    <label className="font-bold text-slate-700">Business Model *</label>
+                    <label className="font-bold text-[#0F1833]">Business Model *</label>
                     <select
                       value={formData.businessType}
                       onChange={(e) => setFormData({ ...formData, businessType: e.target.value })}
-                      className="w-full p-3 rounded-xl border border-slate-300 focus:outline-none focus:ring-2 focus:ring-blue-600 bg-slate-50/50"
+                      className="w-full p-3 rounded-xl border border-[#E2E8F0] focus:outline-none focus:ring-2 focus:ring-[#F18F2C] bg-[#FCFCFE] text-[#0F1833]"
                     >
                       <option value="retail">Retail &amp; POS Commerce</option>
                       <option value="manufacturing">Discrete or Process Manufacturing</option>
@@ -391,11 +391,11 @@ export default function ContactPage() {
 
                 <div className="grid grid-cols-1 sm:grid-cols-2 gap-4">
                   <div className="space-y-1.5">
-                    <label className="font-bold text-slate-700">Monthly Order Lines Volume *</label>
+                    <label className="font-bold text-[#0F1833]">Monthly Order Lines Volume *</label>
                     <select
                       value={formData.orderVolume}
                       onChange={(e) => setFormData({ ...formData, orderVolume: e.target.value })}
-                      className="w-full p-3 rounded-xl border border-slate-300 focus:outline-none focus:ring-2 focus:ring-blue-600 bg-slate-50/50"
+                      className="w-full p-3 rounded-xl border border-[#E2E8F0] focus:outline-none focus:ring-2 focus:ring-[#F18F2C] bg-[#FCFCFE] text-[#0F1833]"
                     >
                       <option value="under-25k">Under 25,000 order lines / mo</option>
                       <option value="25k-100k">25,000 - 100,000 order lines / mo</option>
@@ -404,11 +404,11 @@ export default function ContactPage() {
                     </select>
                   </div>
                   <div className="space-y-1.5">
-                    <label className="font-bold text-slate-700">Topic of Interest *</label>
+                    <label className="font-bold text-[#0F1833]">Topic of Interest *</label>
                     <select
                       value={formData.topic}
                       onChange={(e) => setFormData({ ...formData, topic: e.target.value })}
-                      className="w-full p-3 rounded-xl border border-slate-300 focus:outline-none focus:ring-2 focus:ring-blue-600 bg-slate-50/50"
+                      className="w-full p-3 rounded-xl border border-[#E2E8F0] focus:outline-none focus:ring-2 focus:ring-[#F18F2C] bg-[#FCFCFE] text-[#0F1833]"
                     >
                       <option value="sales">Enterprise Plan &amp; Volume Licensing</option>
                       <option value="erp">Custom ERP / WMS Data Connectors</option>
@@ -420,26 +420,26 @@ export default function ContactPage() {
                 </div>
 
                 <div className="space-y-1.5">
-                  <label className="font-bold text-slate-700">How can we assist you? *</label>
+                  <label className="font-bold text-[#0F1833]">How can we assist you? *</label>
                   <textarea
                     rows={4}
                     required
                     placeholder="Tell us about your current transactional volume, ERP/WMS stack, or specific ML demand forecasting objectives..."
                     value={formData.message}
                     onChange={(e) => setFormData({ ...formData, message: e.target.value })}
-                    className="w-full p-3 rounded-xl border border-slate-300 focus:outline-none focus:ring-2 focus:ring-blue-600 bg-slate-50/50"
+                    className="w-full p-3 rounded-xl border border-[#E2E8F0] focus:outline-none focus:ring-2 focus:ring-[#F18F2C] bg-[#FCFCFE] text-[#0F1833]"
                   />
                 </div>
 
                 <button
                   type="submit"
-                  className="w-full py-3.5 bg-blue-600 hover:bg-blue-700 text-white font-bold text-xs rounded-xl shadow-md transition-all flex items-center justify-center gap-2 group"
+                  className="w-full py-3.5 bg-[#191D38] hover:bg-[#121528] text-white font-bold text-xs rounded-xl shadow-md transition-all flex items-center justify-center gap-2 group"
                 >
                   <span>Submit Inquiry to Principal Architect</span>
                   <Send className="w-3.5 h-3.5 transition-transform group-hover:translate-x-0.5" />
                 </button>
 
-                <p className="text-[11px] text-slate-400 text-center">
+                <p className="text-[11px] text-[#64748B] text-center">
                   Protected by 256-bit encryption. Strict NDA guaranteed under our Privacy Policy.
                 </p>
               </form>
@@ -448,50 +448,50 @@ export default function ContactPage() {
 
           {/* Right: Direct Channels & SLA Escalations */}
           <div className="lg:col-span-5 space-y-6">
-            <div className="bg-white p-6 sm:p-8 rounded-3xl border border-slate-200 shadow-sm space-y-4">
-              <h3 className="text-xs font-bold text-slate-900 uppercase tracking-wider flex items-center gap-2">
-                <Building className="w-4 h-4 text-blue-600" />
+            <div className="bg-white p-6 sm:p-8 rounded-3xl border border-[#E2E8F0] shadow-sm space-y-4">
+              <h3 className="text-xs font-bold text-[#0F1833] uppercase tracking-wider flex items-center gap-2">
+                <Building className="w-4 h-4 text-[#D17012]" />
                 <span>Direct Executive Channels</span>
               </h3>
-              <ul className="space-y-3 text-xs text-slate-700">
-                <li className="flex items-start gap-3 p-3.5 bg-slate-50 rounded-2xl border border-slate-100">
-                  <Mail className="w-4 h-4 text-blue-600 shrink-0 mt-0.5" />
+              <ul className="space-y-3 text-xs text-[#475569]">
+                <li className="flex items-start gap-3 p-3.5 bg-[#FCFCFE] rounded-2xl border border-[#E2E8F0]">
+                  <Mail className="w-4 h-4 text-[#D17012] shrink-0 mt-0.5" />
                   <div>
-                    <span className="font-bold text-slate-900 block">Enterprise Sales &amp; Quotes</span>
-                    <a href="mailto:sales@marginpilot.ai" className="text-blue-600 font-semibold hover:underline">
+                    <span className="font-bold text-[#0F1833] block">Enterprise Sales &amp; Quotes</span>
+                    <a href="mailto:sales@marginpilot.ai" className="text-[#D17012] font-semibold hover:underline">
                       sales@marginpilot.ai
                     </a>
-                    <span className="text-[11px] text-slate-400 block mt-0.5">Average response &lt; 2 hours</span>
+                    <span className="text-[11px] text-[#64748B] block mt-0.5">Average response &lt; 2 hours</span>
                   </div>
                 </li>
 
-                <li className="flex items-start gap-3 p-3.5 bg-slate-50 rounded-2xl border border-slate-100">
-                  <Clock className="w-4 h-4 text-emerald-600 shrink-0 mt-0.5" />
+                <li className="flex items-start gap-3 p-3.5 bg-[#FCFCFE] rounded-2xl border border-[#E2E8F0]">
+                  <Clock className="w-4 h-4 text-[#008C45] shrink-0 mt-0.5" />
                   <div>
-                    <span className="font-bold text-slate-900 block">Technical Support (24/7/365)</span>
-                    <a href="mailto:support@marginpilot.ai" className="text-blue-600 font-semibold hover:underline">
+                    <span className="font-bold text-[#0F1833] block">Technical Support (24/7/365)</span>
+                    <a href="mailto:support@marginpilot.ai" className="text-[#D17012] font-semibold hover:underline">
                       support@marginpilot.ai
                     </a>
-                    <span className="text-[11px] text-slate-400 block mt-0.5">P1 Critical Incident SLA &lt; 1 hour</span>
+                    <span className="text-[11px] text-[#64748B] block mt-0.5">P1 Critical Incident SLA &lt; 1 hour</span>
                   </div>
                 </li>
 
-                <li className="flex items-start gap-3 p-3.5 bg-slate-50 rounded-2xl border border-slate-100">
-                  <ShieldCheck className="w-4 h-4 text-purple-600 shrink-0 mt-0.5" />
+                <li className="flex items-start gap-3 p-3.5 bg-[#FCFCFE] rounded-2xl border border-[#E2E8F0]">
+                  <ShieldCheck className="w-4 h-4 text-[#191D38] shrink-0 mt-0.5" />
                   <div>
-                    <span className="font-bold text-slate-900 block">Security, DPA &amp; Compliance</span>
-                    <a href="mailto:security@marginpilot.ai" className="text-blue-600 font-semibold hover:underline">
+                    <span className="font-bold text-[#0F1833] block">Security, DPA &amp; Compliance</span>
+                    <a href="mailto:security@marginpilot.ai" className="text-[#D17012] font-semibold hover:underline">
                       security@marginpilot.ai
                     </a>
-                    <span className="text-[11px] text-slate-400 block mt-0.5">SOC 2 Type II audit report requests</span>
+                    <span className="text-[11px] text-[#64748B] block mt-0.5">SOC 2 Type II audit report requests</span>
                   </div>
                 </li>
 
-                <li className="flex items-start gap-3 p-3.5 bg-slate-50 rounded-2xl border border-slate-100">
-                  <Globe2 className="w-4 h-4 text-amber-600 shrink-0 mt-0.5" />
+                <li className="flex items-start gap-3 p-3.5 bg-[#FCFCFE] rounded-2xl border border-[#E2E8F0]">
+                  <Globe2 className="w-4 h-4 text-[#D97706] shrink-0 mt-0.5" />
                   <div>
-                    <span className="font-bold text-slate-900 block">Media &amp; Academic Partnerships</span>
-                    <a href="mailto:press@marginpilot.ai" className="text-blue-600 font-semibold hover:underline">
+                    <span className="font-bold text-[#0F1833] block">Media &amp; Academic Partnerships</span>
+                    <a href="mailto:press@marginpilot.ai" className="text-[#D17012] font-semibold hover:underline">
                       press@marginpilot.ai
                     </a>
                   </div>
@@ -500,29 +500,29 @@ export default function ContactPage() {
             </div>
 
             {/* Trust Badges */}
-            <div className="bg-slate-900 text-white p-6 sm:p-8 rounded-3xl space-y-4 shadow-md">
+            <div className="bg-[#0F1833] text-white p-6 sm:p-8 rounded-3xl space-y-4 shadow-md border border-white/10">
               <h4 className="text-sm font-bold text-white flex items-center gap-2">
-                <BadgeCheck className="w-4 h-4 text-emerald-400" />
+                <BadgeCheck className="w-4 h-4 text-[#008C45]" />
                 <span>Enterprise Assurances &amp; Guarantees</span>
               </h4>
               <div className="space-y-2.5 text-xs text-slate-300">
                 <div className="flex items-start gap-2">
-                  <Check className="w-4 h-4 text-emerald-400 shrink-0 mt-0.5" />
+                  <Check className="w-4 h-4 text-[#008C45] shrink-0 mt-0.5" />
                   <span><strong>30-Day Money-Back Guarantee:</strong> 100% refund processed within 15 business days if ROI is not verified.</span>
                 </div>
                 <div className="flex items-start gap-2">
-                  <Check className="w-4 h-4 text-emerald-400 shrink-0 mt-0.5" />
+                  <Check className="w-4 h-4 text-[#008C45] shrink-0 mt-0.5" />
                   <span><strong>Zero AI Training:</strong> Your private financial ledger is never used to train public LLM models.</span>
                 </div>
                 <div className="flex items-start gap-2">
-                  <Check className="w-4 h-4 text-emerald-400 shrink-0 mt-0.5" />
+                  <Check className="w-4 h-4 text-[#008C45] shrink-0 mt-0.5" />
                   <span><strong>99.99% Uptime SLA:</strong> Monitored live across 8 global edge points of presence.</span>
                 </div>
               </div>
               <div className="pt-2">
                 <Link
                   href="/refund"
-                  className="text-xs text-blue-400 hover:text-blue-300 font-bold underline underline-offset-2 flex items-center gap-1"
+                  className="text-xs text-[#F18F2C] hover:text-white font-bold underline underline-offset-2 flex items-center gap-1"
                 >
                   <span>Review Transparent Refund Policy</span>
                   <ArrowRight className="w-3.5 h-3.5" />

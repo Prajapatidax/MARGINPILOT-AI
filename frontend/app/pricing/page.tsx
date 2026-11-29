@@ -82,7 +82,7 @@ export default function PricingPage() {
       cta: "Start 14-Day Free Trial",
       href: `/register?plan=starter&currency=${selectedCurrency.code}`,
       highlighted: false,
-      tierBadgeColor: "bg-slate-100 text-slate-800 border-slate-200",
+      tierBadgeColor: "bg-[#FCFCFE] text-[#0F1833] border-[#E2E8F0]",
     },
     {
       id: "growth",
@@ -114,7 +114,7 @@ export default function PricingPage() {
       cta: "Start 14-Day Free Trial",
       href: `/register?plan=growth&currency=${selectedCurrency.code}`,
       highlighted: true,
-      tierBadgeColor: "bg-blue-600 text-white border-blue-600",
+      tierBadgeColor: "bg-[#F18F2C] text-white border-[#F18F2C]",
     },
     {
       id: "enterprise",
@@ -143,7 +143,7 @@ export default function PricingPage() {
       cta: "Contact Enterprise Sales",
       href: `/contact?type=enterprise&currency=${selectedCurrency.code}`,
       highlighted: false,
-      tierBadgeColor: "bg-slate-900 text-white border-slate-900",
+      tierBadgeColor: "bg-[#191D38] text-white border-[#191D38]",
     },
   ];
 
@@ -243,36 +243,36 @@ export default function PricingPage() {
   ];
 
   return (
-    <div className="min-h-screen bg-slate-50/50 text-slate-900 font-sans selection:bg-blue-600 selection:text-white flex flex-col">
+    <div className="min-h-screen bg-[#FCFCFE] text-[#0F1833] font-sans selection:bg-[#F18F2C] selection:text-white flex flex-col">
       <MarketingNavbar />
 
       {/* Hero Section */}
       <section className="relative pt-16 pb-12 px-6 max-w-7xl mx-auto w-full text-center space-y-6">
         {/* Ambient Top Glow */}
-        <div className="absolute top-0 left-1/2 -translate-x-1/2 w-full max-w-4xl h-72 bg-gradient-to-b from-blue-100/60 via-indigo-50/30 to-transparent blur-3xl pointer-events-none -z-10" />
+        <div className="absolute top-0 left-1/2 -translate-x-1/2 w-full max-w-4xl h-72 bg-gradient-to-b from-[#F18F2C]/10 via-[#191D38]/5 to-transparent blur-3xl pointer-events-none -z-10" />
 
-        <div className="inline-flex items-center gap-2 px-4 py-1.5 rounded-full bg-blue-50 border border-blue-200/80 text-blue-700 text-xs font-semibold shadow-xs">
-          <Sparkles className="w-3.5 h-3.5 text-blue-600 animate-pulse" />
+        <div className="inline-flex items-center gap-2 px-4 py-1.5 rounded-full bg-[#F18F2C]/10 border border-[#F18F2C]/20 text-[#D17012] text-xs font-semibold shadow-xs">
+          <Sparkles className="w-3.5 h-3.5 text-[#D17012] animate-pulse" />
           <span>Transparent Global Pricing • Zero Per-Seat Markups</span>
         </div>
 
-        <h1 className="text-4xl sm:text-5xl lg:text-6xl font-extrabold text-slate-900 tracking-tight max-w-4xl mx-auto leading-[1.12]">
+        <h1 className="text-4xl sm:text-5xl lg:text-6xl font-extrabold text-[#0F1833] tracking-tight max-w-4xl mx-auto leading-[1.12]">
           Predictable Pricing.{" "}
-          <span className="bg-gradient-to-r from-blue-600 via-indigo-600 to-blue-700 bg-clip-text text-transparent">
+          <span className="bg-gradient-to-r from-[#0F1833] via-[#191D38] to-[#D17012] bg-clip-text text-transparent">
             Exponential Profit.
           </span>
         </h1>
 
-        <p className="text-base sm:text-lg text-slate-600 max-w-2xl mx-auto leading-relaxed">
+        <p className="text-base sm:text-lg text-[#475569] max-w-2xl mx-auto leading-relaxed">
           Empower your retail, wholesale, or manufacturing enterprise with deep learning demand forecasts,
           automated profit simulators, and verified AI copilot at fair global pricing.
         </p>
 
         {/* Currency & Exchange Rate Bar */}
         <div className="pt-2 max-w-3xl mx-auto">
-          <div className="bg-white border border-slate-200/90 rounded-2xl p-4 shadow-sm flex flex-col sm:flex-row items-center justify-between gap-4">
-            <div className="flex items-center gap-2 text-xs font-semibold text-slate-700">
-              <Globe2 className="w-4 h-4 text-blue-600 shrink-0" />
+          <div className="bg-white border border-[#E2E8F0] rounded-2xl p-4 shadow-sm flex flex-col sm:flex-row items-center justify-between gap-4">
+            <div className="flex items-center gap-2 text-xs font-semibold text-[#0F1833]">
+              <Globe2 className="w-4 h-4 text-[#D17012] shrink-0" />
               <span>Currency &amp; Country:</span>
             </div>
 
@@ -284,8 +284,8 @@ export default function PricingPage() {
                   onClick={() => setSelectedCurrency(c)}
                   className={`px-3 py-1.5 rounded-full text-xs font-semibold flex items-center gap-1.5 transition-all ${
                     selectedCurrency.code === c.code
-                      ? "bg-blue-600 text-white shadow-sm ring-2 ring-blue-600/20"
-                      : "bg-slate-100/80 border border-slate-200 text-slate-700 hover:bg-slate-200/60"
+                      ? "bg-[#191D38] text-white shadow-sm ring-2 ring-[#191D38]/20"
+                      : "bg-[#FCFCFE] border border-[#E2E8F0] text-[#475569] hover:bg-slate-100"
                   }`}
                 >
                   <span>{c.flag}</span>
@@ -301,7 +301,7 @@ export default function PricingPage() {
                     const match = COUNTRIES.find((c) => c.code === e.target.value);
                     if (match) setSelectedCurrency(match);
                   }}
-                  className="px-3 py-1.5 bg-slate-50 border border-slate-200 rounded-full text-xs font-semibold text-slate-800 shadow-xs focus:outline-none focus:ring-2 focus:ring-blue-500 cursor-pointer"
+                  className="px-3 py-1.5 bg-[#FCFCFE] border border-[#E2E8F0] rounded-full text-xs font-semibold text-[#0F1833] shadow-xs focus:outline-none focus:ring-2 focus:ring-[#F18F2C] cursor-pointer"
                 >
                   {COUNTRIES.map((c) => (
                     <option key={c.code} value={c.code}>
@@ -314,8 +314,8 @@ export default function PricingPage() {
           </div>
 
           {/* Parity Transparency Caption */}
-          <div className="mt-2.5 flex items-center justify-center gap-2 text-[11px] text-slate-500">
-            <BadgeCheck className="w-3.5 h-3.5 text-emerald-600" />
+          <div className="mt-2.5 flex items-center justify-center gap-2 text-[11px] text-[#64748B]">
+            <BadgeCheck className="w-3.5 h-3.5 text-[#008C45]" />
             <span>
               <strong>Global Price Parity:</strong> 1 USD = {selectedCurrency.exchangeRate.toFixed(2)} {selectedCurrency.code} • Fair purchasing terms pegged to real-time market exchange rates.
             </span>
@@ -324,13 +324,13 @@ export default function PricingPage() {
 
         {/* Billing Cycle Switcher */}
         <div className="pt-4 flex items-center justify-center">
-          <div className="bg-white border border-slate-200 p-1 rounded-full shadow-xs inline-flex items-center gap-1">
+          <div className="bg-white border border-[#E2E8F0] p-1 rounded-full shadow-xs inline-flex items-center gap-1">
             <button
               onClick={() => setBillingCycle("monthly")}
               className={`px-5 py-2 rounded-full text-xs font-bold transition-all ${
                 billingCycle === "monthly"
-                  ? "bg-slate-900 text-white shadow-xs"
-                  : "text-slate-600 hover:text-slate-900"
+                  ? "bg-[#191D38] text-white shadow-xs"
+                  : "text-[#475569] hover:text-[#0F1833]"
               }`}
             >
               Monthly Billing
@@ -339,12 +339,12 @@ export default function PricingPage() {
               onClick={() => setBillingCycle("annual")}
               className={`px-5 py-2 rounded-full text-xs font-bold transition-all flex items-center gap-2 ${
                 billingCycle === "annual"
-                  ? "bg-blue-600 text-white shadow-xs"
-                  : "text-slate-600 hover:text-slate-900"
+                  ? "bg-[#191D38] text-white shadow-xs"
+                  : "text-[#475569] hover:text-[#0F1833]"
               }`}
             >
               <span>Annual Billing</span>
-              <span className="px-2 py-0.5 rounded-full bg-emerald-500 text-white text-[10px] font-extrabold uppercase tracking-wide">
+              <span className="px-2 py-0.5 rounded-full bg-[#008C45] text-white text-[10px] font-extrabold uppercase tracking-wide">
                 Save 20%
               </span>
             </button>
@@ -364,14 +364,14 @@ export default function PricingPage() {
                 key={plan.id}
                 className={`rounded-3xl p-8 flex flex-col justify-between transition-all duration-300 relative ${
                   plan.highlighted
-                    ? "bg-white border-2 border-blue-600 shadow-2xl ring-4 ring-blue-500/10 lg:-translate-y-2 z-10"
-                    : "bg-white border border-slate-200/90 shadow-md hover:shadow-xl hover:-translate-y-1"
+                    ? "bg-white border-2 border-[#F18F2C] shadow-xl ring-4 ring-[#F18F2C]/10 lg:-translate-y-2 z-10"
+                    : "bg-white border border-[#E2E8F0] shadow-sm hover:shadow-md hover:-translate-y-1"
                 }`}
               >
                 {/* Popular Badge */}
                 {plan.highlighted && (
-                  <div className="absolute -top-3.5 left-1/2 -translate-x-1/2 bg-gradient-to-r from-blue-600 to-indigo-600 text-white px-4 py-1 rounded-full text-[11px] font-bold uppercase tracking-wider shadow-md flex items-center gap-1.5">
-                    <Sparkles className="w-3 h-3 text-amber-300" />
+                  <div className="absolute -top-3.5 left-1/2 -translate-x-1/2 bg-[#F18F2C] text-white px-4 py-1 rounded-full text-[11px] font-bold uppercase tracking-wider shadow-md flex items-center gap-1.5">
+                    <Sparkles className="w-3 h-3 text-white" />
                     <span>Most Popular &amp; Best Value</span>
                   </div>
                 )}
@@ -379,42 +379,42 @@ export default function PricingPage() {
                 <div>
                   {/* Card Header */}
                   <div className="flex items-center justify-between mb-3">
-                    <h3 className="text-2xl font-black text-slate-900 tracking-tight">{plan.name}</h3>
+                    <h3 className="text-2xl font-black text-[#0F1833] tracking-tight">{plan.name}</h3>
                     <span className={`px-2.5 py-1 rounded-full text-[11px] font-bold border ${plan.tierBadgeColor}`}>
                       {plan.badge}
                     </span>
                   </div>
 
-                  <p className="text-xs text-slate-600 min-h-[44px] leading-relaxed">
+                  <p className="text-xs text-[#475569] min-h-[44px] leading-relaxed">
                     {plan.tagline}
                   </p>
 
                   {/* Price Box */}
-                  <div className="my-6 p-4 rounded-2xl bg-slate-50 border border-slate-100">
+                  <div className="my-6 p-4 rounded-2xl bg-[#FCFCFE] border border-[#E2E8F0]">
                     <div className="flex items-baseline gap-1.5 flex-wrap">
-                      <span className="text-3xl sm:text-4xl lg:text-5xl font-black text-slate-900 tracking-tight">
+                      <span className="text-3xl sm:text-4xl lg:text-5xl font-black text-[#0F1833] tracking-tight">
                         {priceFormatted}
                       </span>
-                      <span className="text-slate-500 text-xs font-semibold">/ month</span>
+                      <span className="text-[#64748B] text-xs font-semibold">/ month</span>
                     </div>
 
-                    <div className="mt-2 pt-2 border-t border-slate-200/60 flex items-center justify-between text-[11px]">
-                      <span className="text-slate-500 font-medium">
+                    <div className="mt-2 pt-2 border-t border-[#E2E8F0] flex items-center justify-between text-[11px]">
+                      <span className="text-[#64748B] font-medium">
                         {billingCycle === "annual" ? `Billed annually (${annualBilled}/yr)` : "Billed monthly"}
                       </span>
-                      <span className="font-bold text-blue-600">
+                      <span className="font-bold text-[#D17012]">
                         {selectedCurrency.flag} {selectedCurrency.code}
                       </span>
                     </div>
 
                     {/* Generous Entitlements Strip */}
-                    <div className="mt-3 pt-2.5 border-t border-slate-200/60 grid grid-cols-2 gap-2 text-[11px]">
-                      <div className="flex items-center gap-1.5 text-slate-700 font-semibold">
-                        <Users className="w-3.5 h-3.5 text-blue-600 shrink-0" />
+                    <div className="mt-3 pt-2.5 border-t border-[#E2E8F0] grid grid-cols-2 gap-2 text-[11px]">
+                      <div className="flex items-center gap-1.5 text-[#475569] font-semibold">
+                        <Users className="w-3.5 h-3.5 text-[#D17012] shrink-0" />
                         <span>{plan.seats}</span>
                       </div>
-                      <div className="flex items-center gap-1.5 text-slate-700 font-semibold">
-                        <Zap className="w-3.5 h-3.5 text-amber-600 shrink-0" />
+                      <div className="flex items-center gap-1.5 text-[#475569] font-semibold">
+                        <Zap className="w-3.5 h-3.5 text-[#D97706] shrink-0" />
                         <span>{plan.volume}</span>
                       </div>
                     </div>
@@ -422,14 +422,14 @@ export default function PricingPage() {
 
                   {/* Features List */}
                   <div className="space-y-3.5 pb-8">
-                    <span className="text-xs font-bold text-slate-900 uppercase tracking-wider block">
+                    <span className="text-xs font-bold text-[#0F1833] uppercase tracking-wider block">
                       Core Capabilities Included:
                     </span>
-                    <ul className="space-y-2.5 text-xs text-slate-700">
+                    <ul className="space-y-2.5 text-xs text-[#475569]">
                       {plan.features.map((feat, idx) => (
                         <li key={idx} className="flex items-start gap-2.5">
-                          <CheckCircle2 className="w-4 h-4 text-emerald-600 shrink-0 mt-0.5" />
-                          <span className={feat.startsWith("Everything in") ? "font-bold text-blue-700" : ""}>
+                          <CheckCircle2 className="w-4 h-4 text-[#008C45] shrink-0 mt-0.5" />
+                          <span className={feat.startsWith("Everything in") ? "font-bold text-[#D17012]" : ""}>
                             {feat}
                           </span>
                         </li>
@@ -437,11 +437,11 @@ export default function PricingPage() {
                     </ul>
 
                     {plan.notIncluded.length > 0 && (
-                      <div className="pt-3 border-t border-slate-100">
-                        <ul className="space-y-2 text-xs text-slate-400">
+                      <div className="pt-3 border-t border-[#E2E8F0]">
+                        <ul className="space-y-2 text-xs text-[#94A3B8]">
                           {plan.notIncluded.map((feat, idx) => (
                             <li key={idx} className="flex items-start gap-2.5 line-through">
-                              <Minus className="w-3.5 h-3.5 text-slate-300 shrink-0 mt-0.5" />
+                              <Minus className="w-3.5 h-3.5 text-[#CBD5E1] shrink-0 mt-0.5" />
                               <span>{feat}</span>
                             </li>
                           ))}
@@ -452,22 +452,20 @@ export default function PricingPage() {
                 </div>
 
                 {/* Card CTA */}
-                <div className="pt-4 border-t border-slate-100">
+                <div className="pt-4 border-t border-[#E2E8F0]">
                   <Link
                     href={plan.href}
                     className={`w-full py-3.5 rounded-xl font-bold text-xs text-center transition-all flex items-center justify-center gap-2 group ${
                       plan.highlighted
-                        ? "bg-blue-600 hover:bg-blue-700 text-white shadow-lg shadow-blue-600/20 hover:shadow-blue-600/30"
-                        : plan.id === "enterprise"
-                        ? "bg-slate-900 hover:bg-black text-white shadow-md"
-                        : "bg-slate-100 hover:bg-slate-200 text-slate-900"
+                        ? "bg-[#F18F2C] hover:bg-[#D17012] text-white shadow-md"
+                        : "bg-[#191D38] hover:bg-[#121528] text-white shadow-xs"
                     }`}
                   >
                     <span>{plan.cta}</span>
                     <ArrowRight className="w-4 h-4 transition-transform group-hover:translate-x-1" />
                   </Link>
 
-                  <div className="mt-2.5 text-center text-[11px] text-slate-500">
+                  <div className="mt-2.5 text-center text-[11px] text-[#64748B]">
                     {plan.id === "enterprise" ? "Custom SLA & Volume Pricing" : "14-day free trial • No credit card required"}
                   </div>
                 </div>
@@ -479,14 +477,14 @@ export default function PricingPage() {
 
       {/* Trust & Guarantee Banner */}
       <section className="pb-16 px-6 max-w-7xl mx-auto w-full">
-        <div className="bg-gradient-to-r from-blue-900 via-indigo-950 to-slate-900 rounded-3xl p-8 sm:p-10 text-white shadow-xl relative overflow-hidden">
+        <div className="bg-[#0F1833] rounded-3xl p-8 sm:p-10 text-white shadow-xl relative overflow-hidden border border-white/10">
           {/* Subtle decorative circles */}
-          <div className="absolute -right-20 -bottom-20 w-80 h-80 rounded-full bg-blue-500/10 blur-2xl pointer-events-none" />
+          <div className="absolute -right-20 -bottom-20 w-80 h-80 rounded-full bg-[#F18F2C]/10 blur-2xl pointer-events-none" />
 
           <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-8 relative z-10">
             {/* Guarantee 1: 30-Day Money Back */}
             <div className="space-y-2">
-              <div className="w-10 h-10 rounded-xl bg-emerald-500/20 border border-emerald-400/30 flex items-center justify-center text-emerald-400">
+              <div className="w-10 h-10 rounded-xl bg-[#008C45]/20 border border-[#008C45]/30 flex items-center justify-center text-[#008C45]">
                 <ShieldCheck className="w-5 h-5" />
               </div>
               <h4 className="text-sm font-bold text-white flex items-center gap-1.5">
@@ -495,7 +493,7 @@ export default function PricingPage() {
               <p className="text-xs text-slate-300 leading-relaxed">
                 Test MarginPilot AI risk-free. If you don&apos;t experience immediate margin lift, request a full refund within 30 days — processed in 15 business days.
               </p>
-              <Link href="/refund" className="inline-flex items-center gap-1 text-[11px] text-emerald-400 hover:text-emerald-300 font-semibold underline underline-offset-2">
+              <Link href="/refund" className="inline-flex items-center gap-1 text-[11px] text-[#008C45] hover:underline font-semibold underline-offset-2">
                 <span>Read Refund Policy</span>
                 <ArrowRight className="w-3 h-3" />
               </Link>
@@ -503,41 +501,41 @@ export default function PricingPage() {
 
             {/* Guarantee 2: Zero AI Training */}
             <div className="space-y-2">
-              <div className="w-10 h-10 rounded-xl bg-blue-500/20 border border-blue-400/30 flex items-center justify-center text-blue-400">
+              <div className="w-10 h-10 rounded-xl bg-[#F18F2C]/20 border border-[#F18F2C]/30 flex items-center justify-center text-[#F18F2C]">
                 <Lock className="w-5 h-5" />
               </div>
               <h4 className="text-sm font-bold text-white">Zero Public AI Training</h4>
               <p className="text-xs text-slate-300 leading-relaxed">
                 Your financial books, supplier contracts, and transaction records are isolated inside dedicated database containers and are never used to train public LLMs.
               </p>
-              <span className="text-[11px] text-blue-300 font-semibold">Strict Tenant Isolation</span>
+              <span className="text-[11px] text-[#F18F2C] font-semibold">Strict Tenant Isolation</span>
             </div>
 
             {/* Guarantee 3: 99.99% Uptime SLA */}
             <div className="space-y-2">
-              <div className="w-10 h-10 rounded-xl bg-indigo-500/20 border border-indigo-400/30 flex items-center justify-center text-indigo-400">
+              <div className="w-10 h-10 rounded-xl bg-[#D97706]/20 border border-[#D97706]/30 flex items-center justify-center text-[#D97706]">
                 <Zap className="w-5 h-5" />
               </div>
               <h4 className="text-sm font-bold text-white">99.99% Uptime SLA</h4>
               <p className="text-xs text-slate-300 leading-relaxed">
                 Engineered with high-availability Neon PostgreSQL serverless clusters and Upstash Redis redundancy for sub-second business insights.
               </p>
-              <Link href="/status" className="inline-flex items-center gap-1 text-[11px] text-indigo-300 hover:text-indigo-200 font-semibold">
-                <span className="w-1.5 h-1.5 rounded-full bg-emerald-400 animate-pulse" />
+              <Link href="/status" className="inline-flex items-center gap-1 text-[11px] text-[#D97706] hover:text-[#F18F2C] font-semibold">
+                <span className="w-1.5 h-1.5 rounded-full bg-[#008C45] animate-pulse" />
                 <span>Check Live Status</span>
               </Link>
             </div>
 
             {/* Guarantee 4: Instant Parity */}
             <div className="space-y-2">
-              <div className="w-10 h-10 rounded-xl bg-amber-500/20 border border-amber-400/30 flex items-center justify-center text-amber-400">
+              <div className="w-10 h-10 rounded-xl bg-indigo-500/20 border border-indigo-400/30 flex items-center justify-center text-indigo-400">
                 <Globe2 className="w-5 h-5" />
               </div>
               <h4 className="text-sm font-bold text-white">Fair Global FX Parity</h4>
               <p className="text-xs text-slate-300 leading-relaxed">
                 Transparent localized pricing across 12 economies with real-time fair market exchange rates. Zero international markup.
               </p>
-              <span className="text-[11px] text-amber-300 font-semibold">12 Currencies Supported</span>
+              <span className="text-[11px] text-indigo-300 font-semibold">12 Currencies Supported</span>
             </div>
           </div>
         </div>
@@ -545,89 +543,89 @@ export default function PricingPage() {
 
       {/* Customer Social Proof / ROI Quote */}
       <section className="pb-16 px-6 max-w-5xl mx-auto w-full">
-        <div className="bg-white border border-slate-200 rounded-3xl p-8 sm:p-10 shadow-sm flex flex-col md:flex-row items-center gap-8">
+        <div className="bg-white border border-[#E2E8F0] rounded-3xl p-8 sm:p-10 shadow-sm flex flex-col md:flex-row items-center gap-8">
           <div className="shrink-0 text-center md:text-left">
-            <div className="w-20 h-20 rounded-2xl overflow-hidden mx-auto md:mx-0 border-2 border-blue-600/20 shadow-md">
+            <div className="w-20 h-20 rounded-2xl overflow-hidden mx-auto md:mx-0 border-2 border-[#F18F2C]/30 shadow-md">
               <img
                 src="/images/rajesh-mehta.jpg"
                 alt="Rajesh Mehta"
                 className="w-full h-full object-cover"
               />
             </div>
-            <h5 className="font-bold text-slate-900 text-sm mt-3">Rajesh Mehta</h5>
-            <p className="text-xs text-slate-500">CEO, ABC Manufacturing</p>
-            <span className="inline-block mt-1 px-2 py-0.5 rounded-full bg-blue-50 text-blue-700 text-[10px] font-bold">
+            <h5 className="font-bold text-[#0F1833] text-sm mt-3">Rajesh Mehta</h5>
+            <p className="text-xs text-[#64748B]">CEO, ABC Manufacturing</p>
+            <span className="inline-block mt-1 px-2 py-0.5 rounded-full bg-[#F18F2C]/10 text-[#D17012] text-[10px] font-bold">
               Annual Growth Plan Customer
             </span>
           </div>
 
           <div className="space-y-3 text-center md:text-left">
-            <div className="flex items-center justify-center md:justify-start gap-1 text-amber-400">
+            <div className="flex items-center justify-center md:justify-start gap-1 text-[#F18F2C]">
               {Array.from({ length: 5 }).map((_, i) => (
-                <Award key={i} className="w-4 h-4 fill-amber-400 text-amber-400" />
+                <Award key={i} className="w-4 h-4 fill-[#F18F2C] text-[#F18F2C]" />
               ))}
             </div>
-            <p className="text-base sm:text-lg font-medium text-slate-800 italic leading-relaxed">
+            <p className="text-base sm:text-lg font-medium text-[#475569] italic leading-relaxed">
               &ldquo;MarginPilot AI identified ₹14.2 Lakhs in unbilled wholesale freight and negative-margin SKU bundles within our first 3 weeks. The platform paid for its entire annual subscription before our first month ended.&rdquo;
             </p>
-            <div className="flex items-center justify-center md:justify-start gap-6 pt-2 text-xs font-bold text-slate-600">
-              <span className="text-emerald-600">✓ +30% Net Profitability</span>
-              <span className="text-blue-600">✓ -40% Stock Waste</span>
-              <span className="text-indigo-600">✓ 18-Day Full ROI Payback</span>
+            <div className="flex items-center justify-center md:justify-start gap-6 pt-2 text-xs font-bold text-[#475569]">
+              <span className="text-[#008C45]">✓ +30% Net Profitability</span>
+              <span className="text-[#D17012]">✓ -40% Stock Waste</span>
+              <span className="text-[#191D38]">✓ 18-Day Full ROI Payback</span>
             </div>
           </div>
         </div>
       </section>
 
       {/* Comprehensive Feature Comparison Matrix */}
-      <section className="py-16 px-6 max-w-7xl mx-auto w-full border-t border-slate-200">
+      <section className="py-16 px-6 max-w-7xl mx-auto w-full border-t border-[#E2E8F0]">
         <div className="text-center space-y-3 mb-12">
-          <div className="inline-flex items-center gap-2 px-3 py-1 rounded-full bg-slate-100 text-slate-800 text-xs font-semibold">
-            <Layers className="w-3.5 h-3.5 text-blue-600" />
+          <div className="inline-flex items-center gap-2 px-3 py-1 rounded-full bg-[#F18F2C]/10 text-[#D17012] border border-[#F18F2C]/20 text-xs font-semibold">
+            <Layers className="w-3.5 h-3.5 text-[#D17012]" />
             <span>Side-by-Side Deep Dive</span>
           </div>
-          <h2 className="text-3xl sm:text-4xl font-black text-slate-900 tracking-tight">
+          <h2 className="text-3xl sm:text-4xl font-black text-[#0F1833] tracking-tight">
             Compare All Features &amp; Technical Capabilities
           </h2>
-          <p className="text-sm text-slate-600 max-w-2xl mx-auto">
+          <p className="text-sm text-[#475569] max-w-2xl mx-auto">
             Detailed breakdown of algorithms, data infrastructure, compliance levels, and customer support across each tier.
           </p>
         </div>
 
         {/* Comparison Table */}
-        <div className="overflow-x-auto bg-white border border-slate-200 rounded-3xl shadow-sm">
+        <div className="overflow-x-auto bg-white border border-[#E2E8F0] rounded-3xl shadow-sm">
           <table className="w-full text-left border-collapse min-w-[760px]">
             {/* Sticky Table Header */}
             <thead>
-              <tr className="border-b border-slate-200 bg-slate-50/90 text-xs font-bold uppercase tracking-wider text-slate-600">
+              <tr className="border-b border-[#E2E8F0] bg-[#FCFCFE] text-xs font-bold uppercase tracking-wider text-[#64748B]">
                 <th className="py-5 px-6 w-2/5">Capability / Specification</th>
                 <th className="py-5 px-6 text-center w-1/5">
-                  <div className="font-extrabold text-slate-900 text-sm">Starter</div>
-                  <div className="text-[11px] text-slate-500 font-normal">{getPrice(199, 159)}/mo</div>
+                  <div className="font-extrabold text-[#0F1833] text-sm">Starter</div>
+                  <div className="text-[11px] text-[#64748B] font-normal">{getPrice(199, 159)}/mo</div>
                 </th>
-                <th className="py-5 px-6 text-center w-1/5 bg-blue-50/60 border-x border-blue-100">
-                  <div className="font-extrabold text-blue-700 text-sm flex items-center justify-center gap-1">
+                <th className="py-5 px-6 text-center w-1/5 bg-[#F18F2C]/5 border-x border-[#F18F2C]/20">
+                  <div className="font-extrabold text-[#D17012] text-sm flex items-center justify-center gap-1">
                     <span>Growth</span>
-                    <Sparkles className="w-3 h-3 text-amber-500" />
+                    <Sparkles className="w-3 h-3 text-[#F18F2C]" />
                   </div>
-                  <div className="text-[11px] text-blue-600 font-normal">{getPrice(499, 399)}/mo</div>
+                  <div className="text-[11px] text-[#D17012] font-normal">{getPrice(499, 399)}/mo</div>
                 </th>
                 <th className="py-5 px-6 text-center w-1/5">
-                  <div className="font-extrabold text-slate-900 text-sm">Enterprise</div>
-                  <div className="text-[11px] text-slate-500 font-normal">{getPrice(1299, 1099)}/mo</div>
+                  <div className="font-extrabold text-[#0F1833] text-sm">Enterprise</div>
+                  <div className="text-[11px] text-[#64748B] font-normal">{getPrice(1299, 1099)}/mo</div>
                 </th>
               </tr>
             </thead>
 
             {/* Grouped Rows by Category */}
-            <tbody className="divide-y divide-slate-100 text-xs text-slate-700">
+            <tbody className="divide-y divide-[#E2E8F0] text-xs text-[#475569]">
               {comparisonCategories.map((group, gIdx) => (
                 <React.Fragment key={gIdx}>
                   {/* Category Section Header */}
-                  <tr className="bg-slate-100/70 border-y border-slate-200/80">
-                    <td colSpan={4} className="py-3 px-6 font-black text-slate-900 uppercase tracking-wider text-[11px]">
+                  <tr className="bg-[#FCFCFE] border-y border-[#E2E8F0]">
+                    <td colSpan={4} className="py-3 px-6 font-black text-[#0F1833] uppercase tracking-wider text-[11px]">
                       <div className="flex items-center gap-2">
-                        <group.icon className="w-4 h-4 text-blue-600" />
+                        <group.icon className="w-4 h-4 text-[#D17012]" />
                         <span>{group.category}</span>
                       </div>
                     </td>
@@ -635,42 +633,42 @@ export default function PricingPage() {
 
                   {/* Category Rows */}
                   {group.rows.map((row, rIdx) => (
-                    <tr key={rIdx} className="hover:bg-slate-50/80 transition-colors">
+                    <tr key={rIdx} className="hover:bg-[#FCFCFE] transition-colors">
                       <td className="py-3.5 px-6">
-                        <div className="font-bold text-slate-900 text-xs">{row.name}</div>
-                        {row.note && <div className="text-[11px] text-slate-500 mt-0.5">{row.note}</div>}
+                        <div className="font-bold text-[#0F1833] text-xs">{row.name}</div>
+                        {row.note && <div className="text-[11px] text-[#64748B] mt-0.5">{row.note}</div>}
                       </td>
 
                       {/* Starter Column */}
                       <td className="py-3.5 px-6 text-center">
                         {row.starter === true ? (
-                          <CheckCircle2 className="w-4 h-4 text-emerald-600 mx-auto" />
+                          <CheckCircle2 className="w-4 h-4 text-[#008C45] mx-auto" />
                         ) : row.starter === false ? (
-                          <span className="text-slate-300 font-bold">—</span>
+                          <span className="text-[#CBD5E1] font-bold">—</span>
                         ) : (
-                          <span className="font-bold text-slate-700">{row.starter}</span>
+                          <span className="font-bold text-[#475569]">{row.starter}</span>
                         )}
                       </td>
 
                       {/* Growth Column (Highlighted) */}
-                      <td className="py-3.5 px-6 text-center bg-blue-50/30 border-x border-blue-100">
+                      <td className="py-3.5 px-6 text-center bg-[#F18F2C]/5 border-x border-[#F18F2C]/20">
                         {row.growth === true ? (
-                          <CheckCircle2 className="w-4 h-4 text-blue-600 mx-auto" />
+                          <CheckCircle2 className="w-4 h-4 text-[#D17012] mx-auto" />
                         ) : row.growth === false ? (
-                          <span className="text-slate-300 font-bold">—</span>
+                          <span className="text-[#CBD5E1] font-bold">—</span>
                         ) : (
-                          <span className="font-bold text-blue-700">{row.growth}</span>
+                          <span className="font-bold text-[#D17012]">{row.growth}</span>
                         )}
                       </td>
 
                       {/* Enterprise Column */}
                       <td className="py-3.5 px-6 text-center">
                         {row.enterprise === true ? (
-                          <CheckCircle2 className="w-4 h-4 text-emerald-600 mx-auto" />
+                          <CheckCircle2 className="w-4 h-4 text-[#008C45] mx-auto" />
                         ) : row.enterprise === false ? (
-                          <span className="text-slate-300 font-bold">—</span>
+                          <span className="text-[#CBD5E1] font-bold">—</span>
                         ) : (
-                          <span className="font-bold text-slate-900">{row.enterprise}</span>
+                          <span className="font-bold text-[#0F1833]">{row.enterprise}</span>
                         )}
                       </td>
                     </tr>
@@ -681,22 +679,22 @@ export default function PricingPage() {
 
             {/* Table Footer with CTAs */}
             <tfoot>
-              <tr className="border-t border-slate-200 bg-slate-50/50">
-                <td className="py-5 px-6 text-xs text-slate-500">
+              <tr className="border-t border-[#E2E8F0] bg-[#FCFCFE]">
+                <td className="py-5 px-6 text-xs text-[#64748B]">
                   Need a custom contract or tailored data connector?
                 </td>
                 <td className="py-5 px-6 text-center">
                   <Link
                     href={`/register?plan=starter&currency=${selectedCurrency.code}`}
-                    className="px-4 py-2 rounded-lg bg-slate-200 hover:bg-slate-300 text-slate-900 text-xs font-bold inline-block transition-colors"
+                    className="px-4 py-2 rounded-lg bg-[#191D38] hover:bg-[#121528] text-white text-xs font-bold inline-block transition-colors"
                   >
                     Select Starter
                   </Link>
                 </td>
-                <td className="py-5 px-6 text-center bg-blue-50/60 border-x border-blue-100">
+                <td className="py-5 px-6 text-center bg-[#F18F2C]/5 border-x border-[#F18F2C]/20">
                   <Link
                     href={`/register?plan=growth&currency=${selectedCurrency.code}`}
-                    className="px-4 py-2 rounded-lg bg-blue-600 hover:bg-blue-700 text-white text-xs font-bold inline-block shadow-sm transition-colors"
+                    className="px-4 py-2 rounded-lg bg-[#F18F2C] hover:bg-[#D17012] text-white text-xs font-bold inline-block shadow-sm transition-colors"
                   >
                     Select Growth
                   </Link>
@@ -704,7 +702,7 @@ export default function PricingPage() {
                 <td className="py-5 px-6 text-center">
                   <Link
                     href={`/contact?type=enterprise&currency=${selectedCurrency.code}`}
-                    className="px-4 py-2 rounded-lg bg-slate-900 hover:bg-black text-white text-xs font-bold inline-block transition-colors"
+                    className="px-4 py-2 rounded-lg bg-[#191D38] hover:bg-[#121528] text-white text-xs font-bold inline-block transition-colors"
                   >
                     Contact Enterprise
                   </Link>
@@ -716,16 +714,16 @@ export default function PricingPage() {
       </section>
 
       {/* Interactive FAQ Section */}
-      <section className="py-16 px-6 max-w-4xl mx-auto w-full border-t border-slate-200">
+      <section className="py-16 px-6 max-w-4xl mx-auto w-full border-t border-[#E2E8F0]">
         <div className="text-center space-y-3 mb-10">
-          <div className="inline-flex items-center gap-2 px-3 py-1 rounded-full bg-blue-50 text-blue-700 text-xs font-semibold">
-            <Info className="w-3.5 h-3.5" />
+          <div className="inline-flex items-center gap-2 px-3 py-1 rounded-full bg-[#F18F2C]/10 text-[#D17012] border border-[#F18F2C]/20 text-xs font-semibold">
+            <Info className="w-3.5 h-3.5 text-[#D17012]" />
             <span>Got Questions? We Have Answers</span>
           </div>
-          <h2 className="text-3xl font-extrabold text-slate-900 tracking-tight">
+          <h2 className="text-3xl font-extrabold text-[#0F1833] tracking-tight">
             Frequently Asked Questions
           </h2>
-          <p className="text-xs sm:text-sm text-slate-600">
+          <p className="text-xs sm:text-sm text-[#475569]">
             Everything you need to know about global currency parity, our 30-day guarantee, and team access.
           </p>
         </div>
@@ -736,21 +734,21 @@ export default function PricingPage() {
             return (
               <div
                 key={idx}
-                className="border border-slate-200 rounded-2xl overflow-hidden transition-all bg-white shadow-xs"
+                className="border border-[#E2E8F0] rounded-2xl overflow-hidden transition-all bg-white shadow-xs"
               >
                 <button
                   onClick={() => toggleFaq(idx)}
-                  className="w-full p-5 text-left flex items-center justify-between text-sm font-bold text-slate-900 hover:text-blue-600 transition-colors gap-4"
+                  className="w-full p-5 text-left flex items-center justify-between text-sm font-bold text-[#0F1833] hover:text-[#D17012] transition-colors gap-4"
                 >
                   <span>{faq.q}</span>
                   {isOpen ? (
-                    <ChevronUp className="w-4 h-4 text-blue-600 shrink-0" />
+                    <ChevronUp className="w-4 h-4 text-[#D17012] shrink-0" />
                   ) : (
-                    <ChevronDown className="w-4 h-4 text-slate-400 shrink-0" />
+                    <ChevronDown className="w-4 h-4 text-[#64748B] shrink-0" />
                   )}
                 </button>
                 {isOpen && (
-                  <div className="px-5 pb-5 text-xs text-slate-600 leading-relaxed border-t border-slate-100 pt-3">
+                  <div className="px-5 pb-5 text-xs text-[#475569] leading-relaxed border-t border-[#E2E8F0] pt-3">
                     {faq.a}
                   </div>
                 )}
@@ -761,17 +759,17 @@ export default function PricingPage() {
       </section>
 
       {/* Pre-Footer Enterprise Strip */}
-      <section className="bg-slate-900 text-white py-16 px-6 relative overflow-hidden">
+      <section className="bg-[#0F1833] text-white py-16 px-6 relative overflow-hidden border-t border-white/10">
         <div className="max-w-7xl mx-auto flex flex-col md:flex-row items-center justify-between gap-8 text-center md:text-left relative z-10">
           <div className="space-y-2 max-w-2xl">
-            <div className="inline-flex items-center gap-2 px-3 py-1 rounded-full bg-slate-800 text-slate-300 text-xs font-semibold">
-              <Building2 className="w-3.5 h-3.5 text-blue-400" />
+            <div className="inline-flex items-center gap-2 px-3 py-1 rounded-full bg-[#191D38] text-[#F18F2C] border border-[#F18F2C]/30 text-xs font-semibold">
+              <Building2 className="w-3.5 h-3.5 text-[#F18F2C]" />
               <span>Tailored Enterprise Solutions</span>
             </div>
             <h3 className="text-2xl sm:text-3xl font-black tracking-tight text-white">
               Need custom ERP pipelines or multi-currency corporate invoicing?
             </h3>
-            <p className="text-slate-400 text-xs sm:text-sm leading-relaxed">
+            <p className="text-slate-300 text-xs sm:text-sm leading-relaxed">
               We provide localized tax-compliant corporate invoicing (GST in India, VAT in Europe &amp; UK, Sales Tax in US) with dedicated solution architects and custom SLA agreements.
             </p>
           </div>
@@ -779,14 +777,14 @@ export default function PricingPage() {
           <div className="flex flex-col sm:flex-row items-center gap-3 shrink-0">
             <Link
               href={`/contact?type=enterprise&currency=${selectedCurrency.code}`}
-              className="w-full sm:w-auto px-6 py-3.5 bg-blue-600 hover:bg-blue-700 text-white text-xs font-bold rounded-xl shadow-lg transition-colors flex items-center justify-center gap-2"
+              className="w-full sm:w-auto px-6 py-3.5 bg-[#F18F2C] hover:bg-[#D17012] text-white text-xs font-bold rounded-xl shadow-lg transition-colors flex items-center justify-center gap-2"
             >
               <span>Speak with Solutions Architect</span>
               <ArrowRight className="w-4 h-4" />
             </Link>
             <Link
               href={`/register?plan=growth&currency=${selectedCurrency.code}`}
-              className="w-full sm:w-auto px-6 py-3.5 bg-slate-800 hover:bg-slate-700 text-white text-xs font-bold rounded-xl transition-colors text-center"
+              className="w-full sm:w-auto px-6 py-3.5 bg-transparent hover:bg-white/10 text-white text-xs font-bold rounded-xl border border-white/20 transition-colors text-center"
             >
               Start 14-Day Free Trial
             </Link>

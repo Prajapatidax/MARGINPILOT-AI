@@ -158,8 +158,8 @@ export default function RegisterPage() {
   };
 
   return (
-    <div className="min-h-screen bg-slate-50 flex items-center justify-center p-4 sm:p-6 selection:bg-blue-600 selection:text-white">
-      <div className="w-full max-w-2xl bg-white rounded-3xl border border-slate-200 shadow-xl p-8 sm:p-10 space-y-8">
+    <div className="min-h-screen bg-[#FCFCFE] flex items-center justify-center p-4 sm:p-6 selection:bg-[#F18F2C] selection:text-white">
+      <div className="w-full max-w-2xl bg-white rounded-3xl border border-[#E2E8F0] shadow-xl p-8 sm:p-10 space-y-8">
         {/* Brand Header */}
         <div className="text-center space-y-3">
           <Link href="/" className="inline-flex items-center justify-center transition-opacity hover:opacity-95">
@@ -169,10 +169,10 @@ export default function RegisterPage() {
               className="h-10 sm:h-12 w-auto object-contain mx-auto"
             />
           </Link>
-          <h1 className="text-2xl sm:text-3xl font-extrabold text-slate-900 tracking-tight">
+          <h1 className="text-2xl sm:text-3xl font-extrabold text-[#0F1833] tracking-tight">
             {step === 4 ? "Verify Your Email" : "Create Your Enterprise Workspace"}
           </h1>
-          <p className="text-xs sm:text-sm text-slate-500">
+          <p className="text-xs sm:text-sm text-[#64748B]">
             {step === 4
               ? "We sent a 6-digit verification code to your email address"
               : "Set up your organization, customize regional settings, and start your 14-day free trial"}
@@ -182,7 +182,7 @@ export default function RegisterPage() {
         {/* Step Progress Bar (Steps 1 to 3) */}
         {step < 4 && (
           <div className="flex items-center justify-between relative px-2">
-            <div className="absolute left-6 right-6 top-1/2 -translate-y-1/2 h-0.5 bg-slate-100 -z-0" />
+            <div className="absolute left-6 right-6 top-1/2 -translate-y-1/2 h-0.5 bg-[#E2E8F0] -z-0" />
             {[
               { num: 1, label: "Your Profile" },
               { num: 2, label: "Organization" },
@@ -192,15 +192,15 @@ export default function RegisterPage() {
                 <div
                   className={`w-8 h-8 rounded-full flex items-center justify-center text-xs font-bold transition-all ${
                     step === s.num
-                      ? "bg-blue-600 text-white shadow-md ring-4 ring-blue-100"
+                      ? "bg-[#191D38] text-white shadow-md ring-4 ring-[#191D38]/10"
                       : step > s.num
-                      ? "bg-emerald-500 text-white"
-                      : "bg-slate-100 text-slate-400"
+                      ? "bg-[#008C45] text-white"
+                      : "bg-[#FCFCFE] border border-[#E2E8F0] text-[#64748B]"
                   }`}
                 >
                   {step > s.num ? <Check className="w-4 h-4" /> : s.num}
                 </div>
-                <span className={`text-[11px] font-semibold ${step >= s.num ? "text-slate-900" : "text-slate-400"}`}>
+                <span className={`text-[11px] font-semibold ${step >= s.num ? "text-[#0F1833]" : "text-[#64748B]"}`}>
                   {s.label}
                 </span>
               </div>
@@ -210,7 +210,7 @@ export default function RegisterPage() {
 
         {/* Error Alert */}
         {error && (
-          <div className="p-3.5 bg-red-50 border border-red-200 rounded-2xl text-red-700 text-xs flex items-center gap-3">
+          <div className="p-3.5 bg-[#DC2626]/10 border border-[#DC2626]/30 rounded-2xl text-[#DC2626] text-xs flex items-center gap-3">
             <AlertCircle className="w-4 h-4 shrink-0" />
             <span className="flex-1">{error}</span>
           </div>
@@ -220,52 +220,52 @@ export default function RegisterPage() {
         {step === 1 && (
           <div className="space-y-4 animate-in fade-in">
             <div className="space-y-1.5">
-              <label className="block text-xs font-bold text-slate-700">Full Name *</label>
+              <label className="block text-xs font-bold text-[#0F1833]">Full Name *</label>
               <div className="relative">
-                <UserIcon className="w-4 h-4 text-slate-400 absolute left-3.5 top-1/2 -translate-y-1/2" />
+                <UserIcon className="w-4 h-4 text-[#64748B] absolute left-3.5 top-1/2 -translate-y-1/2" />
                 <input
                   type="text"
                   required
                   placeholder="e.g. Jane Doe"
                   value={fullName}
                   onChange={(e) => setFullName(e.target.value)}
-                  className="w-full pl-10 pr-3.5 py-2.5 text-sm bg-slate-50 border border-slate-200 rounded-xl text-slate-900 focus:outline-none focus:ring-2 focus:ring-blue-500 focus:bg-white transition"
+                  className="w-full pl-10 pr-3.5 py-2.5 text-sm bg-[#FCFCFE] border border-[#E2E8F0] rounded-xl text-[#0F1833] placeholder-[#64748B] focus:outline-none focus:ring-2 focus:ring-[#F18F2C] focus:bg-white transition"
                 />
               </div>
             </div>
 
             <div className="space-y-1.5">
-              <label className="block text-xs font-bold text-slate-700">Work Email *</label>
+              <label className="block text-xs font-bold text-[#0F1833]">Work Email *</label>
               <div className="relative">
-                <Mail className="w-4 h-4 text-slate-400 absolute left-3.5 top-1/2 -translate-y-1/2" />
+                <Mail className="w-4 h-4 text-[#64748B] absolute left-3.5 top-1/2 -translate-y-1/2" />
                 <input
                   type="email"
                   required
                   placeholder="e.g. jane@company.com"
                   value={email}
                   onChange={(e) => setEmail(e.target.value)}
-                  className="w-full pl-10 pr-3.5 py-2.5 text-sm bg-slate-50 border border-slate-200 rounded-xl text-slate-900 focus:outline-none focus:ring-2 focus:ring-blue-500 focus:bg-white transition"
+                  className="w-full pl-10 pr-3.5 py-2.5 text-sm bg-[#FCFCFE] border border-[#E2E8F0] rounded-xl text-[#0F1833] placeholder-[#64748B] focus:outline-none focus:ring-2 focus:ring-[#F18F2C] focus:bg-white transition"
                 />
               </div>
-              <p className="text-[11px] text-slate-400">A 6-digit Google SMTP verification code will be sent here.</p>
+              <p className="text-[11px] text-[#64748B]">A 6-digit Google SMTP verification code will be sent here.</p>
             </div>
 
             <div className="space-y-1.5">
-              <label className="block text-xs font-bold text-slate-700">Password *</label>
+              <label className="block text-xs font-bold text-[#0F1833]">Password *</label>
               <div className="relative">
-                <Lock className="w-4 h-4 text-slate-400 absolute left-3.5 top-1/2 -translate-y-1/2 pointer-events-none" />
+                <Lock className="w-4 h-4 text-[#64748B] absolute left-3.5 top-1/2 -translate-y-1/2 pointer-events-none" />
                 <input
                   type={showPassword ? "text" : "password"}
                   required
                   placeholder="At least 8 characters"
                   value={password}
                   onChange={(e) => setPassword(e.target.value)}
-                  className="w-full pl-10 pr-10 py-2.5 text-sm bg-slate-50 border border-slate-200 rounded-xl text-slate-900 focus:outline-none focus:ring-2 focus:ring-blue-500 focus:bg-white transition"
+                  className="w-full pl-10 pr-10 py-2.5 text-sm bg-[#FCFCFE] border border-[#E2E8F0] rounded-xl text-[#0F1833] placeholder-[#64748B] focus:outline-none focus:ring-2 focus:ring-[#F18F2C] focus:bg-white transition"
                 />
                 <button
                   type="button"
                   onClick={() => setShowPassword(!showPassword)}
-                  className="absolute right-3.5 top-1/2 -translate-y-1/2 text-slate-400 hover:text-slate-600 focus:outline-none transition-colors"
+                  className="absolute right-3.5 top-1/2 -translate-y-1/2 text-[#64748B] hover:text-[#0F1833] focus:outline-none transition-colors"
                   aria-label={showPassword ? "Hide password" : "Show password"}
                 >
                   {showPassword ? <EyeOff className="w-4 h-4" /> : <Eye className="w-4 h-4" />}
@@ -274,21 +274,21 @@ export default function RegisterPage() {
             </div>
 
             {/* Terms and Privacy Click Bar */}
-            <div className="flex items-start gap-2.5 p-3 rounded-xl bg-slate-50 border border-slate-200/90 hover:bg-blue-50/40 transition-colors">
+            <div className="flex items-start gap-2.5 p-3 rounded-xl bg-[#FCFCFE] border border-[#E2E8F0] hover:bg-[#F18F2C]/5 transition-colors">
               <input
                 id="reg-agree-terms"
                 type="checkbox"
                 required
                 checked={agreeTerms}
                 onChange={(e) => setAgreeTerms(e.target.checked)}
-                className="mt-0.5 h-4 w-4 rounded border-slate-300 text-blue-600 focus:ring-blue-500 cursor-pointer shrink-0"
+                className="mt-0.5 h-4 w-4 rounded border-[#E2E8F0] accent-[#F18F2C] focus:ring-[#F18F2C] cursor-pointer shrink-0"
               />
-              <label htmlFor="reg-agree-terms" className="text-xs text-slate-600 select-none leading-relaxed cursor-pointer">
+              <label htmlFor="reg-agree-terms" className="text-xs text-[#475569] select-none leading-relaxed cursor-pointer">
                 I agree to the{" "}
                 <Link
                   href="/terms"
                   target="_blank"
-                  className="text-blue-600 hover:text-blue-700 font-semibold underline underline-offset-2"
+                  className="text-[#D17012] hover:text-[#F18F2C] font-semibold underline underline-offset-2"
                 >
                   Terms &amp; Conditions
                 </Link>{" "}
@@ -296,7 +296,7 @@ export default function RegisterPage() {
                 <Link
                   href="/privacy"
                   target="_blank"
-                  className="text-blue-600 hover:text-blue-700 font-semibold underline underline-offset-2"
+                  className="text-[#D17012] hover:text-[#F18F2C] font-semibold underline underline-offset-2"
                 >
                   Privacy Policy
                 </Link>
@@ -322,7 +322,7 @@ export default function RegisterPage() {
                 setError(null);
                 setStep(2);
               }}
-              className="w-full py-3 bg-blue-600 hover:bg-blue-700 text-white rounded-xl text-xs font-bold shadow transition flex items-center justify-center gap-2 mt-4"
+              className="w-full py-3 bg-[#191D38] hover:bg-[#121528] text-white rounded-xl text-xs font-bold shadow transition flex items-center justify-center gap-2 mt-4"
             >
               <span>Continue to Organization Setup</span>
               <ArrowRight className="w-4 h-4" />
@@ -334,27 +334,27 @@ export default function RegisterPage() {
         {step === 2 && (
           <div className="space-y-4 animate-in fade-in">
             <div className="space-y-1.5">
-              <label className="block text-xs font-bold text-slate-700">Company / Organization Name *</label>
+              <label className="block text-xs font-bold text-[#0F1833]">Company / Organization Name *</label>
               <div className="relative">
-                <Building2 className="w-4 h-4 text-slate-400 absolute left-3.5 top-1/2 -translate-y-1/2" />
+                <Building2 className="w-4 h-4 text-[#64748B] absolute left-3.5 top-1/2 -translate-y-1/2" />
                 <input
                   type="text"
                   required
                   placeholder="e.g. Acme Global Logistics Ltd."
                   value={organizationName}
                   onChange={(e) => setOrganizationName(e.target.value)}
-                  className="w-full pl-10 pr-3.5 py-2.5 text-sm bg-slate-50 border border-slate-200 rounded-xl text-slate-900 focus:outline-none focus:ring-2 focus:ring-blue-500 focus:bg-white transition"
+                  className="w-full pl-10 pr-3.5 py-2.5 text-sm bg-[#FCFCFE] border border-[#E2E8F0] rounded-xl text-[#0F1833] placeholder-[#64748B] focus:outline-none focus:ring-2 focus:ring-[#F18F2C] focus:bg-white transition"
                 />
               </div>
             </div>
 
             <div className="grid grid-cols-1 sm:grid-cols-2 gap-4">
               <div className="space-y-1.5">
-                <label className="block text-xs font-bold text-slate-700">Business Industry Vertical *</label>
+                <label className="block text-xs font-bold text-[#0F1833]">Business Industry Vertical *</label>
                 <select
                   value={businessType}
                   onChange={(e) => setBusinessType(e.target.value)}
-                  className="w-full px-3 py-2.5 text-xs font-semibold bg-slate-50 border border-slate-200 rounded-xl text-slate-900 focus:outline-none focus:ring-2 focus:ring-blue-500 focus:bg-white transition"
+                  className="w-full px-3 py-2.5 text-xs font-semibold bg-[#FCFCFE] border border-[#E2E8F0] rounded-xl text-[#0F1833] focus:outline-none focus:ring-2 focus:ring-[#F18F2C] focus:bg-white transition"
                 >
                   <option value="RETAIL">Retail (POS, Stores, Promotions)</option>
                   <option value="MANUFACTURING">Manufacturing (Batches, BOM, Machine Sensors)</option>
@@ -365,11 +365,11 @@ export default function RegisterPage() {
 
               {/* Country Selection showing all available countries with flags */}
               <div className="space-y-1.5">
-                <label className="block text-xs font-bold text-slate-700">Country / Operating Region *</label>
+                <label className="block text-xs font-bold text-[#0F1833]">Country / Operating Region *</label>
                 <select
                   value={selectedCountry.country}
                   onChange={(e) => handleCountryChange(e.target.value)}
-                  className="w-full px-3 py-2.5 text-xs font-semibold bg-slate-50 border border-slate-200 rounded-xl text-slate-900 focus:outline-none focus:ring-2 focus:ring-blue-500 focus:bg-white transition"
+                  className="w-full px-3 py-2.5 text-xs font-semibold bg-[#FCFCFE] border border-[#E2E8F0] rounded-xl text-[#0F1833] focus:outline-none focus:ring-2 focus:ring-[#F18F2C] focus:bg-white transition"
                 >
                   {COUNTRIES.map((c) => (
                     <option key={c.countryCode} value={c.country}>
@@ -382,11 +382,11 @@ export default function RegisterPage() {
 
             <div className="grid grid-cols-1 sm:grid-cols-3 gap-4">
               <div className="space-y-1.5">
-                <label className="block text-xs font-bold text-slate-700">Reporting Currency *</label>
+                <label className="block text-xs font-bold text-[#0F1833]">Reporting Currency *</label>
                 <select
                   value={currency}
                   onChange={(e) => handleCurrencyChange(e.target.value)}
-                  className="w-full px-3 py-2.5 text-xs font-semibold bg-slate-50 border border-slate-200 rounded-xl text-slate-900 focus:outline-none focus:ring-2 focus:ring-blue-500 focus:bg-white transition"
+                  className="w-full px-3 py-2.5 text-xs font-semibold bg-[#FCFCFE] border border-[#E2E8F0] rounded-xl text-[#0F1833] focus:outline-none focus:ring-2 focus:ring-[#F18F2C] focus:bg-white transition"
                 >
                   {COUNTRIES.map((c) => (
                     <option key={c.code} value={c.code}>
@@ -397,12 +397,12 @@ export default function RegisterPage() {
               </div>
 
               <div className="space-y-1.5 sm:col-span-2">
-                <label className="block text-xs font-bold text-slate-700">Timezone *</label>
+                <label className="block text-xs font-bold text-[#0F1833]">Timezone *</label>
                 <input
                   type="text"
                   value={timezone}
                   onChange={(e) => setTimezone(e.target.value)}
-                  className="w-full px-3 py-2.5 text-xs font-medium bg-slate-50 border border-slate-200 rounded-xl text-slate-900 focus:outline-none focus:ring-2 focus:ring-blue-500 focus:bg-white transition"
+                  className="w-full px-3 py-2.5 text-xs font-medium bg-[#FCFCFE] border border-[#E2E8F0] rounded-xl text-[#0F1833] focus:outline-none focus:ring-2 focus:ring-[#F18F2C] focus:bg-white transition"
                 />
               </div>
             </div>
@@ -411,7 +411,7 @@ export default function RegisterPage() {
               <button
                 type="button"
                 onClick={() => setStep(1)}
-                className="px-5 py-3 border border-slate-200 hover:bg-slate-50 text-slate-700 rounded-xl text-xs font-bold transition flex items-center gap-1.5"
+                className="px-5 py-3 border border-[#E2E8F0] hover:bg-[#FCFCFE] text-[#475569] rounded-xl text-xs font-bold transition flex items-center gap-1.5"
               >
                 <ArrowLeft className="w-4 h-4" />
                 <span>Back</span>
@@ -426,7 +426,7 @@ export default function RegisterPage() {
                   setError(null);
                   setStep(3);
                 }}
-                className="flex-1 py-3 bg-blue-600 hover:bg-blue-700 text-white rounded-xl text-xs font-bold shadow transition flex items-center justify-center gap-2"
+                className="flex-1 py-3 bg-[#191D38] hover:bg-[#121528] text-white rounded-xl text-xs font-bold shadow transition flex items-center justify-center gap-2"
               >
                 <span>Continue to Subscription Plan</span>
                 <ArrowRight className="w-4 h-4" />
@@ -439,11 +439,11 @@ export default function RegisterPage() {
         {step === 3 && (
           <div className="space-y-5 animate-in fade-in">
             <div className="text-center space-y-1 pb-1">
-              <div className="inline-flex items-center gap-1.5 text-xs font-bold text-blue-600 bg-blue-50 px-3 py-1 rounded-full border border-blue-100">
-                <Zap className="w-3.5 h-3.5" />
+              <div className="inline-flex items-center gap-1.5 text-xs font-bold text-[#D17012] bg-[#F18F2C]/10 px-3 py-1 rounded-full border border-[#F18F2C]/20">
+                <Zap className="w-3.5 h-3.5 text-[#D17012]" />
                 <span>14-Day Free Trial • {formatPlanPrice(0, currency, selectedCountry.country)} Due Today</span>
               </div>
-              <p className="text-xs text-slate-500 pt-1">
+              <p className="text-xs text-[#475569] pt-1">
                 Prices shown in {currency} ({findCountryCurrency(currency, selectedCountry.country).symbol.trim()}) for {selectedCountry.country}. 14-day free trial starts today.
               </p>
             </div>
@@ -454,27 +454,27 @@ export default function RegisterPage() {
                 onClick={() => setSubscriptionPlan("STARTER")}
                 className={`p-4 rounded-2xl border-2 cursor-pointer transition-all ${
                   subscriptionPlan === "STARTER"
-                    ? "border-blue-600 bg-blue-50/40 shadow-sm"
-                    : "border-slate-200 hover:border-slate-300 bg-white"
+                    ? "border-[#191D38] bg-[#191D38]/5 shadow-sm"
+                    : "border-[#E2E8F0] hover:border-[#F18F2C]/50 bg-white"
                 }`}
               >
                 <div className="flex items-center justify-between">
-                  <span className="text-xs font-bold text-slate-900">Starter</span>
+                  <span className="text-xs font-bold text-[#0F1833]">Starter</span>
                   <div
                     className={`w-4 h-4 rounded-full border flex items-center justify-center ${
-                      subscriptionPlan === "STARTER" ? "border-blue-600 bg-blue-600 text-white" : "border-slate-300"
+                      subscriptionPlan === "STARTER" ? "border-[#191D38] bg-[#191D38] text-white" : "border-[#E2E8F0]"
                     }`}
                   >
                     {subscriptionPlan === "STARTER" && <Check className="w-2.5 h-2.5" />}
                   </div>
                 </div>
                 <div className="mt-2">
-                  <span className="text-lg font-black text-slate-900">
+                  <span className="text-lg font-black text-[#0F1833]">
                     {formatPlanPrice(159, currency, selectedCountry.country)}
                   </span>
-                  <span className="text-[10px] text-slate-400"> /mo</span>
+                  <span className="text-[10px] text-[#64748B]"> /mo</span>
                 </div>
-                <p className="text-[11px] text-slate-500 mt-2">
+                <p className="text-[11px] text-[#475569] mt-2">
                   Essential analytics &amp; margin monitoring for single-entity retailers.
                 </p>
               </div>
@@ -484,30 +484,30 @@ export default function RegisterPage() {
                 onClick={() => setSubscriptionPlan("GROWTH")}
                 className={`p-4 rounded-2xl border-2 cursor-pointer transition-all relative ${
                   subscriptionPlan === "GROWTH"
-                    ? "border-blue-600 bg-blue-50/50 shadow-md ring-2 ring-blue-500/20"
-                    : "border-slate-200 hover:border-slate-300 bg-white"
+                    ? "border-[#F18F2C] bg-[#F18F2C]/5 shadow-md ring-2 ring-[#F18F2C]/20"
+                    : "border-[#E2E8F0] hover:border-[#F18F2C]/50 bg-white"
                 }`}
               >
-                <span className="absolute -top-2.5 right-3 bg-blue-600 text-white text-[9px] font-extrabold px-2 py-0.5 rounded-full uppercase tracking-wider">
+                <span className="absolute -top-2.5 right-3 bg-[#F18F2C] text-white text-[9px] font-extrabold px-2 py-0.5 rounded-full uppercase tracking-wider">
                   Most Popular
                 </span>
                 <div className="flex items-center justify-between">
-                  <span className="text-xs font-bold text-slate-900">Growth</span>
+                  <span className="text-xs font-bold text-[#0F1833]">Growth</span>
                   <div
                     className={`w-4 h-4 rounded-full border flex items-center justify-center ${
-                      subscriptionPlan === "GROWTH" ? "border-blue-600 bg-blue-600 text-white" : "border-slate-300"
+                      subscriptionPlan === "GROWTH" ? "border-[#F18F2C] bg-[#F18F2C] text-white" : "border-[#E2E8F0]"
                     }`}
                   >
                     {subscriptionPlan === "GROWTH" && <Check className="w-2.5 h-2.5" />}
                   </div>
                 </div>
                 <div className="mt-2">
-                  <span className="text-lg font-black text-slate-900">
+                  <span className="text-lg font-black text-[#0F1833]">
                     {formatPlanPrice(399, currency, selectedCountry.country)}
                   </span>
-                  <span className="text-[10px] text-slate-400"> /mo</span>
+                  <span className="text-[10px] text-[#64748B]"> /mo</span>
                 </div>
-                <p className="text-[11px] text-slate-500 mt-2">
+                <p className="text-[11px] text-[#475569] mt-2">
                   PyTorch deep learning, XGBoost customer churn &amp; Gemini AI Copilot.
                 </p>
               </div>
@@ -517,34 +517,34 @@ export default function RegisterPage() {
                 onClick={() => setSubscriptionPlan("ENTERPRISE")}
                 className={`p-4 rounded-2xl border-2 cursor-pointer transition-all ${
                   subscriptionPlan === "ENTERPRISE"
-                    ? "border-blue-600 bg-blue-50/40 shadow-sm"
-                    : "border-slate-200 hover:border-slate-300 bg-white"
+                    ? "border-[#191D38] bg-[#191D38]/5 shadow-sm"
+                    : "border-[#E2E8F0] hover:border-[#F18F2C]/50 bg-white"
                 }`}
               >
                 <div className="flex items-center justify-between">
-                  <span className="text-xs font-bold text-slate-900">Enterprise</span>
+                  <span className="text-xs font-bold text-[#0F1833]">Enterprise</span>
                   <div
                     className={`w-4 h-4 rounded-full border flex items-center justify-center ${
-                      subscriptionPlan === "ENTERPRISE" ? "border-blue-600 bg-blue-600 text-white" : "border-slate-300"
+                      subscriptionPlan === "ENTERPRISE" ? "border-[#191D38] bg-[#191D38] text-white" : "border-[#E2E8F0]"
                     }`}
                   >
                     {subscriptionPlan === "ENTERPRISE" && <Check className="w-2.5 h-2.5" />}
                   </div>
                 </div>
                 <div className="mt-2">
-                  <span className="text-lg font-black text-slate-900">
+                  <span className="text-lg font-black text-[#0F1833]">
                     {formatPlanPrice(1049, currency, selectedCountry.country)}
                   </span>
-                  <span className="text-[10px] text-slate-400"> /mo</span>
+                  <span className="text-[10px] text-[#64748B]"> /mo</span>
                 </div>
-                <p className="text-[11px] text-slate-500 mt-2">
+                <p className="text-[11px] text-[#475569] mt-2">
                   Multi-entity ERP integrations, custom models &amp; 99.9% uptime SLA.
                 </p>
               </div>
             </div>
 
-            <div className="p-3.5 bg-slate-50 rounded-2xl border border-slate-200 flex items-center gap-2.5 text-xs text-slate-600">
-              <Clock className="w-4 h-4 text-blue-600 shrink-0" />
+            <div className="p-3.5 bg-[#FCFCFE] rounded-2xl border border-[#E2E8F0] flex items-center gap-2.5 text-xs text-[#475569]">
+              <Clock className="w-4 h-4 text-[#D17012] shrink-0" />
               <span>
                 Free 14-day trial begins immediately. When the trial expires, you can confirm your subscription payment or adjust plans.
               </span>
@@ -554,7 +554,7 @@ export default function RegisterPage() {
               <button
                 type="button"
                 onClick={() => setStep(2)}
-                className="px-5 py-3 border border-slate-200 hover:bg-slate-50 text-slate-700 rounded-xl text-xs font-bold transition flex items-center gap-1.5"
+                className="px-5 py-3 border border-[#E2E8F0] hover:bg-[#FCFCFE] text-[#475569] rounded-xl text-xs font-bold transition flex items-center gap-1.5"
               >
                 <ArrowLeft className="w-4 h-4" />
                 <span>Back</span>
@@ -563,7 +563,7 @@ export default function RegisterPage() {
                 type="button"
                 disabled={isSubmitting}
                 onClick={handleCreateAccount}
-                className="flex-1 py-3 bg-blue-600 hover:bg-blue-700 text-white rounded-xl text-xs font-bold shadow transition flex items-center justify-center gap-2 disabled:opacity-50"
+                className="flex-1 py-3 bg-[#F18F2C] hover:bg-[#D17012] text-white rounded-xl text-xs font-bold shadow transition flex items-center justify-center gap-2 disabled:opacity-50"
               >
                 {isSubmitting ? (
                   <div className="w-4 h-4 border-2 border-white border-t-transparent rounded-full animate-spin" />
@@ -581,23 +581,23 @@ export default function RegisterPage() {
         {/* Step 4: Google SMTP 6-Digit Email Verification (Task 7) */}
         {step === 4 && (
           <form onSubmit={handleVerifyCode} className="space-y-6 animate-in fade-in">
-            <div className="p-4 bg-blue-50/70 border border-blue-200/80 rounded-2xl space-y-1.5 text-center">
-              <KeyRound className="w-7 h-7 text-blue-600 mx-auto" />
-              <p className="text-xs font-bold text-slate-900">Verification Code Sent via Google SMTP</p>
-              <p className="text-xs text-slate-600">
-                Please enter the 6-digit code sent to <strong className="text-slate-900">{email}</strong>.
+            <div className="p-4 bg-[#F18F2C]/10 border border-[#F18F2C]/20 rounded-2xl space-y-1.5 text-center">
+              <KeyRound className="w-7 h-7 text-[#D17012] mx-auto" />
+              <p className="text-xs font-bold text-[#0F1833]">Verification Code Sent via Google SMTP</p>
+              <p className="text-xs text-[#475569]">
+                Please enter the 6-digit code sent to <strong className="text-[#0F1833]">{email}</strong>.
               </p>
             </div>
 
             {resendNotice && (
-              <div className="p-3 bg-emerald-50 border border-emerald-200 rounded-xl text-emerald-800 text-xs flex items-center gap-2">
-                <CheckCircle2 className="w-4 h-4 text-emerald-600 shrink-0" />
+              <div className="p-3 bg-[#008C45]/10 border border-[#008C45]/30 rounded-xl text-[#008C45] text-xs flex items-center gap-2">
+                <CheckCircle2 className="w-4 h-4 text-[#008C45] shrink-0" />
                 <span>{resendNotice}</span>
               </div>
             )}
 
             <div className="space-y-2">
-              <label className="block text-center text-xs font-bold text-slate-700 uppercase tracking-wider">
+              <label className="block text-center text-xs font-bold text-[#0F1833] uppercase tracking-wider">
                 6-Digit Security Code
               </label>
               <input
@@ -608,15 +608,15 @@ export default function RegisterPage() {
                 placeholder="123456"
                 value={verificationCode}
                 onChange={(e) => setVerificationCode(e.target.value.replace(/\D/g, ""))}
-                className="w-full text-center text-3xl font-black tracking-[10px] py-3 bg-slate-50 border border-slate-300 rounded-2xl text-blue-600 focus:outline-none focus:ring-4 focus:ring-blue-500/20 focus:bg-white focus:border-blue-600 transition"
+                className="w-full text-center text-3xl font-black tracking-[10px] py-3 bg-[#FCFCFE] border border-[#E2E8F0] rounded-2xl text-[#0F1833] focus:outline-none focus:ring-4 focus:ring-[#F18F2C]/20 focus:bg-white focus:border-[#F18F2C] transition"
               />
-              <p className="text-center text-[11px] text-slate-400">Code is valid for 15 minutes.</p>
+              <p className="text-center text-[11px] text-[#64748B]">Code is valid for 15 minutes.</p>
             </div>
 
             <button
               type="submit"
               disabled={isVerifying || verificationCode.length < 6}
-              className="w-full py-3.5 bg-blue-600 hover:bg-blue-700 text-white rounded-xl text-sm font-bold shadow-md transition flex items-center justify-center gap-2 disabled:opacity-50"
+              className="w-full py-3.5 bg-[#191D38] hover:bg-[#121528] text-white rounded-xl text-sm font-bold shadow-md transition flex items-center justify-center gap-2 disabled:opacity-50"
             >
               {isVerifying ? (
                 <div className="w-4 h-4 border-2 border-white border-t-transparent rounded-full animate-spin" />
@@ -628,11 +628,11 @@ export default function RegisterPage() {
               )}
             </button>
 
-            <div className="flex items-center justify-between text-xs text-slate-500 pt-2 border-t border-slate-100">
+            <div className="flex items-center justify-between text-xs text-[#64748B] pt-2 border-t border-[#E2E8F0]">
               <button
                 type="button"
                 onClick={() => router.push("/dashboard")}
-                className="text-slate-500 hover:text-slate-800 font-medium"
+                className="text-[#64748B] hover:text-[#0F1833] font-medium"
               >
                 Skip for now &amp; verify later →
               </button>
@@ -641,7 +641,7 @@ export default function RegisterPage() {
                 type="button"
                 onClick={handleResend}
                 disabled={resendCooldown > 0}
-                className="text-blue-600 hover:underline font-semibold disabled:text-slate-400 disabled:no-underline flex items-center gap-1"
+                className="text-[#D17012] hover:underline font-semibold disabled:text-[#64748B] disabled:no-underline flex items-center gap-1"
               >
                 <RefreshCw className="w-3 h-3" />
                 <span>{resendCooldown > 0 ? `Resend code in ${resendCooldown}s` : "Resend code"}</span>
@@ -651,9 +651,9 @@ export default function RegisterPage() {
         )}
 
         {/* Footer Login Link */}
-        <p className="text-center text-xs text-slate-500 pt-2 border-t border-slate-100">
+        <p className="text-center text-xs text-[#64748B] pt-2 border-t border-[#E2E8F0]">
           Already have an account?{" "}
-          <Link href="/login" className="text-blue-600 hover:text-blue-700 font-bold">
+          <Link href="/login" className="text-[#D17012] hover:text-[#F18F2C] font-bold">
             Sign in to your account
           </Link>
         </p>
