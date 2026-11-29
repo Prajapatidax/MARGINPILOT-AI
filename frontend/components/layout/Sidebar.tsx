@@ -54,15 +54,13 @@ export const Sidebar: React.FC = () => {
   return (
     <aside className="w-64 bg-white border-r border-slate-200 flex flex-col h-screen select-none">
       {/* Brand Logo */}
-      <div className="h-16 flex items-center px-6 border-b border-slate-100 gap-3">
-        <div className="w-8 h-8 rounded-lg bg-blue-600 flex items-center justify-center text-white font-bold shadow-sm">
-          M
-        </div>
-        <div>
-          <span className="font-bold text-slate-900 tracking-tight text-lg">MarginPilot</span>
-          <span className="text-blue-600 font-semibold text-xs ml-1 bg-blue-50 px-1.5 py-0.5 rounded">AI</span>
-        </div>
-      </div>
+      <Link href="/dashboard" className="h-16 flex items-center px-5 border-b border-slate-100 gap-2 hover:opacity-90 transition-opacity">
+        <img
+          src="/logo.png"
+          alt="MarginPilot AI"
+          className="h-8 sm:h-9 w-auto max-w-[195px] object-contain"
+        />
+      </Link>
 
       {/* Main Navigation */}
       <nav className="flex-1 overflow-y-auto px-3 py-4 space-y-1">

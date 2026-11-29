@@ -161,17 +161,13 @@ export default function RegisterPage() {
     <div className="min-h-screen bg-slate-50 flex items-center justify-center p-4 sm:p-6 selection:bg-blue-600 selection:text-white">
       <div className="w-full max-w-2xl bg-white rounded-3xl border border-slate-200 shadow-xl p-8 sm:p-10 space-y-8">
         {/* Brand Header */}
-        <div className="text-center space-y-2">
-          <Link href="/" className="inline-flex items-center gap-2 group">
-            <div className="w-10 h-10 rounded-2xl bg-blue-600 flex items-center justify-center text-white font-extrabold text-xl shadow-md transition-transform group-hover:scale-105">
-              M
-            </div>
-            <div className="flex items-center">
-              <span className="font-extrabold text-2xl text-slate-900 tracking-tight">MarginPilot</span>
-              <span className="text-blue-600 font-bold text-xs ml-1.5 bg-blue-50 px-2 py-0.5 rounded-full border border-blue-200">
-                AI
-              </span>
-            </div>
+        <div className="text-center space-y-3">
+          <Link href="/" className="inline-flex items-center justify-center transition-opacity hover:opacity-95">
+            <img
+              src="/logo.png"
+              alt="MarginPilot AI"
+              className="h-10 sm:h-12 w-auto object-contain mx-auto"
+            />
           </Link>
           <h1 className="text-2xl sm:text-3xl font-extrabold text-slate-900 tracking-tight">
             {step === 4 ? "Verify Your Email" : "Create Your Enterprise Workspace"}

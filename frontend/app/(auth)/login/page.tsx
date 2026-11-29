@@ -42,20 +42,18 @@ export default function LoginPage() {
     <div className="min-h-screen bg-slate-50 flex items-center justify-center p-4 selection:bg-blue-600 selection:text-white">
       <div className="w-full max-w-md bg-white rounded-2xl border border-slate-200 shadow-sm p-8 space-y-6">
         {/* Brand Logo & Header */}
-        <div className="text-center space-y-2">
-          <Link href="/" className="inline-flex items-center gap-2">
-            <div className="w-9 h-9 rounded-xl bg-blue-600 flex items-center justify-center text-white font-bold text-lg shadow-sm">
-              M
-            </div>
-            <div className="flex items-center">
-              <span className="font-extrabold text-xl text-slate-900 tracking-tight">MarginPilot</span>
-              <span className="text-blue-600 font-bold text-xs ml-1.5 bg-blue-50 px-2 py-0.5 rounded-full border border-blue-100">
-                AI
-              </span>
-            </div>
+        <div className="text-center space-y-3">
+          <Link href="/" className="inline-flex items-center justify-center transition-opacity hover:opacity-95">
+            <img
+              src="/logo.png"
+              alt="MarginPilot AI"
+              className="h-10 sm:h-12 w-auto object-contain mx-auto"
+            />
           </Link>
-          <h1 className="text-2xl font-bold text-slate-900 tracking-tight">Welcome Back</h1>
-          <p className="text-xs text-slate-500">Sign in to your account</p>
+          <div>
+            <h1 className="text-2xl font-bold text-slate-900 tracking-tight">Welcome Back</h1>
+            <p className="text-xs text-slate-500 mt-0.5">Sign in to your account</p>
+          </div>
         </div>
 
         {/* Error Alert */}

@@ -11,19 +11,12 @@ export default function MarketingFooter() {
         {/* Top Tier: Logo, Links & Socials */}
         <div className="flex flex-col lg:flex-row items-start lg:items-center justify-between gap-8 pb-10 border-b border-slate-100">
           {/* Brand Info */}
-          <Link href="/" className="flex items-center gap-3 group shrink-0">
-            <div className="w-8 h-8 rounded-lg bg-blue-600 flex items-center justify-center text-white shadow-sm shrink-0">
-              <TrendingUp className="w-4 h-4 stroke-[2.5]" />
-            </div>
-            <div className="flex flex-col">
-              <div className="flex items-center leading-none">
-                <span className="font-extrabold text-lg text-slate-900 tracking-tight">MarginPilot</span>
-                <span className="text-blue-600 font-extrabold text-lg ml-1">AI</span>
-              </div>
-              <span className="text-[10px] text-slate-500 font-medium tracking-tight mt-0.5">
-                From Business Data To Better Decisions
-              </span>
-            </div>
+          <Link href="/" className="flex items-center gap-2 group shrink-0 transition-opacity hover:opacity-95">
+            <img
+              src="/logo.png"
+              alt="MarginPilot AI - From Business Data to Better Decisions"
+              className="h-9 sm:h-10 w-auto object-contain"
+            />
           </Link>
 
           {/* Quick Nav Links */}

@@ -7,6 +7,10 @@ export const metadata: Metadata = {
   title: "MarginPilot AI — Enterprise AI Business Intelligence & Decision Automation",
   description:
     "Intelligent operating system converting actual business data into predictive insights, demand forecasts, and optimized decisions for Retail, Manufacturing, Wholesale, and Distribution.",
+  icons: {
+    icon: "/favicon.ico",
+    apple: "/icon.png",
+  },
 };
 
 export default function RootLayout({
