@@ -20,7 +20,7 @@ export default function RootLayout({
 }>) {
   return (
     <html lang="en">
-      <body className="antialiased bg-slate-50 text-slate-900 selection:bg-blue-600 selection:text-white">
+      <body className="antialiased bg-[#FCFCFE] text-[#0F1833] selection:bg-[#F18F2C] selection:text-white">
         <AuthProvider>
           {children}
           <CookieBanner />

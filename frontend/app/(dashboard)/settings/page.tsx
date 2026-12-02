@@ -137,11 +137,11 @@ export default function SettingsPage() {
       {/* Page Header */}
       <div className="flex flex-col sm:flex-row sm:items-center justify-between gap-4">
         <div>
-          <h1 className="text-2xl font-black text-slate-900 tracking-tight flex items-center gap-2.5">
-            <Settings className="w-7 h-7 text-blue-600" />
+          <h1 className="text-2xl font-black text-[#0F1833] tracking-tight flex items-center gap-2.5">
+            <Settings className="w-7 h-7 text-[#D17012]" />
             <span>Workspace Settings</span>
           </h1>
-          <p className="text-xs sm:text-sm text-slate-500 mt-1">
+          <p className="text-xs sm:text-sm text-[#64748B] mt-1">
             Manage your account preferences, localization, subscription plan, and security integrations.
           </p>
         </div>
@@ -150,11 +150,11 @@ export default function SettingsPage() {
         <div
           className={`flex items-center gap-2 px-3.5 py-1.5 rounded-full text-xs font-bold border ${
             trialInfo.isExpired
-              ? "bg-red-50 text-red-700 border-red-200"
-              : "bg-blue-50 text-blue-700 border-blue-200"
+              ? "bg-[#DC2626]/10 text-[#DC2626] border-[#DC2626]/30"
+              : "bg-[#F18F2C]/10 text-[#D17012] border-[#F18F2C]/30"
           }`}
         >
-          <span className={`w-2 h-2 rounded-full ${trialInfo.isExpired ? "bg-red-500" : "bg-blue-600 animate-pulse"}`} />
+          <span className={`w-2 h-2 rounded-full ${trialInfo.isExpired ? "bg-[#DC2626]" : "bg-[#F18F2C] animate-pulse"}`} />
           <span>{trialInfo.isExpired ? "Trial Expired" : `${trialInfo.days}d ${trialInfo.hours}h Free Trial Remaining`}</span>
         </div>
       </div>
@@ -162,7 +162,7 @@ export default function SettingsPage() {
       {/* Main Grid: Tabs on left, Content Panel on right */}
       <div className="grid grid-cols-1 md:grid-cols-4 gap-6 items-start">
         {/* Left Navigation Tabs */}
-        <div className="bg-white rounded-2xl border border-slate-200/80 p-2 shadow-2xs space-y-1">
+        <div className="bg-white rounded-2xl border border-[#E2E8F0] p-2 shadow-2xs space-y-1">
           {tabs.map((t) => {
             const Icon = t.icon;
             const isActive = activeTab === t.name;
@@ -172,18 +172,18 @@ export default function SettingsPage() {
                 onClick={() => setActiveTab(t.name)}
                 className={`w-full flex items-center justify-between px-3.5 py-2.5 rounded-xl text-xs font-bold transition ${
                   isActive
-                    ? "bg-blue-600 text-white shadow-sm"
-                    : "text-slate-600 hover:bg-slate-50 hover:text-slate-900"
+                    ? "bg-[#191D38] text-white shadow-sm"
+                    : "text-[#475569] hover:bg-[#FCFCFE] hover:text-[#0F1833]"
                 }`}
               >
                 <div className="flex items-center gap-2.5">
-                  <Icon className={`w-4 h-4 ${isActive ? "text-white" : "text-slate-400"}`} />
+                  <Icon className={`w-4 h-4 ${isActive ? "text-[#F18F2C]" : "text-[#64748B]"}`} />
                   <span>{t.name}</span>
                 </div>
                 {t.highlight && (
                   <span
                     className={`text-[10px] font-extrabold px-1.5 py-0.5 rounded-full ${
-                      isActive ? "bg-blue-500 text-white" : "bg-blue-100 text-blue-700"
+                      isActive ? "bg-[#F18F2C] text-white" : "bg-[#F18F2C]/15 text-[#D17012]"
                     }`}
                   >
                     Trial
@@ -195,36 +195,36 @@ export default function SettingsPage() {
         </div>
 
         {/* Right Content Panel */}
-        <div className="md:col-span-3 bg-white rounded-3xl border border-slate-200/80 p-6 sm:p-8 shadow-sm">
+        <div className="md:col-span-3 bg-white rounded-3xl border border-[#E2E8F0] p-6 sm:p-8 shadow-sm">
           {/* TAB 1: ORGANIZATION SETTINGS */}
           {activeTab === "Organization" && (
             <div className="space-y-6">
-              <div className="border-b border-slate-100 pb-4">
-                <h2 className="text-lg font-bold text-slate-900">Organization &amp; Regional Localization</h2>
-                <p className="text-xs text-slate-500 mt-0.5">
+              <div className="border-b border-[#E2E8F0] pb-4">
+                <h2 className="text-lg font-bold text-[#0F1833]">Organization &amp; Regional Localization</h2>
+                <p className="text-xs text-[#64748B] mt-0.5">
                   Configure primary company information, operating country, currency, and timezone.
                 </p>
               </div>
 
               <form onSubmit={handleSaveOrganization} className="space-y-5">
                 <div className="space-y-1.5">
-                  <label className="block text-xs font-bold text-slate-700">Company Name</label>
+                  <label className="block text-xs font-bold text-[#0F1833]">Company Name</label>
                   <input
                     type="text"
                     required
                     value={companyName}
                     onChange={(e) => setCompanyName(e.target.value)}
-                    className="w-full px-4 py-2.5 bg-slate-50 border border-slate-200 rounded-xl text-xs font-semibold text-slate-900 focus:bg-white focus:outline-none focus:ring-2 focus:ring-blue-500"
+                    className="w-full px-4 py-2.5 bg-[#FCFCFE] border border-[#E2E8F0] rounded-xl text-xs font-semibold text-[#0F1833] focus:bg-white focus:outline-none focus:ring-2 focus:ring-[#F18F2C]"
                   />
                 </div>
 
                 <div className="grid grid-cols-1 sm:grid-cols-2 gap-4">
                   <div className="space-y-1.5">
-                    <label className="block text-xs font-bold text-slate-700">Business Industry Vertical</label>
+                    <label className="block text-xs font-bold text-[#0F1833]">Business Industry Vertical</label>
                     <select
                       value={businessType}
                       onChange={(e) => setBusinessType(e.target.value)}
-                      className="w-full px-3 py-2.5 bg-slate-50 border border-slate-200 rounded-xl text-xs font-semibold text-slate-900 focus:bg-white focus:outline-none focus:ring-2 focus:ring-blue-500"
+                      className="w-full px-3 py-2.5 bg-[#FCFCFE] border border-[#E2E8F0] rounded-xl text-xs font-semibold text-[#0F1833] focus:bg-white focus:outline-none focus:ring-2 focus:ring-[#F18F2C]"
                     >
                       <option value="RETAIL">Retail (POS, Stores, Promotions)</option>
                       <option value="MANUFACTURING">Manufacturing (Batches, BOM, Machine Sensors)</option>
@@ -234,7 +234,7 @@ export default function SettingsPage() {
                   </div>
 
                   <div className="space-y-1.5">
-                    <label className="block text-xs font-bold text-slate-700">Operating Country</label>
+                    <label className="block text-xs font-bold text-[#0F1833]">Operating Country</label>
                     <select
                       value={country}
                       onChange={(e) => {
@@ -245,7 +245,7 @@ export default function SettingsPage() {
                           setTimezone(match.timezone);
                         }
                       }}
-                      className="w-full px-3 py-2.5 bg-slate-50 border border-slate-200 rounded-xl text-xs font-semibold text-slate-900 focus:bg-white focus:outline-none focus:ring-2 focus:ring-blue-500"
+                      className="w-full px-3 py-2.5 bg-[#FCFCFE] border border-[#E2E8F0] rounded-xl text-xs font-semibold text-[#0F1833] focus:bg-white focus:outline-none focus:ring-2 focus:ring-[#F18F2C]"
                     >
                       {COUNTRIES.map((c) => (
                         <option key={c.countryCode} value={c.country}>
@@ -258,11 +258,11 @@ export default function SettingsPage() {
 
                 <div className="grid grid-cols-1 sm:grid-cols-3 gap-4">
                   <div className="space-y-1.5">
-                    <label className="block text-xs font-bold text-slate-700">Reporting Currency</label>
+                    <label className="block text-xs font-bold text-[#0F1833]">Reporting Currency</label>
                     <select
                       value={currency}
                       onChange={(e) => setCurrency(e.target.value)}
-                      className="w-full px-3 py-2.5 bg-slate-50 border border-slate-200 rounded-xl text-xs font-semibold text-slate-900 focus:bg-white focus:outline-none focus:ring-2 focus:ring-blue-500"
+                      className="w-full px-3 py-2.5 bg-[#FCFCFE] border border-[#E2E8F0] rounded-xl text-xs font-semibold text-[#0F1833] focus:bg-white focus:outline-none focus:ring-2 focus:ring-[#F18F2C]"
                     >
                       <option value="USD">USD ($)</option>
                       <option value="INR">INR (₹)</option>
@@ -280,44 +280,44 @@ export default function SettingsPage() {
                   </div>
 
                   <div className="space-y-1.5 sm:col-span-2">
-                    <label className="block text-xs font-bold text-slate-700">Primary Timezone</label>
+                    <label className="block text-xs font-bold text-[#0F1833]">Primary Timezone</label>
                     <input
                       type="text"
                       value={timezone}
                       onChange={(e) => setTimezone(e.target.value)}
-                      className="w-full px-4 py-2.5 bg-slate-50 border border-slate-200 rounded-xl text-xs font-semibold text-slate-900 focus:bg-white focus:outline-none focus:ring-2 focus:ring-blue-500"
+                      className="w-full px-4 py-2.5 bg-[#FCFCFE] border border-[#E2E8F0] rounded-xl text-xs font-semibold text-[#0F1833] focus:bg-white focus:outline-none focus:ring-2 focus:ring-[#F18F2C]"
                     />
                   </div>
                 </div>
 
                 {/* Organization ID */}
-                <div className="p-4 bg-slate-50 rounded-2xl border border-slate-200 space-y-2">
+                <div className="p-4 bg-[#FCFCFE] rounded-2xl border border-[#E2E8F0] space-y-2">
                   <div className="flex items-center justify-between text-xs">
-                    <span className="font-bold text-slate-700">Organization Tenant Identifier (UUID)</span>
+                    <span className="font-bold text-[#0F1833]">Organization Tenant Identifier (UUID)</span>
                     <button
                       type="button"
                       onClick={handleCopyOrgId}
-                      className="text-blue-600 hover:text-blue-700 font-bold flex items-center gap-1"
+                      className="text-[#D17012] hover:text-[#F18F2C] font-bold flex items-center gap-1"
                     >
-                      {copiedId ? <Check className="w-3.5 h-3.5 text-emerald-600" /> : <Copy className="w-3.5 h-3.5" />}
+                      {copiedId ? <Check className="w-3.5 h-3.5 text-[#008C45]" /> : <Copy className="w-3.5 h-3.5" />}
                       <span>{copiedId ? "Copied" : "Copy UUID"}</span>
                     </button>
                   </div>
-                  <code className="text-[11px] text-slate-500 font-mono block truncate">
+                  <code className="text-[11px] text-[#64748B] font-mono block truncate">
                     {activeOrg?.id || "e5f70261-25d6-481d-b743-dc797d5fa487"}
                   </code>
                 </div>
 
                 {saveSuccess && (
-                  <div className="p-3 bg-emerald-50 border border-emerald-200 text-emerald-800 text-xs font-semibold rounded-xl flex items-center gap-2">
-                    <CheckCircle2 className="w-4 h-4 text-emerald-600 shrink-0" />
+                  <div className="p-3 bg-[#008C45]/10 border border-[#008C45]/30 text-[#008C45] text-xs font-semibold rounded-xl flex items-center gap-2">
+                    <CheckCircle2 className="w-4 h-4 text-[#008C45] shrink-0" />
                     <span>Organization settings updated successfully.</span>
                   </div>
                 )}
 
                 <button
                   type="submit"
-                  className="px-6 py-2.5 bg-blue-600 hover:bg-blue-700 text-white rounded-xl text-xs font-bold shadow transition flex items-center gap-2"
+                  className="px-6 py-2.5 bg-[#191D38] hover:bg-[#121528] text-white rounded-xl text-xs font-bold shadow transition flex items-center gap-2"
                 >
                   <Save className="w-3.5 h-3.5" />
                   <span>Save Organization Changes</span>
@@ -329,18 +329,18 @@ export default function SettingsPage() {
           {/* TAB 2: SUBSCRIPTION & BILLING (Task 4) */}
           {activeTab === "Subscription" && (
             <div className="space-y-6">
-              <div className="border-b border-slate-100 pb-4">
-                <h2 className="text-lg font-bold text-slate-900">Subscription &amp; Free Trial Management</h2>
-                <p className="text-xs text-slate-500 mt-0.5">
+              <div className="border-b border-[#E2E8F0] pb-4">
+                <h2 className="text-lg font-bold text-[#0F1833]">Subscription &amp; Free Trial Management</h2>
+                <p className="text-xs text-[#64748B] mt-0.5">
                   Track your 14-day free trial countdown, manage billing cycles, and activate subscription payments.
                 </p>
               </div>
 
               {/* 14-Day Free Trial Countdown Widget */}
-              <div className="p-6 rounded-3xl bg-gradient-to-br from-blue-900 to-slate-900 text-white space-y-4 shadow-lg">
+              <div className="p-6 rounded-3xl bg-[#0F1833] text-white space-y-4 shadow-lg border border-white/10">
                 <div className="flex flex-col sm:flex-row sm:items-center justify-between gap-4">
                   <div className="space-y-1">
-                    <span className="text-[11px] font-extrabold uppercase tracking-wider text-blue-300 flex items-center gap-1.5">
+                    <span className="text-[11px] font-extrabold uppercase tracking-wider text-[#F18F2C] flex items-center gap-1.5">
                       <Sparkles className="w-3.5 h-3.5" />
                       Active 14-Day Free Trial
                     </span>
@@ -351,7 +351,7 @@ export default function SettingsPage() {
 
                   <button
                     onClick={() => setShowCheckoutModal(true)}
-                    className="px-5 py-2.5 bg-blue-500 hover:bg-blue-400 text-white rounded-xl text-xs font-bold shadow transition shrink-0"
+                    className="px-5 py-2.5 bg-[#F18F2C] hover:bg-[#D17012] text-white rounded-xl text-xs font-bold shadow transition shrink-0"
                   >
                     Activate Paid Subscription
                   </button>
@@ -381,7 +381,7 @@ export default function SettingsPage() {
                   </div>
                   <div className="h-2 bg-white/20 rounded-full overflow-hidden">
                     <div
-                      className="h-full bg-blue-400 rounded-full transition-all duration-500"
+                      className="h-full bg-[#F18F2C] rounded-full transition-all duration-500"
                       style={{ width: `${trialInfo.percent}%` }}
                     />
                   </div>
@@ -391,12 +391,12 @@ export default function SettingsPage() {
               {/* Plan Tier Selection */}
               <div className="space-y-3 pt-2">
                 <div className="flex items-center justify-between">
-                  <h4 className="text-xs font-bold text-slate-900 uppercase tracking-wider">Available Subscription Tiers</h4>
-                  <div className="flex items-center gap-2 bg-slate-100 p-1 rounded-xl text-xs font-semibold">
+                  <h4 className="text-xs font-bold text-[#0F1833] uppercase tracking-wider">Available Subscription Tiers</h4>
+                  <div className="flex items-center gap-2 bg-[#FCFCFE] border border-[#E2E8F0] p-1 rounded-xl text-xs font-semibold">
                     <button
                       onClick={() => setBillingCycle("annual")}
                       className={`px-3 py-1 rounded-lg transition ${
-                        billingCycle === "annual" ? "bg-white text-blue-700 shadow-2xs font-bold" : "text-slate-600"
+                        billingCycle === "annual" ? "bg-[#191D38] text-white shadow-2xs font-bold" : "text-[#475569]"
                       }`}
                     >
                       Annual (Save 20%)
@@ -404,7 +404,7 @@ export default function SettingsPage() {
                     <button
                       onClick={() => setBillingCycle("monthly")}
                       className={`px-3 py-1 rounded-lg transition ${
-                        billingCycle === "monthly" ? "bg-white text-blue-700 shadow-2xs font-bold" : "text-slate-600"
+                        billingCycle === "monthly" ? "bg-[#191D38] text-white shadow-2xs font-bold" : "text-[#475569]"
                       }`}
                     >
                       Monthly
@@ -442,28 +442,28 @@ export default function SettingsPage() {
                       onClick={() => setSelectedPlanTier(plan.tier)}
                       className={`p-5 rounded-2xl border-2 cursor-pointer transition-all ${
                         selectedPlanTier === plan.tier
-                          ? "border-blue-600 bg-blue-50/40 shadow-md ring-2 ring-blue-500/10"
-                          : "border-slate-200 hover:border-slate-300 bg-white"
+                          ? "border-[#F18F2C] bg-[#F18F2C]/5 shadow-md ring-2 ring-[#F18F2C]/15"
+                          : "border-[#E2E8F0] hover:border-[#F18F2C]/50 bg-white"
                       }`}
                     >
                       <div className="flex items-center justify-between">
-                        <span className="text-sm font-bold text-slate-900">{plan.name}</span>
+                        <span className="text-sm font-bold text-[#0F1833]">{plan.name}</span>
                         {plan.popular && (
-                          <span className="bg-blue-600 text-white text-[9px] font-extrabold px-2 py-0.5 rounded-full uppercase">
+                          <span className="bg-[#F18F2C] text-white text-[9px] font-extrabold px-2 py-0.5 rounded-full uppercase">
                             Recommended
                           </span>
                         )}
                       </div>
                       <div className="mt-3">
-                        <span className="text-2xl font-black text-slate-900">
+                        <span className="text-2xl font-black text-[#0F1833]">
                           {billingCycle === "annual" ? plan.annual : plan.monthly}
                         </span>
-                        <span className="text-xs text-slate-400"> / month</span>
+                        <span className="text-xs text-[#64748B]"> / month</span>
                       </div>
-                      <ul className="mt-4 space-y-1.5 text-[11px] text-slate-600 border-t border-slate-100 pt-3">
+                      <ul className="mt-4 space-y-1.5 text-[11px] text-[#475569] border-t border-[#E2E8F0] pt-3">
                         {plan.features.map((f, i) => (
                           <li key={i} className="flex items-center gap-1.5">
-                            <Check className="w-3.5 h-3.5 text-blue-600 shrink-0" />
+                            <Check className="w-3.5 h-3.5 text-[#008C45] shrink-0" />
                             <span>{f}</span>
                           </li>
                         ))}
@@ -474,27 +474,27 @@ export default function SettingsPage() {
               </div>
 
               {/* Payment Methods & Invoices */}
-              <div className="grid grid-cols-1 sm:grid-cols-2 gap-6 pt-4 border-t border-slate-100">
-                <div className="p-5 rounded-2xl border border-slate-200 space-y-2">
-                  <h4 className="text-xs font-bold text-slate-900">Payment Settlement Methods</h4>
-                  <p className="text-[11px] text-slate-500">
+              <div className="grid grid-cols-1 sm:grid-cols-2 gap-6 pt-4 border-t border-[#E2E8F0]">
+                <div className="p-5 rounded-2xl border border-[#E2E8F0] space-y-2">
+                  <h4 className="text-xs font-bold text-[#0F1833]">Payment Settlement Methods</h4>
+                  <p className="text-[11px] text-[#475569]">
                     We accept Visa, Mastercard, American Express, UPI (India), SEPA (EU), and Corporate Bank Wire.
                   </p>
                   <button
                     onClick={() => setShowCheckoutModal(true)}
-                    className="mt-2 px-4 py-2 border border-slate-200 hover:bg-slate-50 text-slate-800 rounded-xl text-xs font-bold transition flex items-center gap-1.5"
+                    className="mt-2 px-4 py-2 border border-[#E2E8F0] hover:bg-[#FCFCFE] text-[#0F1833] rounded-xl text-xs font-bold transition flex items-center gap-1.5"
                   >
-                    <CreditCard className="w-3.5 h-3.5 text-blue-600" />
+                    <CreditCard className="w-3.5 h-3.5 text-[#D17012]" />
                     <span>Manage Payment Cards</span>
                   </button>
                 </div>
 
-                <div className="p-5 rounded-2xl border border-slate-200 space-y-2">
-                  <h4 className="text-xs font-bold text-slate-900">Tax Invoices &amp; Receipts</h4>
-                  <p className="text-[11px] text-slate-500">
+                <div className="p-5 rounded-2xl border border-[#E2E8F0] space-y-2">
+                  <h4 className="text-xs font-bold text-[#0F1833]">Tax Invoices &amp; Receipts</h4>
+                  <p className="text-[11px] text-[#475569]">
                     Tax-compliant invoices (GST in India, VAT in Europe &amp; UK) generated on every billing cycle.
                   </p>
-                  <span className="inline-block text-[11px] text-emerald-600 font-semibold bg-emerald-50 px-2.5 py-1 rounded-full border border-emerald-100 mt-2">
+                  <span className="inline-block text-[11px] text-[#008C45] font-semibold bg-[#008C45]/10 px-2.5 py-1 rounded-full border border-[#008C45]/25 mt-2">
                     Zero unpaid invoices
                   </span>
                 </div>
@@ -502,25 +502,25 @@ export default function SettingsPage() {
 
               {/* Checkout / Pay Subscription Amount Modal */}
               {showCheckoutModal && (
-                <div className="fixed inset-0 bg-slate-900/60 backdrop-blur-xs z-50 flex items-center justify-center p-4">
-                  <div className="bg-white rounded-3xl max-w-md w-full p-6 sm:p-8 space-y-6 shadow-2xl animate-in fade-in zoom-in-95">
-                    <div className="flex items-center justify-between pb-3 border-b border-slate-100">
+                <div className="fixed inset-0 bg-[#0F1833]/60 backdrop-blur-xs z-50 flex items-center justify-center p-4">
+                  <div className="bg-white rounded-3xl max-w-md w-full p-6 sm:p-8 space-y-6 shadow-2xl animate-in fade-in zoom-in-95 border border-[#E2E8F0]">
+                    <div className="flex items-center justify-between pb-3 border-b border-[#E2E8F0]">
                       <div>
-                        <h3 className="text-base font-bold text-slate-900">Confirm Subscription Activation</h3>
-                        <p className="text-xs text-slate-500 mt-0.5">{selectedPlanTier} Plan ({billingCycle})</p>
+                        <h3 className="text-base font-bold text-[#0F1833]">Confirm Subscription Activation</h3>
+                        <p className="text-xs text-[#64748B] mt-0.5">{selectedPlanTier} Plan ({billingCycle})</p>
                       </div>
                       <button
                         onClick={() => setShowCheckoutModal(false)}
-                        className="text-slate-400 hover:text-slate-600 text-lg font-bold"
+                        className="text-[#64748B] hover:text-[#0F1833] text-lg font-bold"
                       >
                         ✕
                       </button>
                     </div>
 
-                    <div className="p-4 bg-blue-50 rounded-2xl border border-blue-200 space-y-2">
+                    <div className="p-4 bg-[#FCFCFE] rounded-2xl border border-[#E2E8F0] space-y-2">
                       <div className="flex items-center justify-between text-xs">
-                        <span className="font-semibold text-slate-700">Plan Amount</span>
-                        <span className="font-black text-slate-900">
+                        <span className="font-semibold text-[#475569]">Plan Amount</span>
+                        <span className="font-black text-[#0F1833]">
                           {formatPlanPrice(
                             selectedPlanTier === "STARTER"
                               ? billingCycle === "annual" ? 159 : 199
@@ -534,25 +534,25 @@ export default function SettingsPage() {
                         </span>
                       </div>
                       <div className="flex items-center justify-between text-xs">
-                        <span className="font-semibold text-slate-700">Billing Schedule</span>
-                        <span className="font-bold text-slate-700 capitalize">{billingCycle}</span>
+                        <span className="font-semibold text-[#475569]">Billing Schedule</span>
+                        <span className="font-bold text-[#475569] capitalize">{billingCycle}</span>
                       </div>
-                      <div className="flex items-center justify-between text-xs pt-2 border-t border-blue-200">
-                        <span className="font-bold text-blue-900">Due Today</span>
-                        <span className="font-black text-blue-900 text-base">
+                      <div className="flex items-center justify-between text-xs pt-2 border-t border-[#E2E8F0]">
+                        <span className="font-bold text-[#0F1833]">Due Today</span>
+                        <span className="font-black text-[#D17012] text-base">
                           {formatPlanPrice(0, currency, country)} (14-Day Free Trial)
                         </span>
                       </div>
                     </div>
 
-                    <p className="text-[11px] text-slate-500 leading-relaxed">
+                    <p className="text-[11px] text-[#64748B] leading-relaxed">
                       Your 14-day free trial will continue uninterrupted. Payment will only be processed once your 14-day countdown concludes. You may cancel anytime before expiration with zero penalty.
                     </p>
 
                     <div className="flex items-center gap-3">
                       <button
                         onClick={() => setShowCheckoutModal(false)}
-                        className="w-1/2 py-2.5 border border-slate-200 hover:bg-slate-50 text-slate-700 rounded-xl text-xs font-bold transition"
+                        className="w-1/2 py-2.5 border border-[#E2E8F0] hover:bg-[#FCFCFE] text-[#475569] rounded-xl text-xs font-bold transition"
                       >
                         Cancel
                       </button>
@@ -564,16 +564,16 @@ export default function SettingsPage() {
                             setShowCheckoutModal(false);
                           }, 2000);
                         }}
-                        className="w-1/2 py-2.5 bg-blue-600 hover:bg-blue-700 text-white rounded-xl text-xs font-bold shadow transition flex items-center justify-center gap-1.5"
+                        className="w-1/2 py-2.5 bg-[#191D38] hover:bg-[#121528] text-white rounded-xl text-xs font-bold shadow transition flex items-center justify-center gap-1.5"
                       >
                         {checkoutSuccess ? (
                           <>
-                            <Check className="w-4 h-4 text-emerald-400" />
+                            <Check className="w-4 h-4 text-[#008C45]" />
                             <span>Activated!</span>
                           </>
                         ) : (
                           <>
-                            <Zap className="w-3.5 h-3.5 fill-current" />
+                            <Zap className="w-3.5 h-3.5 fill-current text-[#F18F2C]" />
                             <span>Confirm Plan</span>
                           </>
                         )}
@@ -588,22 +588,22 @@ export default function SettingsPage() {
           {/* TAB 3: USER PROFILE */}
           {activeTab === "Profile" && (
             <div className="space-y-6">
-              <div className="border-b border-slate-100 pb-4">
-                <h2 className="text-lg font-bold text-slate-900">Your User Profile</h2>
-                <p className="text-xs text-slate-500 mt-0.5">
+              <div className="border-b border-[#E2E8F0] pb-4">
+                <h2 className="text-lg font-bold text-[#0F1833]">Your User Profile</h2>
+                <p className="text-xs text-[#64748B] mt-0.5">
                   Update your contact details, security credentials, and view email verification status.
                 </p>
               </div>
 
-              <div className="flex items-center gap-4 p-4 bg-slate-50 rounded-2xl border border-slate-200">
-                <div className="w-14 h-14 rounded-2xl bg-blue-600 text-white font-extrabold text-xl flex items-center justify-center shadow-sm">
+              <div className="flex items-center gap-4 p-4 bg-[#FCFCFE] rounded-2xl border border-[#E2E8F0]">
+                <div className="w-14 h-14 rounded-2xl bg-[#191D38] text-[#F18F2C] font-extrabold text-xl flex items-center justify-center shadow-sm">
                   {profileName.charAt(0).toUpperCase()}
                 </div>
                 <div>
-                  <h4 className="text-sm font-bold text-slate-900">{profileName}</h4>
-                  <p className="text-xs text-slate-500">{profileEmail}</p>
-                  <span className="inline-flex items-center gap-1 text-[10px] text-emerald-600 font-bold bg-emerald-50 px-2 py-0.5 rounded-full border border-emerald-100 mt-1">
-                    <CheckCircle2 className="w-3 h-3 text-emerald-600" />
+                  <h4 className="text-sm font-bold text-[#0F1833]">{profileName}</h4>
+                  <p className="text-xs text-[#64748B]">{profileEmail}</p>
+                  <span className="inline-flex items-center gap-1 text-[10px] text-[#008C45] font-bold bg-[#008C45]/10 px-2 py-0.5 rounded-full border border-[#008C45]/25 mt-1">
+                    <CheckCircle2 className="w-3 h-3 text-[#008C45]" />
                     Google SMTP Verified
                   </span>
                 </div>
@@ -611,48 +611,48 @@ export default function SettingsPage() {
 
               <div className="space-y-4">
                 <div className="space-y-1.5">
-                  <label className="block text-xs font-bold text-slate-700">Full Name</label>
+                  <label className="block text-xs font-bold text-[#0F1833]">Full Name</label>
                   <input
                     type="text"
                     value={profileName}
                     onChange={(e) => setProfileName(e.target.value)}
-                    className="w-full px-4 py-2.5 bg-slate-50 border border-slate-200 rounded-xl text-xs font-semibold text-slate-900 focus:bg-white focus:outline-none focus:ring-2 focus:ring-blue-500"
+                    className="w-full px-4 py-2.5 bg-[#FCFCFE] border border-[#E2E8F0] rounded-xl text-xs font-semibold text-[#0F1833] focus:bg-white focus:outline-none focus:ring-2 focus:ring-[#F18F2C]"
                   />
                 </div>
 
                 <div className="space-y-1.5">
-                  <label className="block text-xs font-bold text-slate-700">Email Address (Login Identifier)</label>
+                  <label className="block text-xs font-bold text-[#0F1833]">Email Address (Login Identifier)</label>
                   <input
                     type="email"
                     disabled
                     value={profileEmail}
-                    className="w-full px-4 py-2.5 bg-slate-100 border border-slate-200 rounded-xl text-xs font-semibold text-slate-500 cursor-not-allowed"
+                    className="w-full px-4 py-2.5 bg-[#FCFCFE] border border-[#E2E8F0] rounded-xl text-xs font-semibold text-[#64748B] cursor-not-allowed"
                   />
                 </div>
               </div>
 
               {/* Password Change Card */}
-              <div className="p-5 rounded-2xl border border-slate-200 space-y-4 pt-4">
-                <h4 className="text-xs font-bold text-slate-900">Change Account Password</h4>
+              <div className="p-5 rounded-2xl border border-[#E2E8F0] space-y-4 pt-4">
+                <h4 className="text-xs font-bold text-[#0F1833]">Change Account Password</h4>
                 <div className="grid grid-cols-1 sm:grid-cols-2 gap-4">
                   <div className="space-y-1.5">
-                    <label className="block text-[11px] font-semibold text-slate-600">Current Password</label>
+                    <label className="block text-[11px] font-semibold text-[#475569]">Current Password</label>
                     <input
                       type="password"
                       placeholder="••••••••"
                       value={currentPassword}
                       onChange={(e) => setCurrentPassword(e.target.value)}
-                      className="w-full px-3 py-2 bg-slate-50 border border-slate-200 rounded-xl text-xs focus:bg-white focus:outline-none focus:ring-2 focus:ring-blue-500"
+                      className="w-full px-3 py-2 bg-[#FCFCFE] border border-[#E2E8F0] rounded-xl text-xs focus:bg-white focus:outline-none focus:ring-2 focus:ring-[#F18F2C]"
                     />
                   </div>
                   <div className="space-y-1.5">
-                    <label className="block text-[11px] font-semibold text-slate-600">New Password</label>
+                    <label className="block text-[11px] font-semibold text-[#475569]">New Password</label>
                     <input
                       type="password"
                       placeholder="Minimum 8 characters"
                       value={newPassword}
                       onChange={(e) => setNewPassword(e.target.value)}
-                      className="w-full px-3 py-2 bg-slate-50 border border-slate-200 rounded-xl text-xs focus:bg-white focus:outline-none focus:ring-2 focus:ring-blue-500"
+                      className="w-full px-3 py-2 bg-[#FCFCFE] border border-[#E2E8F0] rounded-xl text-xs focus:bg-white focus:outline-none focus:ring-2 focus:ring-[#F18F2C]"
                     />
                   </div>
                 </div>
@@ -663,58 +663,58 @@ export default function SettingsPage() {
           {/* TAB 4: INTEGRATIONS */}
           {activeTab === "Integrations" && (
             <div className="space-y-6">
-              <div className="border-b border-slate-100 pb-4">
-                <h2 className="text-lg font-bold text-slate-900">Database &amp; Platform Integrations</h2>
-                <p className="text-xs text-slate-500 mt-0.5">
+              <div className="border-b border-[#E2E8F0] pb-4">
+                <h2 className="text-lg font-bold text-[#0F1833]">Database &amp; Platform Integrations</h2>
+                <p className="text-xs text-[#64748B] mt-0.5">
                   Connected enterprise databases, memory caches, and cloud object storage services.
                 </p>
               </div>
 
               <div className="grid grid-cols-1 sm:grid-cols-2 gap-4">
-                <div className="p-4 rounded-2xl border border-slate-200 bg-slate-50/50 space-y-2">
+                <div className="p-4 rounded-2xl border border-[#E2E8F0] bg-[#FCFCFE] space-y-2">
                   <div className="flex items-center justify-between">
-                    <span className="text-xs font-bold text-slate-900">Neon PostgreSQL</span>
-                    <span className="text-[10px] text-emerald-600 font-bold bg-emerald-50 px-2 py-0.5 rounded-full border border-emerald-100">
+                    <span className="text-xs font-bold text-[#0F1833]">Neon PostgreSQL</span>
+                    <span className="text-[10px] text-[#008C45] font-bold bg-[#008C45]/10 px-2 py-0.5 rounded-full border border-[#008C45]/25">
                       Connected
                     </span>
                   </div>
-                  <p className="text-[11px] text-slate-500">
+                  <p className="text-[11px] text-[#475569]">
                     Primary relational database with automatic connection pooling and Row-Level Security.
                   </p>
                 </div>
 
-                <div className="p-4 rounded-2xl border border-slate-200 bg-slate-50/50 space-y-2">
+                <div className="p-4 rounded-2xl border border-[#E2E8F0] bg-[#FCFCFE] space-y-2">
                   <div className="flex items-center justify-between">
-                    <span className="text-xs font-bold text-slate-900">Upstash Redis</span>
-                    <span className="text-[10px] text-emerald-600 font-bold bg-emerald-50 px-2 py-0.5 rounded-full border border-emerald-100">
+                    <span className="text-xs font-bold text-[#0F1833]">Upstash Redis</span>
+                    <span className="text-[10px] text-[#008C45] font-bold bg-[#008C45]/10 px-2 py-0.5 rounded-full border border-[#008C45]/25">
                       Connected
                     </span>
                   </div>
-                  <p className="text-[11px] text-slate-500">
+                  <p className="text-[11px] text-[#475569]">
                     TLS-encrypted in-memory cache and background job coordination broker.
                   </p>
                 </div>
 
-                <div className="p-4 rounded-2xl border border-slate-200 bg-slate-50/50 space-y-2">
+                <div className="p-4 rounded-2xl border border-[#E2E8F0] bg-[#FCFCFE] space-y-2">
                   <div className="flex items-center justify-between">
-                    <span className="text-xs font-bold text-slate-900">Neon S3 Document Storage</span>
-                    <span className="text-[10px] text-emerald-600 font-bold bg-emerald-50 px-2 py-0.5 rounded-full border border-emerald-100">
+                    <span className="text-xs font-bold text-[#0F1833]">Neon S3 Document Storage</span>
+                    <span className="text-[10px] text-[#008C45] font-bold bg-[#008C45]/10 px-2 py-0.5 rounded-full border border-[#008C45]/25">
                       Connected
                     </span>
                   </div>
-                  <p className="text-[11px] text-slate-500">
+                  <p className="text-[11px] text-[#475569]">
                     S3-compatible bucket storage with AES-256 server-side encryption for datasets and reports.
                   </p>
                 </div>
 
-                <div className="p-4 rounded-2xl border border-slate-200 bg-slate-50/50 space-y-2">
+                <div className="p-4 rounded-2xl border border-[#E2E8F0] bg-[#FCFCFE] space-y-2">
                   <div className="flex items-center justify-between">
-                    <span className="text-xs font-bold text-slate-900">Google Gemini 2.5 Flash</span>
-                    <span className="text-[10px] text-emerald-600 font-bold bg-emerald-50 px-2 py-0.5 rounded-full border border-emerald-100">
+                    <span className="text-xs font-bold text-[#0F1833]">Google Gemini 2.5 Flash</span>
+                    <span className="text-[10px] text-[#008C45] font-bold bg-[#008C45]/10 px-2 py-0.5 rounded-full border border-[#008C45]/25">
                       Connected
                     </span>
                   </div>
-                  <p className="text-[11px] text-slate-500">
+                  <p className="text-[11px] text-[#475569]">
                     Generative AI Decision Copilot grounded directly in database queries and SQL tools.
                   </p>
                 </div>
@@ -725,46 +725,46 @@ export default function SettingsPage() {
           {/* TAB 5: SECURITY & COMPLIANCE */}
           {activeTab === "Security" && (
             <div className="space-y-6">
-              <div className="border-b border-slate-100 pb-4">
-                <h2 className="text-lg font-bold text-slate-900">Enterprise Security &amp; Compliance</h2>
-                <p className="text-xs text-slate-500 mt-0.5">
+              <div className="border-b border-[#E2E8F0] pb-4">
+                <h2 className="text-lg font-bold text-[#0F1833]">Enterprise Security &amp; Compliance</h2>
+                <p className="text-xs text-[#64748B] mt-0.5">
                   Multi-tenant isolation policies, encryption standards, and authentication parameters.
                 </p>
               </div>
 
-              <div className="divide-y divide-slate-100 space-y-4">
+              <div className="divide-y divide-[#E2E8F0] space-y-4">
                 <div className="flex items-center justify-between pt-2">
                   <div>
-                    <h4 className="text-xs font-bold text-slate-900">PostgreSQL Row-Level Security (RLS)</h4>
-                    <p className="text-[11px] text-slate-500 mt-0.5">
+                    <h4 className="text-xs font-bold text-[#0F1833]">PostgreSQL Row-Level Security (RLS)</h4>
+                    <p className="text-[11px] text-[#475569] mt-0.5">
                       Strict organization-level data segregation enforced at the database kernel level.
                     </p>
                   </div>
-                  <span className="text-xs text-emerald-600 font-bold bg-emerald-50 px-3 py-1 rounded-full border border-emerald-100">
+                  <span className="text-xs text-[#008C45] font-bold bg-[#008C45]/10 px-3 py-1 rounded-full border border-[#008C45]/25">
                     Active &amp; Enforced
                   </span>
                 </div>
 
                 <div className="flex items-center justify-between pt-4">
                   <div>
-                    <h4 className="text-xs font-bold text-slate-900">Password Encryption Standard</h4>
-                    <p className="text-[11px] text-slate-500 mt-0.5">
+                    <h4 className="text-xs font-bold text-[#0F1833]">Password Encryption Standard</h4>
+                    <p className="text-[11px] text-[#475569] mt-0.5">
                       Argon2id state-of-the-art memory-hard cryptographic password hashing.
                     </p>
                   </div>
-                  <span className="text-xs text-slate-700 font-semibold bg-slate-100 px-3 py-1 rounded-full">
+                  <span className="text-xs text-[#0F1833] font-semibold bg-[#FCFCFE] border border-[#E2E8F0] px-3 py-1 rounded-full">
                     Argon2id Active
                   </span>
                 </div>
 
                 <div className="flex items-center justify-between pt-4">
                   <div>
-                    <h4 className="text-xs font-bold text-slate-900">Session Inactivity Timeout</h4>
-                    <p className="text-[11px] text-slate-500 mt-0.5">
+                    <h4 className="text-xs font-bold text-[#0F1833]">Session Inactivity Timeout</h4>
+                    <p className="text-[11px] text-[#475569] mt-0.5">
                       Automatically revoke session tokens after prolonged inactivity.
                     </p>
                   </div>
-                  <select className="px-3 py-1.5 bg-slate-50 border border-slate-200 rounded-xl text-xs font-semibold text-slate-700">
+                  <select className="px-3 py-1.5 bg-[#FCFCFE] border border-[#E2E8F0] rounded-xl text-xs font-semibold text-[#0F1833]">
                     <option value="24h">24 Hours (Default)</option>
                     <option value="8h">8 Hours</option>
                     <option value="1h">1 Hour</option>
@@ -777,9 +777,9 @@ export default function SettingsPage() {
           {/* TAB 6: NOTIFICATIONS */}
           {activeTab === "Notifications" && (
             <div className="space-y-6">
-              <div className="border-b border-slate-100 pb-4">
-                <h2 className="text-lg font-bold text-slate-900">Alerts &amp; Notification Rules</h2>
-                <p className="text-xs text-slate-500 mt-0.5">
+              <div className="border-b border-[#E2E8F0] pb-4">
+                <h2 className="text-lg font-bold text-[#0F1833]">Alerts &amp; Notification Rules</h2>
+                <p className="text-xs text-[#64748B] mt-0.5">
                   Configure automated email dispatch and webhook triggers for operational signals.
                 </p>
               </div>
@@ -809,25 +809,25 @@ export default function SettingsPage() {
                 ].map((item) => (
                   <div
                     key={item.key}
-                    className="p-4 rounded-2xl border border-slate-200 flex items-center justify-between"
+                    className="p-4 rounded-2xl border border-[#E2E8F0] flex items-center justify-between"
                   >
                     <div>
-                      <h4 className="text-xs font-bold text-slate-900">{item.title}</h4>
-                      <p className="text-[11px] text-slate-500 mt-0.5">{item.desc}</p>
+                      <h4 className="text-xs font-bold text-[#0F1833]">{item.title}</h4>
+                      <p className="text-[11px] text-[#475569] mt-0.5">{item.desc}</p>
                     </div>
                     <input
                       type="checkbox"
                       defaultChecked
-                      className="w-4 h-4 text-blue-600 rounded border-slate-300 focus:ring-blue-500"
+                      className="w-4 h-4 accent-[#F18F2C] rounded border-[#E2E8F0] focus:ring-[#F18F2C]"
                     />
                   </div>
                 ))}
               </div>
 
               {/* Slack Webhook Input */}
-              <div className="p-4 bg-slate-50 rounded-2xl border border-slate-200 space-y-2 pt-3">
-                <h4 className="text-xs font-bold text-slate-900">Slack Incoming Webhook URL</h4>
-                <p className="text-[11px] text-slate-500">
+              <div className="p-4 bg-[#FCFCFE] rounded-2xl border border-[#E2E8F0] space-y-2 pt-3">
+                <h4 className="text-xs font-bold text-[#0F1833]">Slack Incoming Webhook URL</h4>
+                <p className="text-[11px] text-[#475569]">
                   Broadcast anomaly alerts directly into your private Slack #business-alerts channel.
                 </p>
                 <input
@@ -835,7 +835,7 @@ export default function SettingsPage() {
                   placeholder="https://hooks.slack.com/services/T00/B00/XXXX"
                   value={slackWebhook}
                   onChange={(e) => setSlackWebhook(e.target.value)}
-                  className="w-full px-3.5 py-2 bg-white border border-slate-200 rounded-xl text-xs text-slate-800 focus:outline-none focus:ring-2 focus:ring-blue-500"
+                  className="w-full px-3.5 py-2 bg-white border border-[#E2E8F0] rounded-xl text-xs text-[#0F1833] focus:outline-none focus:ring-2 focus:ring-[#F18F2C]"
                 />
               </div>
             </div>

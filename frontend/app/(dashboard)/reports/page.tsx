@@ -23,7 +23,7 @@ export default function ReportsPage() {
       title: "Business Performance",
       subtitle: "Comprehensive overview of KPIs, revenue trends, and operational margin ratios",
       icon: BarChart3,
-      iconBg: "bg-blue-50 text-blue-600 border-blue-200",
+      iconBg: "bg-[#F18F2C]/10 text-[#D17012] border-[#F18F2C]/30",
       endpoint: "/analytics/summary",
     },
     {
@@ -31,7 +31,7 @@ export default function ReportsPage() {
       title: "Sales Report",
       subtitle: "Detailed sales volume, average order values, and category profitability analysis",
       icon: TrendingUp,
-      iconBg: "bg-emerald-50 text-emerald-600 border-emerald-200",
+      iconBg: "bg-[#008C45]/10 text-[#008C45] border-[#008C45]/30",
       endpoint: "/analytics/sales",
     },
     {
@@ -39,7 +39,7 @@ export default function ReportsPage() {
       title: "Inventory Report",
       subtitle: "Stock levels, replenishment thresholds, stockout risk assessments, and turnover rate",
       icon: Boxes,
-      iconBg: "bg-amber-50 text-amber-600 border-amber-200",
+      iconBg: "bg-[#D97706]/10 text-[#D97706] border-[#D97706]/30",
       endpoint: "/analytics/inventory",
     },
     {
@@ -47,7 +47,7 @@ export default function ReportsPage() {
       title: "Financial Summary",
       subtitle: "Profitability statement, COGS breakdown, gross margin percentages, and expense tracking",
       icon: DollarSign,
-      iconBg: "bg-indigo-50 text-indigo-600 border-indigo-200",
+      iconBg: "bg-[#191D38]/10 text-[#191D38] border-[#191D38]/20",
       endpoint: "/analytics/financial",
     },
   ];
@@ -78,21 +78,21 @@ export default function ReportsPage() {
       {/* Page Header matching mockup */}
       <div className="flex flex-col md:flex-row md:items-center justify-between gap-4">
         <div>
-          <h1 className="text-2xl font-bold text-slate-900 tracking-tight flex items-center gap-2">
-            <FileText className="w-7 h-7 text-blue-600" />
+          <h1 className="text-2xl font-bold text-[#0F1833] tracking-tight flex items-center gap-2">
+            <FileText className="w-7 h-7 text-[#D17012]" />
             Reports
           </h1>
-          <p className="text-sm text-slate-500 mt-1">
+          <p className="text-sm text-[#64748B] mt-1">
             Generate and download reports with verified database metrics
           </p>
         </div>
 
         <div className="flex items-center gap-2">
-          <Calendar className="w-4 h-4 text-slate-400" />
+          <Calendar className="w-4 h-4 text-[#64748B]" />
           <select
             value={dateRange}
             onChange={(e) => setDateRange(e.target.value)}
-            className="px-3 py-1.5 bg-white border border-slate-200 rounded-lg text-xs font-semibold text-slate-700 shadow-2xs focus:outline-hidden"
+            className="px-3 py-1.5 bg-white border border-[#E2E8F0] rounded-lg text-xs font-semibold text-[#0F1833] shadow-2xs focus:outline-hidden focus:ring-2 focus:ring-[#F18F2C]"
           >
             <option value="today">Today</option>
             <option value="7d">Last 7 Days</option>
@@ -111,35 +111,35 @@ export default function ReportsPage() {
           return (
             <div
               key={report.id}
-              className="bg-white rounded-xl border border-slate-200 p-6 shadow-2xs hover:border-slate-300 transition flex flex-col justify-between"
+              className="bg-white rounded-xl border border-[#E2E8F0] p-6 shadow-2xs hover:border-[#F18F2C]/50 transition flex flex-col justify-between"
             >
               <div>
                 <div className="flex items-start justify-between">
                   <div className={`w-10 h-10 rounded-lg flex items-center justify-center border ${report.iconBg}`}>
                     <Icon className="w-5 h-5" />
                   </div>
-                  <span className="text-[11px] font-semibold text-slate-400 font-mono">
+                  <span className="text-[11px] font-semibold text-[#64748B] font-mono">
                     JSON / CSV Ready
                   </span>
                 </div>
 
-                <h3 className="font-semibold text-slate-900 text-base mt-4">
+                <h3 className="font-semibold text-[#0F1833] text-base mt-4">
                   {report.title}
                 </h3>
-                <p className="text-xs text-slate-500 mt-1 leading-relaxed">
+                <p className="text-xs text-[#475569] mt-1 leading-relaxed">
                   {report.subtitle}
                 </p>
               </div>
 
-              <div className="mt-6 pt-4 border-t border-slate-100 flex items-center justify-between">
-                <span className="text-xs text-emerald-600 font-medium flex items-center gap-1">
+              <div className="mt-6 pt-4 border-t border-[#E2E8F0] flex items-center justify-between">
+                <span className="text-xs text-[#008C45] font-medium flex items-center gap-1">
                   <CheckCircle2 className="w-3.5 h-3.5" /> Verified Ledger
                 </span>
 
                 <button
                   onClick={() => handleDownload(report)}
                   disabled={isCurrent}
-                  className="inline-flex items-center gap-1.5 px-3 py-1.5 bg-slate-50 hover:bg-slate-100 border border-slate-200 text-slate-700 text-xs font-semibold rounded-lg transition disabled:opacity-50"
+                  className="inline-flex items-center gap-1.5 px-3 py-1.5 bg-[#191D38] hover:bg-[#121528] text-white text-xs font-semibold rounded-lg transition disabled:opacity-50"
                 >
                   <Download className={`w-3.5 h-3.5 ${isCurrent ? "animate-bounce" : ""}`} />
                   {isCurrent ? "Exporting..." : "Export Report"}

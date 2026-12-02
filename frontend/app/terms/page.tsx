@@ -10,20 +10,20 @@ export default function TermsAndConditionsPage() {
   const lastUpdated = "November 21, 2026";
 
   return (
-    <div className="min-h-screen bg-white text-slate-900 font-sans selection:bg-blue-600 selection:text-white flex flex-col">
+    <div className="min-h-screen bg-[#FCFCFE] text-[#0F1833] font-sans selection:bg-[#F18F2C] selection:text-white flex flex-col">
       <MarketingNavbar />
 
       {/* Header */}
-      <section className="bg-slate-50 border-b border-slate-200 py-12 px-6">
+      <section className="bg-white border-b border-[#E2E8F0] py-12 px-6">
         <div className="max-w-4xl mx-auto space-y-3">
-          <div className="inline-flex items-center gap-2 px-3 py-1 rounded-full bg-blue-100 text-blue-700 text-xs font-semibold">
+          <div className="inline-flex items-center gap-2 px-3 py-1 rounded-full bg-[#F18F2C]/10 border border-[#F18F2C]/20 text-[#D17012] text-xs font-semibold">
             <Scale className="w-3.5 h-3.5" />
             Terms of Service
           </div>
-          <h1 className="text-3xl sm:text-4xl font-extrabold text-slate-900 tracking-tight">
+          <h1 className="text-3xl sm:text-4xl font-extrabold text-[#0F1833] tracking-tight">
             Terms &amp; Conditions
           </h1>
-          <p className="text-xs sm:text-sm text-slate-500">
+          <p className="text-xs sm:text-sm text-[#64748B]">
             Last Updated: {lastUpdated} • Version 2.1 (Enterprise SaaS Terms)
           </p>
         </div>
@@ -31,16 +31,16 @@ export default function TermsAndConditionsPage() {
 
       {/* Main Content */}
       <section className="py-12 px-6 max-w-4xl mx-auto w-full flex-1">
-        <div className="prose prose-slate max-w-none space-y-8 text-xs sm:text-sm text-slate-700 leading-relaxed">
-          <div className="p-6 rounded-2xl bg-slate-50 border border-slate-200 space-y-2">
-            <span className="font-bold text-slate-900 block text-sm">Agreement Summary</span>
-            <p className="text-xs text-slate-600">
+        <div className="prose prose-slate max-w-none space-y-8 text-xs sm:text-sm text-[#475569] leading-relaxed">
+          <div className="p-6 rounded-2xl bg-white border border-[#E2E8F0] shadow-xs space-y-2">
+            <span className="font-bold text-[#0F1833] block text-sm">Agreement Summary</span>
+            <p className="text-xs text-[#475569]">
               By accessing or using the MarginPilot AI platform, services, or APIs, you agree on behalf of your organization to be bound by these Terms and Conditions. Please review these provisions carefully.
             </p>
           </div>
 
           <div className="space-y-3">
-            <h2 className="text-lg font-bold text-slate-900 border-b border-slate-200 pb-2">
+            <h2 className="text-lg font-bold text-[#0F1833] border-b border-[#E2E8F0] pb-2">
               1. Organization Accounts &amp; Tenant Governance
             </h2>
             <p>
@@ -52,13 +52,13 @@ export default function TermsAndConditionsPage() {
           </div>
 
           <div className="space-y-3">
-            <h2 className="text-lg font-bold text-slate-900 border-b border-slate-200 pb-2">
+            <h2 className="text-lg font-bold text-[#0F1833] border-b border-[#E2E8F0] pb-2">
               2. Permitted Use &amp; Platform Restrictions
             </h2>
             <p>
               MarginPilot AI grants your organization a non-exclusive, non-transferable, worldwide license to utilize our business intelligence dashboard, machine learning inference endpoints, and decision simulators. You agree not to:
             </p>
-            <ul className="list-disc pl-5 space-y-1.5 text-xs text-slate-600">
+            <ul className="list-disc pl-5 space-y-1.5 text-xs text-[#475569]">
               <li>Attempt to bypass, defeat, or tamper with organization Row-Level Security (RLS) or multi-tenant database isolation.</li>
               <li>Reverse engineer, decompile, or reconstruct the underlying algorithmic weights or source code.</li>
               <li>Upload malicious code, corrupted payloads, or intentionally fraudulent data intended to disrupt service infrastructure.</li>
@@ -67,7 +67,7 @@ export default function TermsAndConditionsPage() {
           </div>
 
           <div className="space-y-3">
-            <h2 className="text-lg font-bold text-slate-900 border-b border-slate-200 pb-2">
+            <h2 className="text-lg font-bold text-[#0F1833] border-b border-[#E2E8F0] pb-2">
               3. Service Level Agreement (SLA) &amp; Uptime Commitment
             </h2>
             <p>
@@ -76,13 +76,13 @@ export default function TermsAndConditionsPage() {
           </div>
 
           <div className="space-y-3">
-            <h2 className="text-lg font-bold text-slate-900 border-b border-slate-200 pb-2">
+            <h2 className="text-lg font-bold text-[#0F1833] border-b border-[#E2E8F0] pb-2">
               4. Machine Learning Predictions &amp; Decision Simulations
             </h2>
             <p>
               MarginPilot AI utilizes statistical machine learning (including XGBoost, LightGBM, and PyTorch LSTM) to provide demand forecasts, churn likelihoods, and scenario simulations. You acknowledge that:
             </p>
-            <ul className="list-disc pl-5 space-y-1.5 text-xs text-slate-600">
+            <ul className="list-disc pl-5 space-y-1.5 text-xs text-[#475569]">
               <li>
                 Predictions are probabilistic decision-support estimates derived from historical data and market assumptions.
               </li>
@@ -96,7 +96,7 @@ export default function TermsAndConditionsPage() {
           </div>
 
           <div className="space-y-3">
-            <h2 className="text-lg font-bold text-slate-900 border-b border-slate-200 pb-2">
+            <h2 className="text-lg font-bold text-[#0F1833] border-b border-[#E2E8F0] pb-2">
               5. Intellectual Property &amp; Customer Data Ownership
             </h2>
             <p>
@@ -108,7 +108,7 @@ export default function TermsAndConditionsPage() {
           </div>
 
           <div className="space-y-3">
-            <h2 className="text-lg font-bold text-slate-900 border-b border-slate-200 pb-2">
+            <h2 className="text-lg font-bold text-[#0F1833] border-b border-[#E2E8F0] pb-2">
               6. Subscription Billing, Upgrades &amp; Cancellation
             </h2>
             <p>
@@ -117,13 +117,13 @@ export default function TermsAndConditionsPage() {
           </div>
 
           <div className="space-y-3">
-            <h2 className="text-lg font-bold text-slate-900 border-b border-slate-200 pb-2">
+            <h2 className="text-lg font-bold text-[#0F1833] border-b border-[#E2E8F0] pb-2">
               7. 30-Day Refund Policy &amp; 15 Business Days Resolution SLA
             </h2>
             <p>
               We provide a transparent, risk-free subscription experience:
             </p>
-            <ul className="list-disc pl-5 space-y-1.5 text-xs text-slate-600">
+            <ul className="list-disc pl-5 space-y-1.5 text-xs text-[#475569]">
               <li>
                 <strong>30-Day Money-Back Guarantee:</strong> Customers may request a 100% full refund within thirty (30) calendar days of their initial subscription charge or renewal date.
               </li>
@@ -132,7 +132,7 @@ export default function TermsAndConditionsPage() {
               </li>
               <li>
                 For complete terms and instructions on requesting a refund, please review our official{" "}
-                <Link href="/refund" className="text-blue-600 hover:text-blue-700 font-semibold underline">
+                <Link href="/refund" className="text-[#D17012] hover:text-[#F18F2C] font-semibold underline">
                   Refund &amp; Cancellation Policy
                 </Link>
                 .
@@ -141,16 +141,16 @@ export default function TermsAndConditionsPage() {
           </div>
 
           <div className="space-y-3">
-            <h2 className="text-lg font-bold text-slate-900 border-b border-slate-200 pb-2">
+            <h2 className="text-lg font-bold text-[#0F1833] border-b border-[#E2E8F0] pb-2">
               8. Privacy, Telemetry &amp; Cookie Compliance
             </h2>
             <p>
               By utilizing MarginPilot AI, you agree to our data handling practices described in our{" "}
-              <Link href="/privacy" className="text-blue-600 hover:text-blue-700 font-semibold underline">
+              <Link href="/privacy" className="text-[#D17012] hover:text-[#F18F2C] font-semibold underline">
                 Privacy Policy
               </Link>{" "}
               and{" "}
-              <Link href="/cookies" className="text-blue-600 hover:text-blue-700 font-semibold underline">
+              <Link href="/cookies" className="text-[#D17012] hover:text-[#F18F2C] font-semibold underline">
                 Cookie Declaration
               </Link>
               . We never sell your data or use it to train public artificial intelligence models.
@@ -158,11 +158,11 @@ export default function TermsAndConditionsPage() {
           </div>
 
           <div className="space-y-3">
-            <h2 className="text-lg font-bold text-slate-900 border-b border-slate-200 pb-2">
+            <h2 className="text-lg font-bold text-[#0F1833] border-b border-[#E2E8F0] pb-2">
               9. Regional Corporate Office &amp; Inquiries
             </h2>
-            <div className="p-4 rounded-xl bg-slate-50 border border-slate-200 text-xs space-y-1 font-mono text-slate-700">
-              <p className="font-bold font-sans text-slate-900">MarginPilot AI, Inc. — Legal &amp; Compliance</p>
+            <div className="p-4 rounded-xl bg-white border border-[#E2E8F0] text-xs space-y-1 font-mono text-[#475569]">
+              <p className="font-bold font-sans text-[#0F1833]">MarginPilot AI, Inc. — Legal &amp; Compliance</p>
               <p>GIFT City / Gandhinagar, Gujarat 382355, India</p>
               <p>Inquiries: legal@marginpilot.ai • billing@marginpilot.ai</p>
             </div>

@@ -58,28 +58,28 @@ export default function CookieBanner() {
 
   return (
     <div className="fixed bottom-0 inset-x-0 z-50 p-4 sm:p-6 pointer-events-none animate-in fade-in slide-in-from-bottom-4 duration-300">
-      <div className="max-w-4xl mx-auto bg-white/98 backdrop-blur-md border border-slate-200/90 rounded-2xl shadow-2xl p-5 sm:p-6 pointer-events-auto text-slate-800">
+      <div className="max-w-4xl mx-auto bg-white/98 backdrop-blur-md border border-[#E2E8F0] rounded-2xl shadow-2xl p-5 sm:p-6 pointer-events-auto text-[#0F1833]">
         {!showPreferences ? (
           /* Main Simple Banner */
           <div className="flex flex-col lg:flex-row items-start lg:items-center justify-between gap-5">
             <div className="flex items-start gap-3.5 flex-1">
-              <div className="w-10 h-10 rounded-xl bg-blue-50 text-blue-600 flex items-center justify-center shrink-0 mt-0.5 shadow-2xs">
+              <div className="w-10 h-10 rounded-xl bg-[#F18F2C]/10 text-[#D17012] flex items-center justify-center shrink-0 mt-0.5 shadow-2xs">
                 <Cookie className="w-5 h-5 stroke-[2.2]" />
               </div>
               <div className="space-y-1">
-                <h3 className="text-xs sm:text-sm font-bold text-slate-900 flex items-center gap-2">
+                <h3 className="text-xs sm:text-sm font-bold text-[#0F1833] flex items-center gap-2">
                   <span>We value your privacy and data security</span>
-                  <span className="text-[10px] font-semibold bg-emerald-50 text-emerald-700 border border-emerald-200 px-2 py-0.5 rounded-full">
+                  <span className="text-[10px] font-semibold bg-[#008C45]/10 text-[#008C45] border border-[#008C45]/30 px-2 py-0.5 rounded-full">
                     Zero AI Model Training
                   </span>
                 </h3>
-                <p className="text-[11px] sm:text-xs text-slate-600 leading-relaxed max-w-2xl">
+                <p className="text-[11px] sm:text-xs text-[#475569] leading-relaxed max-w-2xl">
                   MarginPilot AI uses strictly necessary cookies for authentication, security, and tenant isolation. With your permission, we also use telemetry cookies to monitor model latency and improve system speed. Review our{" "}
-                  <Link href="/cookies" className="text-blue-600 hover:text-blue-700 font-semibold underline">
+                  <Link href="/cookies" className="text-[#D17012] hover:text-[#F18F2C] font-semibold underline">
                     Cookie Policy
                   </Link>{" "}
                   and{" "}
-                  <Link href="/privacy" className="text-blue-600 hover:text-blue-700 font-semibold underline">
+                  <Link href="/privacy" className="text-[#D17012] hover:text-[#F18F2C] font-semibold underline">
                     Privacy Policy
                   </Link>
                   .
@@ -92,16 +92,16 @@ export default function CookieBanner() {
               <button
                 type="button"
                 onClick={() => setShowPreferences(true)}
-                className="px-3.5 py-2 text-xs font-semibold text-slate-700 hover:text-slate-900 border border-slate-200 hover:bg-slate-50 rounded-xl transition flex items-center gap-1.5"
+                className="px-3.5 py-2 text-xs font-semibold text-[#475569] hover:text-[#0F1833] border border-[#E2E8F0] hover:bg-[#FCFCFE] rounded-xl transition flex items-center gap-1.5"
               >
-                <Settings className="w-3.5 h-3.5 text-slate-400" />
+                <Settings className="w-3.5 h-3.5 text-[#64748B]" />
                 <span>Customize</span>
               </button>
 
               <button
                 type="button"
                 onClick={handleRejectNonEssential}
-                className="px-3.5 py-2 text-xs font-semibold text-slate-700 hover:text-slate-900 border border-slate-200 hover:bg-slate-50 rounded-xl transition"
+                className="px-3.5 py-2 text-xs font-semibold text-[#475569] hover:text-[#0F1833] border border-[#E2E8F0] hover:bg-[#FCFCFE] rounded-xl transition"
               >
                 Reject Non-Essential
               </button>
@@ -109,7 +109,7 @@ export default function CookieBanner() {
               <button
                 type="button"
                 onClick={handleAcceptAll}
-                className="px-4 py-2 text-xs font-bold text-white bg-blue-600 hover:bg-blue-700 rounded-xl shadow-sm transition"
+                className="px-4 py-2 text-xs font-bold text-white bg-[#191D38] hover:bg-[#121528] rounded-xl shadow-sm transition"
               >
                 Accept All Cookies
               </button>
@@ -118,39 +118,39 @@ export default function CookieBanner() {
         ) : (
           /* Granular Preferences Modal View */
           <div className="space-y-4">
-            <div className="flex items-center justify-between pb-3 border-b border-slate-100">
+            <div className="flex items-center justify-between pb-3 border-b border-[#E2E8F0]">
               <div className="flex items-center gap-2">
-                <ShieldCheck className="w-5 h-5 text-blue-600" />
-                <h3 className="text-sm font-bold text-slate-900">Cookie &amp; Data Preferences</h3>
+                <ShieldCheck className="w-5 h-5 text-[#D17012]" />
+                <h3 className="text-sm font-bold text-[#0F1833]">Cookie &amp; Data Preferences</h3>
               </div>
               <button
                 type="button"
                 onClick={() => setShowPreferences(false)}
-                className="p-1 text-slate-400 hover:text-slate-600 rounded-lg hover:bg-slate-100 transition"
+                className="p-1 text-[#64748B] hover:text-[#0F1833] rounded-lg hover:bg-[#FCFCFE] transition"
               >
                 <X className="w-4 h-4" />
               </button>
             </div>
 
-            <div className="space-y-3 text-xs text-slate-600">
+            <div className="space-y-3 text-xs text-[#475569]">
               {/* Category 1: Strictly Necessary */}
-              <div className="p-3 bg-slate-50 border border-slate-200 rounded-xl flex items-center justify-between">
+              <div className="p-3 bg-[#FCFCFE] border border-[#E2E8F0] rounded-xl flex items-center justify-between">
                 <div>
-                  <p className="font-bold text-slate-900">Strictly Necessary Cookies</p>
-                  <p className="text-[11px] text-slate-500">
+                  <p className="font-bold text-[#0F1833]">Strictly Necessary Cookies</p>
+                  <p className="text-[11px] text-[#64748B]">
                     Required for JWT session authentication, tenant routing, and CSRF protection. Cannot be disabled.
                   </p>
                 </div>
-                <span className="text-[11px] font-bold text-slate-400 bg-slate-200 px-2 py-0.5 rounded">
+                <span className="text-[11px] font-bold text-[#475569] bg-[#E2E8F0] px-2 py-0.5 rounded">
                   Always Active
                 </span>
               </div>
 
               {/* Category 2: Performance & Latency */}
-              <div className="p-3 bg-white border border-slate-200 rounded-xl flex items-center justify-between">
+              <div className="p-3 bg-white border border-[#E2E8F0] rounded-xl flex items-center justify-between">
                 <div>
-                  <p className="font-bold text-slate-900">Performance &amp; Model Latency</p>
-                  <p className="text-[11px] text-slate-500">
+                  <p className="font-bold text-[#0F1833]">Performance &amp; Model Latency</p>
+                  <p className="text-[11px] text-[#64748B]">
                     Measures query execution times, ML inference response rates, and Redis cache hit ratios.
                   </p>
                 </div>
@@ -158,7 +158,7 @@ export default function CookieBanner() {
                   type="button"
                   onClick={() => setPerformanceEnabled(!performanceEnabled)}
                   className={`w-11 h-6 rounded-full transition-colors flex items-center px-1 ${
-                    performanceEnabled ? "bg-blue-600 justify-end" : "bg-slate-200 justify-start"
+                    performanceEnabled ? "bg-[#F18F2C] justify-end" : "bg-[#E2E8F0] justify-start"
                   }`}
                 >
                   <div className="w-4 h-4 rounded-full bg-white shadow-sm" />
@@ -166,10 +166,10 @@ export default function CookieBanner() {
               </div>
 
               {/* Category 3: Analytics & Usage */}
-              <div className="p-3 bg-white border border-slate-200 rounded-xl flex items-center justify-between">
+              <div className="p-3 bg-white border border-[#E2E8F0] rounded-xl flex items-center justify-between">
                 <div>
-                  <p className="font-bold text-slate-900">Analytics &amp; Feature Engagement</p>
-                  <p className="text-[11px] text-slate-500">
+                  <p className="font-bold text-[#0F1833]">Analytics &amp; Feature Engagement</p>
+                  <p className="text-[11px] text-[#64748B]">
                     Anonymized usage counts to prioritize upcoming features, integrations, and ML models.
                   </p>
                 </div>
@@ -177,7 +177,7 @@ export default function CookieBanner() {
                   type="button"
                   onClick={() => setAnalyticsEnabled(!analyticsEnabled)}
                   className={`w-11 h-6 rounded-full transition-colors flex items-center px-1 ${
-                    analyticsEnabled ? "bg-blue-600 justify-end" : "bg-slate-200 justify-start"
+                    analyticsEnabled ? "bg-[#F18F2C] justify-end" : "bg-[#E2E8F0] justify-start"
                   }`}
                 >
                   <div className="w-4 h-4 rounded-full bg-white shadow-sm" />
@@ -185,22 +185,22 @@ export default function CookieBanner() {
               </div>
             </div>
 
-            <div className="flex items-center justify-between pt-2 border-t border-slate-100">
-              <Link href="/cookies" className="text-xs font-semibold text-blue-600 hover:text-blue-700 underline">
+            <div className="flex items-center justify-between pt-2 border-t border-[#E2E8F0]">
+              <Link href="/cookies" className="text-xs font-semibold text-[#D17012] hover:text-[#F18F2C] underline">
                 View Full Cookie Policy
               </Link>
               <div className="flex items-center gap-2">
                 <button
                   type="button"
                   onClick={() => setShowPreferences(false)}
-                  className="px-3 py-1.5 text-xs font-semibold text-slate-600 hover:text-slate-800"
+                  className="px-3 py-1.5 text-xs font-semibold text-[#64748B] hover:text-[#0F1833]"
                 >
                   Cancel
                 </button>
                 <button
                   type="button"
                   onClick={handleSavePreferences}
-                  className="px-4 py-1.5 text-xs font-bold text-white bg-blue-600 hover:bg-blue-700 rounded-lg shadow-sm"
+                  className="px-4 py-1.5 text-xs font-bold text-white bg-[#191D38] hover:bg-[#121528] rounded-lg shadow-sm"
                 >
                   Save Preferences
                 </button>

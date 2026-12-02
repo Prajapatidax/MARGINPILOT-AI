@@ -62,7 +62,7 @@ export default function FeaturesPage() {
         "Negative-margin order warnings catching discount leakages in real-time",
       ],
       icon: LineChart,
-      color: "text-blue-600 bg-blue-50 border-blue-200",
+      color: "text-[#191D38] bg-[#191D38]/10 border-[#191D38]/20",
     },
     {
       id: "forecasting",
@@ -81,7 +81,7 @@ export default function FeaturesPage() {
         "Continuous automated retraining triggered when data distribution drift is detected",
       ],
       icon: TrendingUp,
-      color: "text-emerald-600 bg-emerald-50 border-emerald-200",
+      color: "text-[#008C45] bg-[#008C45]/10 border-[#008C45]/20",
     },
     {
       id: "copilot",
@@ -100,7 +100,7 @@ export default function FeaturesPage() {
         "Document intelligence querying supplier invoices, freight bills, and vendor contracts",
       ],
       icon: Bot,
-      color: "text-indigo-600 bg-indigo-50 border-indigo-200",
+      color: "text-[#D17012] bg-[#F18F2C]/10 border-[#F18F2C]/20",
     },
     {
       id: "simulator",
@@ -119,7 +119,7 @@ export default function FeaturesPage() {
         "Dynamic reorder buffer adjustments under simulated demand volatility",
       ],
       icon: Sliders,
-      color: "text-purple-600 bg-purple-50 border-purple-200",
+      color: "text-[#191D38] bg-[#191D38]/10 border-[#191D38]/20",
     },
     {
       id: "churn",
@@ -138,7 +138,7 @@ export default function FeaturesPage() {
         "Direct webhook triggers to CRM and email sequences for automated retention",
       ],
       icon: Users,
-      color: "text-teal-600 bg-teal-50 border-teal-200",
+      color: "text-[#008C45] bg-[#008C45]/10 border-[#008C45]/20",
     },
     {
       id: "inventory",
@@ -157,7 +157,7 @@ export default function FeaturesPage() {
         "Fast-moving vs. slow-moving inventory classification with automated reorder alerts",
       ],
       icon: Boxes,
-      color: "text-amber-600 bg-amber-50 border-amber-200",
+      color: "text-[#D97706] bg-[#D97706]/10 border-[#D97706]/20",
     },
     {
       id: "anomalies",
@@ -176,7 +176,7 @@ export default function FeaturesPage() {
         "Supplier invoice mismatch detection catching uncontracted price increases",
       ],
       icon: AlertTriangle,
-      color: "text-rose-600 bg-rose-50 border-rose-200",
+      color: "text-[#DC2626] bg-[#DC2626]/10 border-[#DC2626]/20",
     },
     {
       id: "suppliers",
@@ -195,7 +195,7 @@ export default function FeaturesPage() {
         "Alternative supplier recommendations when critical item lead times surge",
       ],
       icon: Truck,
-      color: "text-cyan-600 bg-cyan-50 border-cyan-200",
+      color: "text-[#D17012] bg-[#F18F2C]/10 border-[#F18F2C]/20",
     },
   ];
 
@@ -376,7 +376,7 @@ export default function FeaturesPage() {
 
           {/* Right Visual Card */}
           <div className="lg:col-span-6 relative">
-            <div className="rounded-3xl overflow-hidden border border-slate-200 shadow-xl bg-slate-900 relative">
+            <div className="rounded-3xl overflow-hidden border border-[#E2E8F0] shadow-xl bg-[#0F1833] relative">
               <img
                 src="/images/neural-network.jpg"
                 alt="PyTorch Neural Network Demand Forecasting"
@@ -384,11 +384,11 @@ export default function FeaturesPage() {
               />
 
               {/* Glassmorphic UI Overlay Card */}
-              <div className="absolute inset-4 sm:inset-6 flex flex-col justify-between bg-slate-900/80 backdrop-blur-md rounded-2xl p-5 border border-white/10 text-white">
+              <div className="absolute inset-4 sm:inset-6 flex flex-col justify-between bg-[#0F1833]/85 backdrop-blur-md rounded-2xl p-5 border border-white/10 text-white">
                 <div className="flex items-center justify-between">
                   <div className="flex items-center gap-2">
-                    <div className="w-2.5 h-2.5 rounded-full bg-emerald-400 animate-pulse" />
-                    <span className="text-xs font-bold tracking-wider uppercase text-emerald-400">
+                    <div className="w-2.5 h-2.5 rounded-full bg-[#008C45] animate-pulse" />
+                    <span className="text-xs font-bold tracking-wider uppercase text-[#008C45]">
                       LSTM Model Active • Multi-Layer Recurrent
                     </span>
                   </div>
@@ -398,10 +398,10 @@ export default function FeaturesPage() {
                 </div>
 
                 {/* Simulated Chart Visual */}
-                <div className="my-3 p-4 rounded-xl bg-slate-950/70 border border-white/5 space-y-3">
+                <div className="my-3 p-4 rounded-xl bg-[#191D38]/80 border border-white/5 space-y-3">
                   <div className="flex items-center justify-between text-xs">
                     <span className="text-slate-400 font-medium">90-Day Demand Trajectory (SKU: WH-8491)</span>
-                    <span className="text-emerald-400 font-bold">+18.4% Expected Surge</span>
+                    <span className="text-[#008C45] font-bold">+18.4% Expected Surge</span>
                   </div>
 
                   {/* Visual SVG Wave Chart */}
@@ -409,8 +409,8 @@ export default function FeaturesPage() {
                     <svg className="w-full h-full overflow-visible" viewBox="0 0 400 100" preserveAspectRatio="none">
                       <defs>
                         <linearGradient id="forecastGrad" x1="0%" y1="0%" x2="0%" y2="100%">
-                          <stop offset="0%" stopColor="#10b981" stopOpacity="0.35" />
-                          <stop offset="100%" stopColor="#10b981" stopOpacity="0.0" />
+                          <stop offset="0%" stopColor="#E17310" stopOpacity="0.35" />
+                          <stop offset="100%" stopColor="#E17310" stopOpacity="0.0" />
                         </linearGradient>
                       </defs>
                       {/* Area */}
@@ -422,26 +422,26 @@ export default function FeaturesPage() {
                       <path
                         d="M0,70 Q50,60 100,65 T200,45"
                         fill="none"
-                        stroke="#38bdf8"
+                        stroke="#E17310"
                         strokeWidth="2.5"
                       />
                       {/* Forecast dashed line */}
                       <path
                         d="M200,45 T300,30 T400,20"
                         fill="none"
-                        stroke="#34d399"
+                        stroke="#008C45"
                         strokeWidth="2.5"
                         strokeDasharray="4 4"
                       />
                       {/* Anchor Dot */}
-                      <circle cx="200" cy="45" r="4" fill="#ffffff" stroke="#10b981" strokeWidth="2" />
+                      <circle cx="200" cy="45" r="4" fill="#ffffff" stroke="#E17310" strokeWidth="2" />
                     </svg>
                   </div>
 
                   <div className="flex items-center justify-between text-[10px] text-slate-400 font-mono pt-1 border-t border-white/5">
                     <span>Oct (Historical)</span>
                     <span className="text-white font-bold">Today (T-0)</span>
-                    <span className="text-emerald-300">Dec (+90 Days Forecast)</span>
+                    <span className="text-[#008C45]">Dec (+90 Days Forecast)</span>
                   </div>
                 </div>
 
@@ -1095,14 +1095,14 @@ export default function FeaturesPage() {
 
             {/* Box 4 */}
             <div className="p-6 bg-[#191D38] rounded-3xl border border-white/10 space-y-3 hover:border-[#F18F2C]/50 transition-colors">
-              <div className="w-10 h-10 rounded-xl bg-indigo-500/10 text-indigo-400 flex items-center justify-center">
+              <div className="w-10 h-10 rounded-xl bg-[#F18F2C]/10 text-[#F18F2C] flex items-center justify-center">
                 <ShieldCheck className="w-5 h-5" />
               </div>
               <h4 className="text-base font-bold text-white">Zero Public AI Training</h4>
               <p className="text-xs text-slate-300 leading-relaxed">
                 Your proprietary business transactions, customer records, and supplier rates are never used to train public LLM models.
               </p>
-              <div className="text-[11px] text-indigo-300 font-mono">SOC 2 &amp; GDPR Compliant</div>
+              <div className="text-[11px] text-[#F18F2C] font-mono">SOC 2 &amp; GDPR Compliant</div>
             </div>
           </div>
         </div>

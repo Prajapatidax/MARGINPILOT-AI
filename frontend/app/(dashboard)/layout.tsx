@@ -18,17 +18,17 @@ export default function DashboardLayout({ children }: { children: React.ReactNod
 
   if (isLoading) {
     return (
-      <div className="h-screen w-screen flex items-center justify-center bg-slate-50">
+      <div className="h-screen w-screen flex items-center justify-center bg-[#FCFCFE]">
         <div className="flex flex-col items-center gap-3">
-          <div className="w-8 h-8 border-4 border-blue-600 border-t-transparent rounded-full animate-spin"></div>
-          <p className="text-sm font-medium text-slate-500">Loading MarginPilot AI...</p>
+          <div className="w-8 h-8 border-4 border-[#F18F2C] border-t-transparent rounded-full animate-spin"></div>
+          <p className="text-sm font-medium text-[#64748B]">Loading MarginPilot AI...</p>
         </div>
       </div>
     );
   }
 
   return (
-    <div className="flex h-screen bg-slate-50 overflow-hidden font-sans">
+    <div className="flex h-screen bg-[#FCFCFE] text-[#0F1833] overflow-hidden font-sans selection:bg-[#F18F2C] selection:text-white">
       <Sidebar />
       <div className="flex-1 flex flex-col min-w-0 overflow-hidden">
         <Header />

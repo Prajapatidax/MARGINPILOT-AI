@@ -470,12 +470,12 @@ export default function IndustriesPage() {
                     </span>
                   </div>
 
-                  <div className="p-3 rounded-xl bg-slate-950/70 border border-white/5 flex items-center justify-between text-xs">
+                  <div className="p-3 rounded-xl bg-[#0F1833]/80 border border-white/5 flex items-center justify-between text-xs">
                     <div>
                       <div className="font-bold text-white">60-Day Component Procurement Buffer</div>
                       <div className="text-[11px] text-slate-400">Lead-time delay predicted for hydraulic seals (+8 days)</div>
                     </div>
-                    <span className="px-2 py-0.5 rounded-full bg-indigo-500/20 text-indigo-300 text-[10px] font-bold">
+                    <span className="px-2 py-0.5 rounded-full bg-[#F18F2C]/20 text-[#F18F2C] text-[10px] font-bold">
                       Auto-Reordered
                     </span>
                   </div>
@@ -488,7 +488,7 @@ export default function IndustriesPage() {
                   </div>
                   <div className="p-2 rounded-lg bg-white/5 border border-white/5">
                     <div className="text-[10px] text-slate-400">Scrap Rate</div>
-                    <div className="text-xs font-bold text-indigo-400 mt-0.5">0.6%</div>
+                    <div className="text-xs font-bold text-white mt-0.5">0.6%</div>
                   </div>
                   <div className="p-2 rounded-lg bg-white/5 border border-white/5">
                     <div className="text-[10px] text-slate-400">Payback Period</div>
@@ -826,7 +826,7 @@ export default function IndustriesPage() {
                   </div>
                   <div className="p-2 rounded-lg bg-white/5 border border-white/5">
                     <div className="text-[10px] text-slate-400">On-Time SLA</div>
-                    <div className="text-xs font-bold text-indigo-400 mt-0.5">98.6%</div>
+                    <div className="text-xs font-bold text-white mt-0.5">98.6%</div>
                   </div>
                 </div>
               </div>

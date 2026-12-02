@@ -52,9 +52,9 @@ export const Sidebar: React.FC = () => {
   const { user } = useAuth();
 
   return (
-    <aside className="w-64 bg-white border-r border-slate-200 flex flex-col h-screen select-none">
+    <aside className="w-64 bg-white border-r border-[#E2E8F0] flex flex-col h-screen select-none">
       {/* Brand Logo */}
-      <Link href="/dashboard" className="h-16 flex items-center px-5 border-b border-slate-100 gap-2 hover:opacity-90 transition-opacity">
+      <Link href="/dashboard" className="h-16 flex items-center px-5 border-b border-[#E2E8F0] gap-2 hover:opacity-90 transition-opacity">
         <img
           src="/logo.png"
           alt="MarginPilot AI"
@@ -73,11 +73,11 @@ export const Sidebar: React.FC = () => {
               href={item.href}
               className={`flex items-center gap-3 px-3 py-2 rounded-lg text-sm font-medium transition-colors ${
                 isActive
-                  ? "bg-blue-50 text-blue-600 font-semibold"
-                  : "text-slate-600 hover:bg-slate-50 hover:text-slate-900"
+                  ? "bg-[#F18F2C]/10 text-[#D17012] font-semibold"
+                  : "text-[#475569] hover:bg-[#FCFCFE] hover:text-[#0F1833]"
               }`}
             >
-              <Icon className={`w-4 h-4 ${isActive ? "text-blue-600" : "text-slate-400"}`} />
+              <Icon className={`w-4 h-4 ${isActive ? "text-[#D17012]" : "text-[#64748B]"}`} />
               <span>{item.name}</span>
             </Link>
           );
@@ -89,34 +89,34 @@ export const Sidebar: React.FC = () => {
             href="/admin"
             className={`flex items-center gap-3 px-3 py-2 rounded-lg text-sm font-medium transition-colors ${
               pathname === "/admin"
-                ? "bg-purple-50 text-purple-600 font-semibold"
-                : "text-purple-600 hover:bg-purple-50"
+                ? "bg-[#191D38]/10 text-[#191D38] font-semibold"
+                : "text-[#191D38] hover:bg-[#FCFCFE]"
             }`}
           >
-            <ShieldCheck className="w-4 h-4 text-purple-600" />
+            <ShieldCheck className="w-4 h-4 text-[#D17012]" />
             <span>Admin Console</span>
           </Link>
         )}
       </nav>
 
       {/* Footer Nav */}
-      <div className="p-3 border-t border-slate-100 space-y-1">
+      <div className="p-3 border-t border-[#E2E8F0] space-y-1">
         <Link
           href="/settings"
           className={`flex items-center gap-3 px-3 py-2 rounded-lg text-sm font-medium transition-colors ${
             pathname === "/settings"
-              ? "bg-blue-50 text-blue-600 font-semibold"
-              : "text-slate-600 hover:bg-slate-50 hover:text-slate-900"
+              ? "bg-[#F18F2C]/10 text-[#D17012] font-semibold"
+              : "text-[#475569] hover:bg-[#FCFCFE] hover:text-[#0F1833]"
           }`}
         >
-          <Settings className="w-4 h-4 text-slate-400" />
+          <Settings className={`w-4 h-4 ${pathname === "/settings" ? "text-[#D17012]" : "text-[#64748B]"}`} />
           <span>Settings</span>
         </Link>
         <Link
           href="/status"
-          className="flex items-center gap-3 px-3 py-2 rounded-lg text-sm font-medium text-slate-600 hover:bg-slate-50 hover:text-slate-900 transition-colors"
+          className="flex items-center gap-3 px-3 py-2 rounded-lg text-sm font-medium text-[#475569] hover:bg-[#FCFCFE] hover:text-[#0F1833] transition-colors"
         >
-          <Activity className="w-4 h-4 text-emerald-500" />
+          <Activity className="w-4 h-4 text-[#008C45]" />
           <span>System Status</span>
         </Link>
       </div>

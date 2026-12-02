@@ -528,14 +528,14 @@ export default function PricingPage() {
 
             {/* Guarantee 4: Instant Parity */}
             <div className="space-y-2">
-              <div className="w-10 h-10 rounded-xl bg-indigo-500/20 border border-indigo-400/30 flex items-center justify-center text-indigo-400">
+              <div className="w-10 h-10 rounded-xl bg-[#F18F2C]/20 border border-[#F18F2C]/30 flex items-center justify-center text-[#F18F2C]">
                 <Globe2 className="w-5 h-5" />
               </div>
               <h4 className="text-sm font-bold text-white">Fair Global FX Parity</h4>
               <p className="text-xs text-slate-300 leading-relaxed">
                 Transparent localized pricing across 12 economies with real-time fair market exchange rates. Zero international markup.
               </p>
-              <span className="text-[11px] text-indigo-300 font-semibold">12 Currencies Supported</span>
+              <span className="text-[11px] text-[#F18F2C] font-semibold">12 Currencies Supported</span>
             </div>
           </div>
         </div>

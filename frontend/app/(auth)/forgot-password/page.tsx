@@ -41,8 +41,8 @@ export default function ForgotPasswordPage() {
   };
 
   return (
-    <div className="min-h-screen bg-slate-50 flex items-center justify-center p-4 selection:bg-blue-600 selection:text-white">
-      <div className="w-full max-w-md bg-white rounded-2xl border border-slate-200 shadow-sm p-8 space-y-6">
+    <div className="min-h-screen bg-[#FCFCFE] flex items-center justify-center p-4 selection:bg-[#F18F2C] selection:text-white">
+      <div className="w-full max-w-md bg-white rounded-2xl border border-[#E2E8F0] shadow-sm p-8 space-y-6">
         {/* Brand Logo & Header */}
         <div className="text-center space-y-3">
           <Link href="/" className="inline-flex items-center justify-center transition-opacity hover:opacity-95">
@@ -52,10 +52,10 @@ export default function ForgotPasswordPage() {
               className="h-10 sm:h-12 w-auto object-contain mx-auto"
             />
           </Link>
-          <h1 className="text-2xl font-bold text-slate-900 tracking-tight">
+          <h1 className="text-2xl font-bold text-[#0F1833] tracking-tight">
             {isSuccess ? "Check Your Email" : "Forgot Password"}
           </h1>
-          <p className="text-xs text-slate-500 max-w-xs mx-auto">
+          <p className="text-xs text-[#64748B] max-w-xs mx-auto">
             {isSuccess
               ? "We've dispatched a password reset link to your registered email address."
               : "Enter your registered email address and we'll send you a secure link to reset your password."}
@@ -64,14 +64,14 @@ export default function ForgotPasswordPage() {
 
         {/* Error Alert */}
         {error && (
-          <div className="p-3.5 bg-rose-50 border border-rose-200 rounded-xl text-rose-700 text-xs flex items-start gap-2.5">
+          <div className="p-3.5 bg-[#DC2626]/10 border border-[#DC2626]/30 rounded-xl text-[#DC2626] text-xs flex items-start gap-2.5">
             <AlertCircle className="w-4 h-4 shrink-0 mt-0.5" />
             <div className="flex-1">
               <p className="font-medium">{error}</p>
               {error.toLowerCase().includes("account not found") && (
-                <p className="mt-1 text-slate-600">
+                <p className="mt-1 text-[#475569]">
                   New to MarginPilot AI?{" "}
-                  <Link href="/register" className="text-blue-600 hover:text-blue-700 font-semibold underline">
+                  <Link href="/register" className="text-[#D17012] hover:text-[#F18F2C] font-semibold underline">
                     Create an account
                   </Link>
                 </p>
@@ -83,16 +83,16 @@ export default function ForgotPasswordPage() {
         {isSuccess ? (
           /* Success Screen */
           <div className="space-y-5">
-            <div className="p-4 bg-emerald-50 border border-emerald-200 rounded-xl flex items-start gap-3">
-              <CheckCircle2 className="w-5 h-5 text-emerald-600 shrink-0 mt-0.5" />
-              <div className="text-xs text-emerald-900 space-y-1">
+            <div className="p-4 bg-[#008C45]/10 border border-[#008C45]/30 rounded-xl flex items-start gap-3">
+              <CheckCircle2 className="w-5 h-5 text-[#008C45] shrink-0 mt-0.5" />
+              <div className="text-xs text-[#0F1833] space-y-1">
                 <p className="font-bold">Reset link sent to:</p>
-                <p className="font-mono text-emerald-800 font-semibold break-all">{email}</p>
+                <p className="font-mono text-[#008C45] font-semibold break-all">{email}</p>
               </div>
             </div>
 
-            <div className="bg-slate-50 border border-slate-200 rounded-xl p-4 text-xs text-slate-600 space-y-2">
-              <p className="flex items-center gap-1.5 font-semibold text-slate-800">
+            <div className="bg-[#FCFCFE] border border-[#E2E8F0] rounded-xl p-4 text-xs text-[#475569] space-y-2">
+              <p className="flex items-center gap-1.5 font-semibold text-[#0F1833]">
                 <span>⏱️</span> Link expires in 10 minutes
               </p>
               <p>
@@ -105,7 +105,7 @@ export default function ForgotPasswordPage() {
                 type="button"
                 onClick={handleSubmit}
                 disabled={isSubmitting || resendCooldown > 0}
-                className="w-full py-2.5 bg-slate-100 hover:bg-slate-200 text-slate-700 rounded-lg text-xs font-semibold transition flex items-center justify-center gap-2 disabled:opacity-50"
+                className="w-full py-2.5 bg-[#FCFCFE] hover:bg-slate-100 border border-[#E2E8F0] text-[#475569] rounded-lg text-xs font-semibold transition flex items-center justify-center gap-2 disabled:opacity-50"
               >
                 {isSubmitting ? (
                   <>
@@ -124,7 +124,7 @@ export default function ForgotPasswordPage() {
 
               <Link
                 href="/login"
-                className="w-full py-2.5 bg-blue-600 hover:bg-blue-700 text-white rounded-lg text-xs font-semibold shadow-sm transition flex items-center justify-center gap-2"
+                className="w-full py-2.5 bg-[#191D38] hover:bg-[#121528] text-white rounded-lg text-xs font-semibold shadow-sm transition flex items-center justify-center gap-2"
               >
                 <ArrowLeft className="w-3.5 h-3.5" />
                 <span>Return to Sign In</span>
@@ -135,16 +135,16 @@ export default function ForgotPasswordPage() {
           /* Input Form */
           <form onSubmit={handleSubmit} className="space-y-4">
             <div>
-              <label className="block text-xs font-semibold text-slate-700 mb-1.5">Registered Email Address</label>
+              <label className="block text-xs font-semibold text-[#0F1833] mb-1.5">Registered Email Address</label>
               <div className="relative">
-                <Mail className="w-4 h-4 text-slate-400 absolute left-3 top-1/2 -translate-y-1/2" />
+                <Mail className="w-4 h-4 text-[#64748B] absolute left-3 top-1/2 -translate-y-1/2" />
                 <input
                   type="email"
                   required
                   placeholder="you@company.com"
                   value={email}
                   onChange={(e) => setEmail(e.target.value)}
-                  className="w-full pl-9 pr-3 py-2 text-sm bg-slate-50 border border-slate-200 rounded-lg text-slate-900 placeholder-slate-400 focus:outline-none focus:ring-2 focus:ring-blue-500 focus:bg-white transition-all"
+                  className="w-full pl-9 pr-3 py-2 text-sm bg-[#FCFCFE] border border-[#E2E8F0] rounded-lg text-[#0F1833] placeholder-[#64748B] focus:outline-none focus:ring-2 focus:ring-[#F18F2C] focus:bg-white transition-all"
                 />
               </div>
             </div>
@@ -152,7 +152,7 @@ export default function ForgotPasswordPage() {
             <button
               type="submit"
               disabled={isSubmitting || !email.trim()}
-              className="w-full py-2.5 bg-blue-600 hover:bg-blue-700 text-white rounded-lg text-sm font-semibold shadow-sm transition-all flex items-center justify-center gap-2 disabled:opacity-50"
+              className="w-full py-2.5 bg-[#191D38] hover:bg-[#121528] text-white rounded-lg text-sm font-semibold shadow-sm transition-all flex items-center justify-center gap-2 disabled:opacity-50"
             >
               {isSubmitting ? (
                 <>
@@ -170,10 +170,10 @@ export default function ForgotPasswordPage() {
         )}
 
         {/* Footer Navigation */}
-        <div className="pt-2 text-center border-t border-slate-100">
+        <div className="pt-2 text-center border-t border-[#E2E8F0]">
           <Link
             href="/login"
-            className="inline-flex items-center gap-1.5 text-xs text-slate-600 hover:text-slate-900 font-medium transition"
+            className="inline-flex items-center gap-1.5 text-xs text-[#64748B] hover:text-[#0F1833] font-medium transition"
           >
             <ArrowLeft className="w-3.5 h-3.5" />
             <span>Back to Sign In</span>

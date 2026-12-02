@@ -169,43 +169,43 @@ export default function DataManagementPage() {
       {/* Header */}
       <div className="flex flex-col sm:flex-row sm:items-center justify-between gap-4">
         <div>
-          <h1 className="text-2xl font-bold text-slate-900 tracking-tight">Data Import</h1>
-          <p className="text-sm text-slate-500">Upload and prepare your business data for intelligent analysis</p>
+          <h1 className="text-2xl font-bold text-[#0F1833] tracking-tight">Data Import</h1>
+          <p className="text-sm text-[#64748B]">Upload and prepare your business data for intelligent analysis</p>
         </div>
         <div className="flex items-center gap-2">
-          <span className="text-xs font-semibold px-2.5 py-1 bg-blue-50 text-blue-700 border border-blue-200 rounded-lg">
+          <span className="text-xs font-semibold px-2.5 py-1 bg-[#F18F2C]/10 text-[#D17012] border border-[#F18F2C]/25 rounded-lg">
             Tenant: {activeOrg?.name || "Active Workspace"}
           </span>
         </div>
       </div>
 
       {/* Main Flow Container */}
-      <div className="bg-white rounded-2xl border border-slate-200 shadow-sm p-6 space-y-6">
+      <div className="bg-white rounded-2xl border border-[#E2E8F0] shadow-sm p-6 space-y-6">
         {/* Progress Stepper */}
-        <div className="grid grid-cols-4 gap-2 border-b border-slate-100 pb-5">
-          <div className={`flex items-center gap-2 text-xs font-semibold ${step >= 1 ? "text-blue-600" : "text-slate-400"}`}>
-            <div className={`w-6 h-6 rounded-full flex items-center justify-center text-xs ${step >= 1 ? "bg-blue-600 text-white" : "bg-slate-100 text-slate-400"}`}>
+        <div className="grid grid-cols-4 gap-2 border-b border-[#E2E8F0] pb-5">
+          <div className={`flex items-center gap-2 text-xs font-semibold ${step >= 1 ? "text-[#0F1833]" : "text-[#64748B]"}`}>
+            <div className={`w-6 h-6 rounded-full flex items-center justify-center text-xs ${step >= 1 ? "bg-[#191D38] text-white" : "bg-[#FCFCFE] border border-[#E2E8F0] text-[#64748B]"}`}>
               1
             </div>
             <span>Upload File</span>
           </div>
 
-          <div className={`flex items-center gap-2 text-xs font-semibold ${step >= 2 ? "text-blue-600" : "text-slate-400"}`}>
-            <div className={`w-6 h-6 rounded-full flex items-center justify-center text-xs ${step >= 2 ? "bg-blue-600 text-white" : "bg-slate-100 text-slate-400"}`}>
+          <div className={`flex items-center gap-2 text-xs font-semibold ${step >= 2 ? "text-[#0F1833]" : "text-[#64748B]"}`}>
+            <div className={`w-6 h-6 rounded-full flex items-center justify-center text-xs ${step >= 2 ? "bg-[#191D38] text-white" : "bg-[#FCFCFE] border border-[#E2E8F0] text-[#64748B]"}`}>
               2
             </div>
             <span>Map Columns</span>
           </div>
 
-          <div className={`flex items-center gap-2 text-xs font-semibold ${step >= 3 ? "text-blue-600" : "text-slate-400"}`}>
-            <div className={`w-6 h-6 rounded-full flex items-center justify-center text-xs ${step >= 3 ? "bg-blue-600 text-white" : "bg-slate-100 text-slate-400"}`}>
+          <div className={`flex items-center gap-2 text-xs font-semibold ${step >= 3 ? "text-[#0F1833]" : "text-[#64748B]"}`}>
+            <div className={`w-6 h-6 rounded-full flex items-center justify-center text-xs ${step >= 3 ? "bg-[#191D38] text-white" : "bg-[#FCFCFE] border border-[#E2E8F0] text-[#64748B]"}`}>
               3
             </div>
             <span>Validation</span>
           </div>
 
-          <div className={`flex items-center gap-2 text-xs font-semibold ${step === 4 ? "text-emerald-600" : "text-slate-400"}`}>
-            <div className={`w-6 h-6 rounded-full flex items-center justify-center text-xs ${step === 4 ? "bg-emerald-600 text-white" : "bg-slate-100 text-slate-400"}`}>
+          <div className={`flex items-center gap-2 text-xs font-semibold ${step === 4 ? "text-[#008C45]" : "text-[#64748B]"}`}>
+            <div className={`w-6 h-6 rounded-full flex items-center justify-center text-xs ${step === 4 ? "bg-[#008C45] text-white" : "bg-[#FCFCFE] border border-[#E2E8F0] text-[#64748B]"}`}>
               4
             </div>
             <span>Completed</span>
@@ -217,11 +217,11 @@ export default function DataManagementPage() {
           <div className="space-y-6">
             {/* Entity Selector */}
             <div className="max-w-md">
-              <label className="block text-xs font-semibold text-slate-700 mb-1.5">Target Business Entity</label>
+              <label className="block text-xs font-semibold text-[#0F1833] mb-1.5">Target Business Entity</label>
               <select
                 value={targetEntity}
                 onChange={(e) => setTargetEntity(e.target.value)}
-                className="w-full px-3 py-2 text-sm bg-slate-50 border border-slate-200 rounded-lg text-slate-900 focus:outline-none focus:ring-2 focus:ring-blue-500"
+                className="w-full px-3 py-2 text-sm bg-[#FCFCFE] border border-[#E2E8F0] rounded-lg text-[#0F1833] focus:outline-none focus:ring-2 focus:ring-[#F18F2C]"
               >
                 <option value="sales">Sales &amp; Orders (Transactions, Revenue, Quantity)</option>
                 <option value="products">Product Catalog (SKU, Prices, Lead Times, Safety Stock)</option>
@@ -240,7 +240,7 @@ export default function DataManagementPage() {
                   handleFileUpload(e.dataTransfer.files[0]);
                 }
               }}
-              className="border-2 border-dashed border-slate-200 hover:border-blue-400 bg-slate-50/50 hover:bg-blue-50/20 rounded-2xl p-10 flex flex-col items-center justify-center cursor-pointer transition-all group"
+              className="border-2 border-dashed border-[#E2E8F0] hover:border-[#F18F2C] bg-[#FCFCFE] hover:bg-[#F18F2C]/5 rounded-2xl p-10 flex flex-col items-center justify-center cursor-pointer transition-all group"
             >
               <input
                 ref={fileInputRef}
@@ -254,18 +254,18 @@ export default function DataManagementPage() {
                 }}
               />
 
-              <div className="w-14 h-14 rounded-2xl bg-blue-50 group-hover:bg-blue-100 text-blue-600 flex items-center justify-center mb-4 transition-colors shadow-sm">
+              <div className="w-14 h-14 rounded-2xl bg-[#F18F2C]/10 group-hover:bg-[#F18F2C]/20 text-[#D17012] flex items-center justify-center mb-4 transition-colors shadow-sm">
                 {isUploading ? (
-                  <RefreshCw className="w-6 h-6 animate-spin text-blue-600" />
+                  <RefreshCw className="w-6 h-6 animate-spin text-[#D17012]" />
                 ) : (
                   <UploadCloud className="w-7 h-7" />
                 )}
               </div>
 
-              <p className="text-sm font-semibold text-slate-800">
+              <p className="text-sm font-semibold text-[#0F1833]">
                 {isUploading ? "Profiling & analyzing dataset..." : "Drag & drop files here or click to upload"}
               </p>
-              <p className="text-xs text-slate-400 mt-1">Supports CSV, XLSX, JSON (Up to 50MB)</p>
+              <p className="text-xs text-[#64748B] mt-1">Supports CSV, XLSX, JSON (Up to 50MB)</p>
             </div>
           </div>
         )}
@@ -273,14 +273,14 @@ export default function DataManagementPage() {
         {/* STEP 2: Intelligent Column Mapping */}
         {step === 2 && (
           <div className="space-y-6">
-            <div className="flex items-center justify-between border-b border-slate-100 pb-3">
+            <div className="flex items-center justify-between border-b border-[#E2E8F0] pb-3">
               <div>
-                <h3 className="text-sm font-bold text-slate-900">Intelligent Column Mapping</h3>
-                <p className="text-xs text-slate-500">
+                <h3 className="text-sm font-bold text-[#0F1833]">Intelligent Column Mapping</h3>
+                <p className="text-xs text-[#64748B]">
                   We automatically matched your uploaded columns to canonical fields. Review or adjust mappings below.
                 </p>
               </div>
-              <span className="text-xs font-semibold px-2.5 py-1 bg-purple-50 text-purple-700 border border-purple-200 rounded-lg flex items-center gap-1.5">
+              <span className="text-xs font-semibold px-2.5 py-1 bg-[#F18F2C]/10 text-[#D17012] border border-[#F18F2C]/25 rounded-lg flex items-center gap-1.5">
                 <Sparkles className="w-3.5 h-3.5" />
                 <span>AI Schema Assist</span>
               </span>
@@ -293,18 +293,18 @@ export default function DataManagementPage() {
                 return (
                   <div
                     key={canonField}
-                    className="p-3 bg-slate-50 border border-slate-200 rounded-xl flex flex-col sm:flex-row sm:items-center justify-between gap-3"
+                    className="p-3 bg-[#FCFCFE] border border-[#E2E8F0] rounded-xl flex flex-col sm:flex-row sm:items-center justify-between gap-3"
                   >
                     <div className="min-w-[200px]">
                       <div className="flex items-center gap-1.5">
-                        <span className="text-xs font-bold text-slate-900 font-mono">{canonField}</span>
+                        <span className="text-xs font-bold text-[#0F1833] font-mono">{canonField}</span>
                         {fieldDef.required && (
-                          <span className="text-[10px] text-red-600 bg-red-50 border border-red-100 px-1.5 py-0.2 rounded font-semibold">
+                          <span className="text-[10px] text-[#DC2626] bg-[#DC2626]/10 border border-[#DC2626]/20 px-1.5 py-0.2 rounded font-semibold">
                             Required
                           </span>
                         )}
                       </div>
-                      <span className="text-[11px] text-slate-400 uppercase tracking-wider font-semibold">
+                      <span className="text-[11px] text-[#64748B] uppercase tracking-wider font-semibold">
                         Type: {fieldDef.type}
                       </span>
                     </div>
@@ -316,8 +316,8 @@ export default function DataManagementPage() {
                           const val = e.target.value || null;
                           setUserMappings((prev) => ({ ...prev, [canonField]: val }));
                         }}
-                        className={`w-full px-3 py-1.5 text-xs border rounded-lg focus:outline-none focus:ring-2 focus:ring-blue-500 ${
-                          currentMapped ? "bg-white border-slate-300 font-medium text-slate-800" : "bg-red-50/40 border-red-200 text-slate-400"
+                        className={`w-full px-3 py-1.5 text-xs border rounded-lg focus:outline-none focus:ring-2 focus:ring-[#F18F2C] ${
+                          currentMapped ? "bg-white border-[#E2E8F0] font-medium text-[#0F1833]" : "bg-[#DC2626]/5 border-[#DC2626]/30 text-[#64748B]"
                         }`}
                       >
                         <option value="">-- Do Not Map --</option>
@@ -329,7 +329,7 @@ export default function DataManagementPage() {
                       </select>
 
                       {confidence > 0 && (
-                        <span className="text-[11px] font-bold text-emerald-600 bg-emerald-50 px-2 py-0.5 rounded border border-emerald-100 whitespace-nowrap">
+                        <span className="text-[11px] font-bold text-[#008C45] bg-[#008C45]/10 px-2 py-0.5 rounded border border-[#008C45]/25 whitespace-nowrap">
                           {Math.round(confidence * 100)}% match
                         </span>
                       )}
@@ -339,11 +339,11 @@ export default function DataManagementPage() {
               })}
             </div>
 
-            <div className="flex items-center justify-between pt-4 border-t border-slate-100">
+            <div className="flex items-center justify-between pt-4 border-t border-[#E2E8F0]">
               <button
                 type="button"
                 onClick={() => setStep(1)}
-                className="px-4 py-2 border border-slate-200 text-slate-700 hover:bg-slate-50 text-xs font-semibold rounded-lg flex items-center gap-1.5"
+                className="px-4 py-2 border border-[#E2E8F0] text-[#475569] hover:bg-[#FCFCFE] text-xs font-semibold rounded-lg flex items-center gap-1.5"
               >
                 <ArrowLeft className="w-3.5 h-3.5" />
                 <span>Back</span>
@@ -353,7 +353,7 @@ export default function DataManagementPage() {
                 type="button"
                 onClick={handleValidateMapping}
                 disabled={isValidating}
-                className="px-5 py-2 bg-blue-600 hover:bg-blue-700 text-white text-xs font-semibold rounded-lg shadow flex items-center gap-1.5 disabled:opacity-50"
+                className="px-5 py-2 bg-[#191D38] hover:bg-[#121528] text-white text-xs font-semibold rounded-lg shadow flex items-center gap-1.5 disabled:opacity-50"
               >
                 {isValidating ? (
                   <RefreshCw className="w-3.5 h-3.5 animate-spin" />
@@ -373,33 +373,33 @@ export default function DataManagementPage() {
           <div className="space-y-6">
             {/* Summary Cards */}
             <div className="grid grid-cols-1 sm:grid-cols-3 gap-4">
-              <div className="p-4 bg-slate-50 border border-slate-200 rounded-xl">
-                <span className="text-xs text-slate-500 font-medium">Total Rows</span>
-                <p className="text-xl font-bold text-slate-900 mt-1">{validationReport.total_rows}</p>
+              <div className="p-4 bg-[#FCFCFE] border border-[#E2E8F0] rounded-xl">
+                <span className="text-xs text-[#64748B] font-medium">Total Rows</span>
+                <p className="text-xl font-bold text-[#0F1833] mt-1">{validationReport.total_rows}</p>
               </div>
 
-              <div className="p-4 bg-emerald-50 border border-emerald-200 rounded-xl">
-                <span className="text-xs text-emerald-700 font-medium">Valid Rows</span>
-                <p className="text-xl font-bold text-emerald-700 mt-1">{validationReport.valid_rows}</p>
+              <div className="p-4 bg-[#008C45]/10 border border-[#008C45]/30 rounded-xl">
+                <span className="text-xs text-[#008C45] font-medium">Valid Rows</span>
+                <p className="text-xl font-bold text-[#008C45] mt-1">{validationReport.valid_rows}</p>
               </div>
 
-              <div className="p-4 bg-red-50 border border-red-200 rounded-xl">
-                <span className="text-xs text-red-700 font-medium">Invalid Rows</span>
-                <p className="text-xl font-bold text-red-700 mt-1">{validationReport.invalid_rows}</p>
+              <div className="p-4 bg-[#DC2626]/10 border border-[#DC2626]/30 rounded-xl">
+                <span className="text-xs text-[#DC2626] font-medium">Invalid Rows</span>
+                <p className="text-xl font-bold text-[#DC2626] mt-1">{validationReport.invalid_rows}</p>
               </div>
             </div>
 
             {/* Errors or Warnings List */}
             {validationReport.errors?.length > 0 && (
-              <div className="p-4 bg-red-50 border border-red-200 rounded-xl space-y-2">
-                <div className="flex items-center gap-2 text-red-800 font-bold text-xs">
+              <div className="p-4 bg-[#DC2626]/10 border border-[#DC2626]/30 rounded-xl space-y-2">
+                <div className="flex items-center gap-2 text-[#DC2626] font-bold text-xs">
                   <AlertTriangle className="w-4 h-4 shrink-0" />
                   <span>Validation Issues Detected ({validationReport.errors.length})</span>
                 </div>
-                <div className="max-h-40 overflow-y-auto space-y-1 text-xs text-red-700">
+                <div className="max-h-40 overflow-y-auto space-y-1 text-xs text-[#DC2626]">
                   {validationReport.errors.map((err: any, i: number) => (
                     <div key={i} className="flex items-center gap-2">
-                      <span className="font-mono text-[11px] bg-red-100 px-1 rounded">Row {err.row}</span>
+                      <span className="font-mono text-[11px] bg-[#DC2626]/15 px-1 rounded">Row {err.row}</span>
                       <span>{err.message}</span>
                     </div>
                   ))}
@@ -410,10 +410,10 @@ export default function DataManagementPage() {
             {/* Preview of Valid Records */}
             {validationReport.preview_records?.length > 0 && (
               <div>
-                <h4 className="text-xs font-bold text-slate-800 uppercase tracking-wider mb-2">Validated Records Preview</h4>
-                <div className="overflow-x-auto border border-slate-200 rounded-xl">
+                <h4 className="text-xs font-bold text-[#0F1833] uppercase tracking-wider mb-2">Validated Records Preview</h4>
+                <div className="overflow-x-auto border border-[#E2E8F0] rounded-xl">
                   <table className="w-full text-xs text-left">
-                    <thead className="bg-slate-50 text-slate-600 font-semibold border-b border-slate-200">
+                    <thead className="bg-[#FCFCFE] text-[#475569] font-semibold border-b border-[#E2E8F0]">
                       <tr>
                         {Object.keys(validationReport.preview_records[0]).map((k) => (
                           <th key={k} className="px-3 py-2 font-mono">
@@ -422,9 +422,9 @@ export default function DataManagementPage() {
                         ))}
                       </tr>
                     </thead>
-                    <tbody className="divide-y divide-slate-100 text-slate-800">
+                    <tbody className="divide-y divide-[#E2E8F0] text-[#0F1833]">
                       {validationReport.preview_records.map((rec: any, idx: number) => (
-                        <tr key={idx} className="hover:bg-slate-50">
+                        <tr key={idx} className="hover:bg-[#FCFCFE]">
                           {Object.values(rec).map((val: any, j: number) => (
                             <td key={j} className="px-3 py-2 truncate max-w-[150px]">
                               {String(val ?? "-")}
@@ -438,11 +438,11 @@ export default function DataManagementPage() {
               </div>
             )}
 
-            <div className="flex items-center justify-between pt-4 border-t border-slate-100">
+            <div className="flex items-center justify-between pt-4 border-t border-[#E2E8F0]">
               <button
                 type="button"
                 onClick={() => setStep(2)}
-                className="px-4 py-2 border border-slate-200 text-slate-700 hover:bg-slate-50 text-xs font-semibold rounded-lg flex items-center gap-1.5"
+                className="px-4 py-2 border border-[#E2E8F0] text-[#475569] hover:bg-[#FCFCFE] text-xs font-semibold rounded-lg flex items-center gap-1.5"
               >
                 <ArrowLeft className="w-3.5 h-3.5" />
                 <span>Adjust Mappings</span>
@@ -452,7 +452,7 @@ export default function DataManagementPage() {
                 type="button"
                 onClick={handleCommitImport}
                 disabled={isCommitting || validationReport.valid_rows === 0}
-                className="px-6 py-2.5 bg-blue-600 hover:bg-blue-700 text-white text-xs font-semibold rounded-lg shadow flex items-center gap-1.5 disabled:opacity-50"
+                className="px-6 py-2.5 bg-[#191D38] hover:bg-[#121528] text-white text-xs font-semibold rounded-lg shadow flex items-center gap-1.5 disabled:opacity-50"
               >
                 {isCommitting ? (
                   <RefreshCw className="w-3.5 h-3.5 animate-spin" />
@@ -470,25 +470,25 @@ export default function DataManagementPage() {
         {/* STEP 4: Success Message */}
         {step === 4 && (
           <div className="py-12 text-center space-y-4">
-            <div className="w-16 h-16 rounded-full bg-emerald-100 text-emerald-600 flex items-center justify-center mx-auto shadow-sm">
+            <div className="w-16 h-16 rounded-full bg-[#008C45]/10 text-[#008C45] flex items-center justify-center mx-auto shadow-sm">
               <CheckCircle2 className="w-8 h-8" />
             </div>
-            <h3 className="text-xl font-bold text-slate-900">Dataset Imported Successfully!</h3>
-            <p className="text-xs text-slate-500 max-w-md mx-auto">
+            <h3 className="text-xl font-bold text-[#0F1833]">Dataset Imported Successfully!</h3>
+            <p className="text-xs text-[#475569] max-w-md mx-auto">
               Your business records have been safely validated and persisted to the canonical data platform. Your analytics, forecasts, and AI copilot now reflect this live data.
             </p>
             <div className="flex items-center justify-center gap-3 pt-4">
               <button
                 type="button"
                 onClick={() => setStep(1)}
-                className="px-4 py-2 border border-slate-200 text-slate-700 hover:bg-slate-50 text-xs font-semibold rounded-lg"
+                className="px-4 py-2 border border-[#E2E8F0] text-[#475569] hover:bg-[#FCFCFE] text-xs font-semibold rounded-lg"
               >
                 Import Another File
               </button>
               <button
                 type="button"
                 onClick={() => router.push("/dashboard")}
-                className="px-5 py-2 bg-blue-600 hover:bg-blue-700 text-white text-xs font-semibold rounded-lg shadow flex items-center gap-1.5"
+                className="px-5 py-2 bg-[#191D38] hover:bg-[#121528] text-white text-xs font-semibold rounded-lg shadow flex items-center gap-1.5"
               >
                 <span>View Dashboard</span>
                 <ArrowRight className="w-3.5 h-3.5" />
@@ -499,15 +499,15 @@ export default function DataManagementPage() {
       </div>
 
       {/* Recent Imports Section matching UX Mockup */}
-      <div className="bg-white rounded-2xl border border-slate-200 shadow-sm p-6 space-y-4">
+      <div className="bg-white rounded-2xl border border-[#E2E8F0] shadow-sm p-6 space-y-4">
         <div className="flex items-center justify-between">
           <div className="flex items-center gap-2">
-            <FileSpreadsheet className="w-4 h-4 text-blue-600" />
-            <h2 className="text-base font-bold text-slate-900">Recent Imports</h2>
+            <FileSpreadsheet className="w-4 h-4 text-[#D17012]" />
+            <h2 className="text-base font-bold text-[#0F1833]">Recent Imports</h2>
           </div>
           <button
             onClick={fetchJobs}
-            className="text-xs text-slate-500 hover:text-slate-800 flex items-center gap-1"
+            className="text-xs text-[#64748B] hover:text-[#0F1833] flex items-center gap-1"
           >
             <RefreshCw className="w-3 h-3" />
             <span>Refresh</span>
@@ -515,20 +515,20 @@ export default function DataManagementPage() {
         </div>
 
         {recentJobs.length === 0 ? (
-          <div className="py-8 text-center text-xs text-slate-400">
+          <div className="py-8 text-center text-xs text-[#64748B]">
             No datasets imported yet for this organization. Upload your first CSV or XLSX file above.
           </div>
         ) : (
-          <div className="divide-y divide-slate-100">
+          <div className="divide-y divide-[#E2E8F0]">
             {recentJobs.map((job) => (
               <div key={job.id} className="py-3 flex items-center justify-between gap-4">
                 <div className="flex items-center gap-3 min-w-0">
-                  <div className="w-8 h-8 rounded-lg bg-slate-100 text-slate-600 flex items-center justify-center shrink-0">
-                    <FileText className="w-4 h-4 text-slate-500" />
+                  <div className="w-8 h-8 rounded-lg bg-[#FCFCFE] border border-[#E2E8F0] text-[#475569] flex items-center justify-center shrink-0">
+                    <FileText className="w-4 h-4 text-[#64748B]" />
                   </div>
                   <div className="truncate">
-                    <p className="text-xs font-semibold text-slate-800 truncate">{job.filename}</p>
-                    <p className="text-[11px] text-slate-400">
+                    <p className="text-xs font-semibold text-[#0F1833] truncate">{job.filename}</p>
+                    <p className="text-[11px] text-[#64748B]">
                       {job.status} · {job.valid_rows} rows · {job.target_entity}
                     </p>
                   </div>
@@ -538,10 +538,10 @@ export default function DataManagementPage() {
                   <span
                     className={`text-[10px] font-bold px-2 py-0.5 rounded ${
                       job.status === "COMPLETED"
-                        ? "bg-emerald-50 text-emerald-700 border border-emerald-100"
+                        ? "bg-[#008C45]/10 text-[#008C45] border border-[#008C45]/25"
                         : job.status === "FAILED"
-                        ? "bg-red-50 text-red-700 border border-red-100"
-                        : "bg-blue-50 text-blue-700 border border-blue-100"
+                        ? "bg-[#DC2626]/10 text-[#DC2626] border border-[#DC2626]/25"
+                        : "bg-[#F18F2C]/10 text-[#D17012] border border-[#F18F2C]/25"
                     }`}
                   >
                     {job.status}

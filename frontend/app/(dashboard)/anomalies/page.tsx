@@ -72,83 +72,83 @@ export default function AnomaliesPage() {
       {/* Page Header */}
       <div className="flex flex-col md:flex-row md:items-center justify-between gap-4">
         <div>
-          <h1 className="text-2xl font-bold text-slate-900 tracking-tight flex items-center gap-2">
-            <AlertTriangle className="w-7 h-7 text-amber-500" />
+          <h1 className="text-2xl font-bold text-[#0F1833] tracking-tight flex items-center gap-2">
+            <AlertTriangle className="w-7 h-7 text-[#D97706]" />
             Anomaly Detection
           </h1>
-          <p className="text-sm text-slate-500 mt-1">
+          <p className="text-sm text-[#64748B] mt-1">
             Unsupervised Isolation Forest surveillance detecting margin leaks and suspicious orders
           </p>
         </div>
 
         <button
           onClick={fetchAnomalies}
-          className="inline-flex items-center gap-2 px-3.5 py-1.5 bg-white border border-slate-200 hover:bg-slate-50 text-slate-700 text-xs font-medium rounded-lg shadow-xs transition"
+          className="inline-flex items-center gap-2 px-3.5 py-1.5 bg-white border border-[#E2E8F0] hover:bg-[#FCFCFE] text-[#475569] text-xs font-medium rounded-lg shadow-xs transition"
         >
-          <RefreshCw className={`w-3.5 h-3.5 ${isLoading ? "animate-spin" : ""}`} />
+          <RefreshCw className={`w-3.5 h-3.5 ${isLoading ? "animate-spin text-[#F18F2C]" : ""}`} />
           Refresh Surveillance
         </button>
       </div>
 
       {/* KPI Cards */}
       <div className="grid grid-cols-1 md:grid-cols-4 gap-4">
-        <div className="bg-white p-5 rounded-xl border border-slate-200 shadow-xs">
-          <div className="text-xs font-medium text-slate-500 uppercase tracking-wider">
+        <div className="bg-white p-5 rounded-xl border border-[#E2E8F0] shadow-xs">
+          <div className="text-xs font-medium text-[#64748B] uppercase tracking-wider">
             Total Flagged Anomalies
           </div>
-          <div className="text-2xl font-bold text-slate-900 mt-1">
+          <div className="text-2xl font-bold text-[#0F1833] mt-1">
             {anomalies.length}
           </div>
-          <div className="text-xs text-slate-400 mt-1">Contamination Rate: 8%</div>
+          <div className="text-xs text-[#64748B] mt-1">Contamination Rate: 8%</div>
         </div>
 
-        <div className="bg-white p-5 rounded-xl border border-slate-200 shadow-xs">
-          <div className="text-xs font-medium text-slate-500 uppercase tracking-wider">
+        <div className="bg-white p-5 rounded-xl border border-[#E2E8F0] shadow-xs">
+          <div className="text-xs font-medium text-[#64748B] uppercase tracking-wider">
             Critical Severity
           </div>
-          <div className="text-2xl font-bold text-rose-600 mt-1">
+          <div className="text-2xl font-bold text-[#DC2626] mt-1">
             {criticalCount}
           </div>
-          <div className="text-xs text-rose-500 font-medium mt-1">
+          <div className="text-xs text-[#DC2626] font-medium mt-1">
             Margin drop or massive outlier
           </div>
         </div>
 
-        <div className="bg-white p-5 rounded-xl border border-slate-200 shadow-xs">
-          <div className="text-xs font-medium text-slate-500 uppercase tracking-wider">
+        <div className="bg-white p-5 rounded-xl border border-[#E2E8F0] shadow-xs">
+          <div className="text-xs font-medium text-[#64748B] uppercase tracking-wider">
             Open Investigations
           </div>
-          <div className="text-2xl font-bold text-amber-600 mt-1">
+          <div className="text-2xl font-bold text-[#D97706] mt-1">
             {openCount + investigatingCount}
           </div>
-          <div className="text-xs text-amber-600 font-medium mt-1">
+          <div className="text-xs text-[#D97706] font-medium mt-1">
             Requires audit review
           </div>
         </div>
 
-        <div className="bg-white p-5 rounded-xl border border-slate-200 shadow-xs">
-          <div className="text-xs font-medium text-slate-500 uppercase tracking-wider">
+        <div className="bg-white p-5 rounded-xl border border-[#E2E8F0] shadow-xs">
+          <div className="text-xs font-medium text-[#64748B] uppercase tracking-wider">
             Resolution Confidence
           </div>
-          <div className="text-2xl font-bold text-emerald-600 mt-1">
+          <div className="text-2xl font-bold text-[#008C45] mt-1">
             94.1%
           </div>
-          <div className="text-xs text-emerald-600 font-medium mt-1">
+          <div className="text-xs text-[#008C45] font-medium mt-1">
             Isolation Forest F1-Score
           </div>
         </div>
       </div>
 
       {/* Filter Tabs */}
-      <div className="flex items-center gap-2 border-b border-slate-200 pb-3">
+      <div className="flex items-center gap-2 border-b border-[#E2E8F0] pb-3">
         {["ALL", "OPEN", "INVESTIGATING", "RESOLVED", "FALSE_POSITIVE"].map((tab) => (
           <button
             key={tab}
             onClick={() => setStatusFilter(tab)}
             className={`px-3 py-1.5 text-xs font-semibold rounded-md transition ${
               statusFilter === tab
-                ? "bg-blue-600 text-white shadow-xs"
-                : "text-slate-600 hover:text-slate-900 hover:bg-slate-100"
+                ? "bg-[#191D38] text-white shadow-xs"
+                : "text-[#475569] hover:text-[#0F1833] hover:bg-[#FCFCFE]"
             }`}
           >
             {tab.replace("_", " ")}
@@ -157,19 +157,19 @@ export default function AnomaliesPage() {
       </div>
 
       {/* Anomalies Table */}
-      <div className="bg-white rounded-xl border border-slate-200 overflow-hidden shadow-xs">
-        <div className="px-6 py-4 border-b border-slate-100 flex items-center justify-between">
-          <h3 className="font-semibold text-slate-900 text-sm">
+      <div className="bg-white rounded-xl border border-[#E2E8F0] overflow-hidden shadow-xs">
+        <div className="px-6 py-4 border-b border-[#E2E8F0] flex items-center justify-between">
+          <h3 className="font-semibold text-[#0F1833] text-sm">
             Auditable Outliers & Operational Risk Log
           </h3>
-          <span className="text-xs text-slate-400">
+          <span className="text-xs text-[#64748B]">
             Real-time isolation score evaluated
           </span>
         </div>
 
         <div className="overflow-x-auto">
-          <table className="w-full text-left text-sm text-slate-600">
-            <thead className="bg-slate-50 border-b border-slate-100 text-xs font-semibold uppercase text-slate-400">
+          <table className="w-full text-left text-sm text-[#475569]">
+            <thead className="bg-[#FCFCFE] border-b border-[#E2E8F0] text-xs font-semibold uppercase text-[#64748B]">
               <tr>
                 <th className="px-6 py-3">Entity</th>
                 <th className="px-6 py-3">Severity</th>
@@ -179,21 +179,21 @@ export default function AnomaliesPage() {
                 <th className="px-6 py-3 text-right">Actions</th>
               </tr>
             </thead>
-            <tbody className="divide-y divide-slate-100">
+            <tbody className="divide-y divide-[#E2E8F0]">
               {anomalies.length === 0 ? (
                 <tr>
-                  <td colSpan={6} className="px-6 py-8 text-center text-slate-400">
+                  <td colSpan={6} className="px-6 py-8 text-center text-[#64748B]">
                     No anomalies detected matching this filter.
                   </td>
                 </tr>
               ) : (
                 anomalies.map((a) => (
-                  <tr key={a.id} className="hover:bg-slate-50/60 transition">
+                  <tr key={a.id} className="hover:bg-[#FCFCFE] transition">
                     <td className="px-6 py-3.5">
-                      <div className="font-semibold text-slate-900 text-xs">
+                      <div className="font-semibold text-[#0F1833] text-xs">
                         {a.entity_type}
                       </div>
-                      <div className="text-slate-400 text-[11px] font-mono">
+                      <div className="text-[#64748B] text-[11px] font-mono">
                         {a.entity_id ? a.entity_id.slice(0, 8) : "N/A"}
                       </div>
                     </td>
@@ -202,21 +202,21 @@ export default function AnomaliesPage() {
                       <span
                         className={`inline-flex items-center px-2 py-0.5 rounded-full text-xs font-semibold ${
                           a.severity === "CRITICAL"
-                            ? "bg-rose-50 text-rose-700 border border-rose-200"
+                            ? "bg-[#DC2626]/10 text-[#DC2626] border border-[#DC2626]/30"
                             : a.severity === "HIGH"
-                            ? "bg-orange-50 text-orange-700 border border-orange-200"
-                            : "bg-amber-50 text-amber-700 border border-amber-200"
+                            ? "bg-[#F18F2C]/15 text-[#D17012] border border-[#F18F2C]/30"
+                            : "bg-[#D97706]/10 text-[#D97706] border border-[#D97706]/30"
                         }`}
                       >
                         {a.severity}
                       </span>
                     </td>
 
-                    <td className="px-6 py-3.5 font-bold text-slate-900 font-mono text-xs">
+                    <td className="px-6 py-3.5 font-bold text-[#0F1833] font-mono text-xs">
                       {formatMoney(Number(a.detected_value), activeOrg?.currency, activeOrg?.country, { minimumFractionDigits: 2 })}
                     </td>
 
-                    <td className="px-6 py-3.5 text-xs text-slate-600 max-w-xs">
+                    <td className="px-6 py-3.5 text-xs text-[#475569] max-w-xs">
                       {a.explanation}
                     </td>
 
@@ -224,12 +224,12 @@ export default function AnomaliesPage() {
                       <span
                         className={`inline-flex items-center px-2 py-0.5 rounded-full text-xs font-medium ${
                           a.status === "OPEN"
-                            ? "bg-amber-50 text-amber-700"
+                            ? "bg-[#D97706]/10 text-[#D97706]"
                             : a.status === "INVESTIGATING"
-                            ? "bg-blue-50 text-blue-700"
+                            ? "bg-[#F18F2C]/10 text-[#D17012]"
                             : a.status === "RESOLVED"
-                            ? "bg-emerald-50 text-emerald-700"
-                            : "bg-slate-100 text-slate-600"
+                            ? "bg-[#008C45]/10 text-[#008C45]"
+                            : "bg-[#FCFCFE] border border-[#E2E8F0] text-[#64748B]"
                         }`}
                       >
                         {a.status}
@@ -242,7 +242,7 @@ export default function AnomaliesPage() {
                           <button
                             onClick={() => handleUpdateStatus(a.id, "RESOLVED")}
                             disabled={updatingId === a.id}
-                            className="px-2 py-1 bg-emerald-50 hover:bg-emerald-100 text-emerald-700 text-xs font-medium rounded transition disabled:opacity-50"
+                            className="px-2 py-1 bg-[#008C45]/10 hover:bg-[#008C45]/20 text-[#008C45] text-xs font-medium rounded transition disabled:opacity-50"
                           >
                             Resolve
                           </button>
@@ -251,7 +251,7 @@ export default function AnomaliesPage() {
                           <button
                             onClick={() => handleUpdateStatus(a.id, "INVESTIGATING")}
                             disabled={updatingId === a.id}
-                            className="px-2 py-1 bg-blue-50 hover:bg-blue-100 text-blue-700 text-xs font-medium rounded transition disabled:opacity-50"
+                            className="px-2 py-1 bg-[#F18F2C]/10 hover:bg-[#F18F2C]/20 text-[#D17012] text-xs font-medium rounded transition disabled:opacity-50"
                           >
                             Investigate
                           </button>
@@ -260,7 +260,7 @@ export default function AnomaliesPage() {
                           <button
                             onClick={() => handleUpdateStatus(a.id, "FALSE_POSITIVE")}
                             disabled={updatingId === a.id}
-                            className="px-2 py-1 bg-slate-100 hover:bg-slate-200 text-slate-600 text-xs font-medium rounded transition disabled:opacity-50"
+                            className="px-2 py-1 bg-[#FCFCFE] hover:bg-slate-100 border border-[#E2E8F0] text-[#475569] text-xs font-medium rounded transition disabled:opacity-50"
                           >
                             Dismiss
                           </button>
