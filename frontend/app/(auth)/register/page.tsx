@@ -1,6 +1,6 @@
 "use client";
 
-import React, { useState } from "react";
+import React, { useState, Suspense } from "react";
 import Link from "next/link";
 import { useRouter, useSearchParams } from "next/navigation";
 import {
@@ -31,7 +31,7 @@ import {
   formatPlanPrice,
 } from "@/lib/currencies";
 
-export default function RegisterPage() {
+function RegisterContent() {
   const router = useRouter();
   const searchParams = useSearchParams();
   const { register, verifyEmail, resendVerification } = useAuth();
@@ -659,5 +659,22 @@ export default function RegisterPage() {
         </p>
       </div>
     </div>
+  );
+}
+
+export default function RegisterPage() {
+  return (
+    <Suspense
+      fallback={
+        <div className="min-h-screen bg-[#FCFCFE] flex items-center justify-center p-4">
+          <div className="flex items-center gap-2 text-xs text-[#64748B] font-medium">
+            <RefreshCw className="w-4 h-4 text-[#F18F2C] animate-spin" />
+            <span>Loading...</span>
+          </div>
+        </div>
+      }
+    >
+      <RegisterContent />
+    </Suspense>
   );
 }
