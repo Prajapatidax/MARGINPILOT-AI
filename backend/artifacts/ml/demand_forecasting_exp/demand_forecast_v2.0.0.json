@@ -2,7 +2,7 @@
   "experiment_name": "demand_forecasting_exp",
   "model_name": "demand_forecast",
   "version": "2.0.0",
-  "timestamp": "2026-11-21T07:44:56.849860+00:00",
+  "timestamp": "2026-12-08T14:36:31.114193+00:00",
   "params": {
     "max_iter": 50,
     "algorithm": "HistGradientBoostingRegressor",
@@ -17,5 +17,5 @@
     "rmse": 6.11,
     "accuracy_pct": 62.6
   },
-  "artifact_path": "artifacts/ml_models\\81e7a089-b11d-4d71-9950-24b39f3c6d3e_demand_regressor.joblib"
+  "artifact_path": "artifacts/ml_models\\d509b5d5-6001-4f6a-b7d8-c2de45bc6222_demand_regressor.joblib"
 }

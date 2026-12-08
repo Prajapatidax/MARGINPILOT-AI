@@ -2,7 +2,7 @@
   "experiment_name": "lstm_demand_exp",
   "model_name": "lstm_demand_forecast",
   "version": "2.1.0-dl",
-  "timestamp": "2026-11-21T07:44:55.315329+00:00",
+  "timestamp": "2026-12-08T14:36:28.657807+00:00",
   "params": {
     "seq_len": 5,
     "architecture": "2-Layer PyTorch LSTM",
@@ -13,12 +13,12 @@
     ]
   },
   "metrics": {
-    "mape": 0.8708,
-    "rmse": 267.73,
-    "accuracy_pct": 12.9,
+    "mape": 0.7876,
+    "rmse": 268.18,
+    "accuracy_pct": 21.2,
     "recurrent_layers": 2,
     "hidden_units": 32,
     "epochs_trained": 25
   },
-  "artifact_path": "artifacts/ml_models\\16849cf0-d614-4099-9c1a-a50d629c1974_lstm_demand_forecast.pt"
+  "artifact_path": "artifacts/ml_models\\2012e5e3-6c7d-41bf-a1d1-a11463e8431e_lstm_demand_forecast.pt"
 }

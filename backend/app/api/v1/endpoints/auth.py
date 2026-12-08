@@ -3,7 +3,7 @@ import random
 import secrets
 from datetime import datetime, timedelta, timezone
 from typing import Any
-from fastapi import APIRouter, Depends, HTTPException, status
+from fastapi import APIRouter, BackgroundTasks, Depends, HTTPException, status
 from sqlalchemy.orm import Session
 from sqlalchemy import select
 
@@ -26,7 +26,7 @@ from app.schemas.auth import (
 )
 from app.schemas.user import UserResponse
 from app.schemas.organization import OrganizationResponse, OrganizationSwitchRequest
-from app.services.email_service import email_service
+from app.services.mail_client import mail_client
 
 router = APIRouter()
 
@@ -37,6 +37,7 @@ def slugify(text: str) -> str:
 @router.post("/register", response_model=Token, status_code=status.HTTP_201_CREATED)
 def register(
     payload: RegisterRequest,
+    background_tasks: BackgroundTasks,
     db: Session = Depends(get_db)
 ) -> Any:
     """Registers a new user account and sets up their initial organization workspace."""
@@ -47,7 +48,7 @@ def register(
             detail="A user with this email address already exists."
         )
 
-    # Generate 6-digit Google SMTP verification code
+    # Generate 6-digit email verification code
     verification_code = f"{random.randint(100000, 999999)}"
     code_expires = datetime.now(timezone.utc) + timedelta(minutes=15)
 
@@ -114,8 +115,13 @@ def register(
     db.commit()
     db.refresh(user)
 
-    # Send verification email via Google SMTP
-    email_service.send_verification_email(user.email, user.full_name, verification_code)
+    # Dispatch verification email asynchronously via external mail service
+    background_tasks.add_task(
+        mail_client.send_verification_email,
+        user.email,
+        user.full_name,
+        verification_code,
+    )
 
     token = create_access_token(
         subject=user.id,
@@ -137,7 +143,7 @@ def verify_email(
     payload: VerifyEmailRequest,
     db: Session = Depends(get_db)
 ) -> Any:
-    """Verifies user email with the 6-digit Google SMTP OTP code."""
+    """Verifies user email with the 6-digit verification code."""
     user = db.execute(select(User).where(User.email == payload.email)).scalar_one_or_none()
     if not user:
         raise HTTPException(
@@ -168,6 +174,7 @@ def verify_email(
 @router.post("/resend-verification")
 def resend_verification(
     payload: ResendVerificationRequest,
+    background_tasks: BackgroundTasks,
     db: Session = Depends(get_db)
 ) -> Any:
     """Resends a fresh 6-digit verification code to the user's email."""
@@ -185,12 +192,18 @@ def resend_verification(
     user.verification_code_expires_at = datetime.now(timezone.utc) + timedelta(minutes=15)
     db.commit()
 
-    email_service.send_verification_email(user.email, user.full_name, new_code)
+    background_tasks.add_task(
+        mail_client.send_verification_email,
+        user.email,
+        user.full_name,
+        new_code,
+    )
     return {"status": "sent", "message": "A new verification code has been dispatched to your email."}
 
 @router.post("/forgot-password", response_model=PasswordResetResponse)
 def forgot_password(
     payload: ForgotPasswordRequest,
+    background_tasks: BackgroundTasks,
     db: Session = Depends(get_db)
 ) -> Any:
     """
@@ -217,11 +230,12 @@ def forgot_password(
     frontend_base = settings.cors_origins[0] if settings.cors_origins else "http://localhost:3000"
     reset_link = f"{frontend_base}/reset-password?token={reset_token}&email={user.email}"
 
-    # Dispatch email via Google SMTP
-    success, msg = email_service.send_password_reset_email(
-        to_email=user.email,
-        recipient_name=user.full_name,
-        reset_link=reset_link
+    # Dispatch password reset email via external mail service
+    background_tasks.add_task(
+        mail_client.send_password_reset_email,
+        user.email,
+        user.full_name,
+        reset_link,
     )
 
     return PasswordResetResponse(
