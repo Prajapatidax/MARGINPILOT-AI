@@ -33,7 +33,7 @@ In your **Render Web Service → Environment**, set:
 
 ```bash
 pip install -r requirements.txt
-flask --app api.index run --port 5001
-# or with gunicorn:
-gunicorn api.index:app --bind 0.0.0.0:5001
+python -m flask --app app run --debug --port 5001
+# or with gunicorn (Linux/macOS):
+gunicorn app:app --bind 0.0.0.0:5001
 ```
