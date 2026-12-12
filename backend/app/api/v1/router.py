@@ -7,7 +7,8 @@ from app.api.v1.endpoints import (
     ml,
     copilot,
     simulator,
-    recommendations
+    recommendations,
+    public
 )
 
 api_router = APIRouter()
@@ -21,6 +22,7 @@ api_router.include_router(copilot.router, prefix="/copilot", tags=["AI Copilot &
 api_router.include_router(simulator.router, prefix="/simulator", tags=["Decision Simulation"])
 api_router.include_router(simulator.router, prefix="/simulation", tags=["Decision Simulation"])
 api_router.include_router(recommendations.router, prefix="/recommendations", tags=["AI Recommendations"])
+api_router.include_router(public.router, prefix="/public", tags=["Public Media"])
 
 
 

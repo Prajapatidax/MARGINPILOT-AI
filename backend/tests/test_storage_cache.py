@@ -60,3 +60,13 @@ def test_storage_service_lifecycle():
 
     # 5. Confirm deleted
     assert storage_service.download_file(file_key) is None
+
+
+def test_public_demo_video_endpoint(client):
+    """Verify public demo video endpoint resolves a playable URL without auth."""
+    response = client.get("/api/v1/public/demo-video")
+    assert response.status_code == 200
+    data = response.json()
+    assert data["key"] == "demo/product-video.mp4"
+    assert data["content_type"] == "video/mp4"
+    assert data["url"]
